@@ -409,6 +409,8 @@
   "OSE.Setting.MultipleClassesHint": "Using this optional rule, players may choose more than one class when creating a demihuman character. This is known as multi-classing.",
   "OSE.Setting.EffectsTab": "Show Active Effects tab",
   "OSE.Setting.EffectsTabHint": "Adds an Effects tab to every character and monster sheet.",
+  "OSE.Setting.GroupAbilities": "Group Abilities by Class",
+  "OSE.Setting.GroupAbilitiesHint": "Group abilities by their class or race.",
   "OSE.Setting.PromptAddClassAbilities": "Offer Class Abilities",
   "OSE.Setting.PromptAddClassAbilitiesHint": "When a class or race is added, or a class gains a level, offer to add the abilities gained.",
   "TYPES.Item.class": "Class",
@@ -622,5 +624,7 @@
   "OSE.abilities.TargetFromExploration": "The character's {skill} chance.",
   "OSE.exploration.FromAbility": "Raised by {ability}",
   "OSE.classes.ShowTables": "Show tables",
-  "OSE.classes.HideTables": "Hide tables"
+  "OSE.classes.HideTables": "Hide tables",
+  "OSE.classes.ShowDetails": "Show details",
+  "OSE.classes.HideDetails": "Hide details"
 }

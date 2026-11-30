@@ -17,7 +17,7 @@
   </li>
   {{/each}}
 </ul>
-<div class="inventory abilities">
+<div class="inventory abilities"{{#if groupAbilities}} data-ability-group="none"{{/if}}>
   <div data-action="toggleCategory" class="item-category-title flexrow">
     <div class="category-name">{{localize 'OSE.category.abilities'}}</div>
     <div class="item-controls">
@@ -33,34 +33,7 @@
   </div>
   <ol class="item-list">
     {{#each abilities as |item|}}
-    <li class="item-entry item draggable" data-item-id="{{item.id}}">
-      <div
-        class="item-header flexrow {{#if item.system.roll}}item-rollable{{/if}}"
-      >
-        <div
-          class="item-image" data-action="rollItem"
-          style="background-image: url({{item.img}})"
-        ></div>
-        <h4 class="item-name" data-action="toggleSummary" title="{{item.name}}">{{item.name~}}</h4>
-        <div class="item-controls">
-          {{#if ../owner}}
-          <a class="item-control item-show" data-action="showItem" title='{{localize "OSE.Show"}}'
-            ><i class="fas fa-eye"></i
-          ></a>
-          <a class="item-control item-edit" data-action="editItem" title='{{localize "OSE.Edit"}}'
-            ><i class="fas fa-edit"></i
-          ></a>
-          <a class="item-control item-delete" data-action="deleteItem" title='{{localize "OSE.Delete"}}'
-            ><i class="fas fa-trash"></i
-          ></a>
-          {{/if}}
-        </div>
-      </div>
-      <div class="item-summary{{#if item.isExpanded}} expanded{{/if}}">
-        {{> (path "/templates/actors/partials/actor-item-summary.html")
-        item=item}}
-      </div>
-    </li>
+    {{> (path "/templates/actors/partials/character-ability-entry.html") item=item}}
     {{/each}}
   </ol>
 </div>

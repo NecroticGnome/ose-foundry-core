@@ -1,0 +1,7 @@
+{{#if @root.groupAbilities}}
+<ol class="item-list group-abilities" data-ability-group="{{group.groupKey}}">
+  {{#each group.abilities as |item|}}
+  {{> (path "/templates/actors/partials/character-ability-entry.html") item=item}}
+  {{/each}}
+</ol>
+{{/if}}

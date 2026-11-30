@@ -146,6 +146,14 @@ const registerSettings = () => {
     config: true,
     requiresReload: true,
   });
+  game.settings.register(game.system.id, "groupAbilities", {
+    name: game.i18n.localize("OSE.Setting.GroupAbilities"),
+    hint: game.i18n.localize("OSE.Setting.GroupAbilitiesHint"),
+    default: true,
+    scope: "client",
+    type: Boolean,
+    config: true,
+  });
   game.settings.register(game.system.id, "promptAddClassAbilities", {
     name: game.i18n.localize("OSE.Setting.PromptAddClassAbilities"),
     hint: game.i18n.localize("OSE.Setting.PromptAddClassAbilitiesHint"),
@@ -196,6 +204,7 @@ declare global {
       "ose.applyDamageOption": ApplyDamageOption;
       "ose.ignoreAttackBonusOnDamageRoll": boolean;
       "ose.multipleClasses": boolean;
+      "ose.groupAbilities": boolean;
       "ose.promptAddClassAbilities": boolean;
       "ose.effectsTab": boolean;
       "ose.tweaksMigrated": boolean;
