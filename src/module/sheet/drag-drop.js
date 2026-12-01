@@ -51,11 +51,7 @@ export const onDropFolder = async (sheet, _event, folder) => {
   });
 
   if (itemArray.length > 0 && itemArray[0]?.uuid?.includes("Compendium")) {
-    const items = [];
-    itemArray.forEach(async (item) => {
-      items.push(await fromUuid(item.uuid));
-    });
-    itemArray = items;
+    itemArray = await Promise.all(itemArray.map((item) => fromUuid(item.uuid)));
   }
   return onDropItemCreate(sheet, itemArray);
 };
