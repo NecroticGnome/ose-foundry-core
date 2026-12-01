@@ -9,6 +9,7 @@
         <div class="item-name flexrow">
           <div class="item-image" style="background-image: url('{{race.img}}')"></div>
           <a data-action="editItem">{{race.name}}</a>
+          {{#if race.hasDetails}}{{> (path "/templates/actors/partials/character-group-toggle.html") group=race}}{{/if}}
         </div>
         {{#if @root.owner}}
         <div class="item-controls">
@@ -16,6 +17,7 @@
         </div>
         {{/if}}
       </div>
+      {{#unless race.collapsed}}{{> (path "/templates/actors/partials/character-group-abilities.html") group=race}}{{/unless}}
     </li>
   </ol>
 </div>

@@ -12,7 +12,7 @@
         <div class="item-name flexrow">
           <div class="item-image" style="background-image: url('{{cls.img}}')"></div>
           <a data-action="editItem">{{cls.name}}</a>
-          {{#if cls.tables.length}}<a class="class-tables-toggle" data-action="toggleClassTables" data-class-id="{{cls.id}}" data-tooltip="{{#if cls.collapsed}}OSE.classes.ShowTables{{else}}OSE.classes.HideTables{{/if}}"><i class="fas {{#if cls.collapsed}}fa-caret-right{{else}}fa-caret-down{{/if}}"></i></a>{{/if}}
+          {{#if cls.hasDetails}}{{> (path "/templates/actors/partials/character-group-toggle.html") group=cls}}{{/if}}
           {{#unless cls.hasTable}}<i class="fas fa-pen-ruler" data-tooltip="OSE.classes.NoTableHint"></i>{{/unless}}
         </div>
         <div class="field-short">{{cls.level}}</div>
@@ -43,6 +43,7 @@
         </div>
       </div>
       {{/each}}
+      {{> (path "/templates/actors/partials/character-group-abilities.html") group=cls}}
       {{/unless}}
     </li>
     {{/each}}

@@ -1,6 +1,7 @@
 /**
  * @file Shared drag-and-drop handlers used by actor sheets.
  */
+import { abilityOwner, grantFor, groupedAbility, groupKey, groupOwners, NO_GROUP } from "../classes/ability-groups";
 import { rollsStartingHp } from "../classes/levels";
 import OSE from "../config";
 
@@ -72,6 +73,13 @@ export const onDropItem = async (sheet, event, item) => {
   const pool = event.target.closest?.("[data-spell-pool]")?.dataset.spellPool;
   if (exists && item.type === "spell" && pool && pool !== item.system.castAs) {
     return item.update({ "system.castAs": pool });
+  }
+  const group = event.target.closest?.("[data-ability-group]")?.dataset.abilityGroup;
+  if (group && item.type === "ability") {
+    const scope = game.system.id;
+    if (!exists && group !== NO_GROUP) foundry.utils.setProperty(itemData, `flags.${scope}.grantedBy`, grantFor(group));
+    const owner = exists && abilityOwner(groupedAbility(item, scope), groupOwners(sheet.actor));
+    if (exists && group !== groupKey(owner)) return item.setFlag(scope, "grantedBy", grantFor(group));
   }
   if (item.id === targetId) return;
   if (!exists && item.type === "class" && sheet.actor.type === "character") return onDropClass(sheet, itemData);

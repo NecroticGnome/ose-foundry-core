@@ -1,6 +1,7 @@
 /**
  * @file Extend the basic ActorSheet with some very simple modifications
  */
+import { abilityOwner, groupedAbility, groupKey, groupOwners } from "../classes/ability-groups";
 import { describeDerivation } from "../classes/derive";
 import { advancedHitDiceOn, applyAdvancedHd } from "../classes/hit-dice";
 import { currentRows } from "../classes/tables";
@@ -139,6 +140,7 @@ export default class OseActorSheetCharacter extends OseActorSheet {
       tables: this.#classTables(c),
       collapsed: this.#collapsedClasses.has(c.id),
     }));
+    for (const c of data.classes) c.hasDetails = c.tables.length > 0;
     data.anyCanLevelUp = data.classes.some((c) => c.canLevelUp);
     const advanced = advancedHitDiceOn();
     const hdParts = system.classes.flatMap((c) =>
@@ -148,7 +150,11 @@ export default class OseActorSheetCharacter extends OseActorSheet {
     );
     data.hdParts = hdParts.length > 1 ? hdParts : null;
     const race = system.race;
-    data.race = race ? { id: race.id, name: race.name, img: race.img } : null;
+    data.race = race
+      ? { id: race.id, name: race.name, img: race.img, collapsed: this.#collapsedClasses.has(race.id) }
+      : null;
+    data.groupAbilities = game.settings.get(game.system.id, "groupAbilities");
+    if (data.groupAbilities) this.#groupAbilities(data);
     data.derivedFromClasses = system.derivedFromClasses;
     data.slotsEditable = !system.derivedFromClasses;
     const pooled = system.spellPools?.length > 1 || system.unallocatedSpells?.length > 0;
@@ -171,6 +177,19 @@ export default class OseActorSheetCharacter extends OseActorSheet {
           hd: system.hp.hd,
         })
       : {};
+  }
+
+  // Move each ability under the class or race it belongs to.
+  #groupAbilities(data) {
+    const groups = [...data.classes, ...(data.race ? [data.race] : [])];
+    const owners = groupOwners(this.actor).map((o) => ({ ...o, group: groups.find((g) => g.id === o.id) }));
+    for (const o of owners) Object.assign(o.group, { abilities: [], groupKey: groupKey(o) });
+    data.abilities = data.abilities.filter((a) => {
+      const owner = abilityOwner(groupedAbility(a, game.system.id), owners);
+      owner?.group.abilities.push(a);
+      return !owner;
+    });
+    for (const { group } of owners) group.hasDetails ||= group.abilities.length > 0;
   }
 
   #saveValues() {
