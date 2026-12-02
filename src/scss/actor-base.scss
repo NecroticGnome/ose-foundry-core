@@ -138,6 +138,16 @@
         bottom: -2px;
         left: 12px;
       }
+      .title-control {
+        position: absolute;
+        right: 6px;
+        top: 0;
+        font-size: 10px;
+        visibility: hidden;
+      }
+      &:hover .title-control {
+        visibility: visible;
+      }
       &.notify {
         input {
           font-weight: bold;

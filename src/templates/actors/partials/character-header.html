@@ -50,6 +50,11 @@
         data-dtype="String"
       />
       <label>{{localize 'OSE.details.title'}}</label>
+      {{#if titleStored}}
+      <a class="title-control" data-action="clearTitle" data-tooltip="OSE.details.titleClear"><i class="fa-solid fa-xmark"></i></a>
+      {{else if titleCleared}}
+      <a class="title-control" data-action="resetTitle" data-tooltip="OSE.details.titleReset"><i class="fa-solid fa-rotate-left"></i></a>
+      {{/if}}
     </li>
     {{/if}}
     {{#if isOwnerOrObserver}}

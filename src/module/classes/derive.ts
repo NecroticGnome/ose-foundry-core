@@ -33,6 +33,16 @@ export const summariseClasses = (classes: ClassLike[]) => {
   };
 };
 
+// A manually set title (including blank), otherwise the classes' level titles.
+export const characterTitle = (stored: string, classTitles: string[], useClassTitles = true) =>
+  stored || (useClassTitles ? classTitles.filter(Boolean).join(" / ") : "");
+
+export const titleEdit = (submitted: string, stored: string, shown: string) => {
+  if (!stored && submitted === shown) return { store: false };
+  if (!submitted && shown) return { store: true, classTitles: false };
+  return { store: true };
+};
+
 export const deriveFromClasses = (classes: ClassLike[], advanced = false): Derived | null => {
   const rows = classes.flatMap((c) => {
     const row = levelRow(c.system.levels, c.system.level);

@@ -2,7 +2,7 @@
  * @file Extend the basic ActorSheet with some very simple modifications
  */
 import { abilityOwner, groupedAbility, groupKey, groupOwners } from "../classes/ability-groups";
-import { describeDerivation } from "../classes/derive";
+import { describeDerivation, titleEdit } from "../classes/derive";
 import { advancedHitDiceOn, applyAdvancedHd } from "../classes/hit-dice";
 import { currentRows } from "../classes/tables";
 import OSE from "../config";
@@ -36,6 +36,8 @@ export default class OseActorSheetCharacter extends OseActorSheet {
       toggleClassTables: OseActorSheetCharacter._onToggleClassTables,
       rollClassSkill: OseActorSheetCharacter._onRollClassSkill,
       dismissWarning: OseActorSheetCharacter._onDismissWarning,
+      clearTitle: OseActorSheetCharacter._onClearTitle,
+      resetTitle: OseActorSheetCharacter._onResetTitle,
     },
   };
 
@@ -121,6 +123,8 @@ export default class OseActorSheetCharacter extends OseActorSheet {
     data.enrichedNotes = await TextEditor.enrichHTML(this.actor.system.details.notes, enrichOptions);
 
     this._prepareClasses(data);
+    data.titleStored = !!this.actor._source.system.details.title;
+    data.titleCleared = this.actor.flags[game.system.id]?.classTitles === false;
 
     return data;
   }
@@ -205,8 +209,14 @@ export default class OseActorSheetCharacter extends OseActorSheet {
     const data = super._processFormData(event, form, formData);
     // Prevent the automatic class title from being saved to the character data.
     const details = data.system?.details;
-    if (!this.actor._source.system.details.title && details?.title === this.actor.system.details.title) {
-      delete details.title;
+    if (details && "title" in details) {
+      const edit = titleEdit(
+        details.title ?? "",
+        this.actor._source.system.details.title ?? "",
+        this.actor.system.details.title,
+      );
+      if (!edit.store) delete details.title;
+      if (edit.classTitles === false) foundry.utils.setProperty(data, `flags.${game.system.id}.classTitles`, false);
     }
     // Likewise skills raised by abilities.
     const exploration = data.system?.exploration ?? {};
@@ -413,5 +423,15 @@ export default class OseActorSheetCharacter extends OseActorSheet {
   static _onDismissWarning(_event, target) {
     const item = this._getItemFromActor(target);
     if (this.isEditable && item) return item.dismissWarning(target.dataset.key, this.actor.system.warningContext);
+  }
+
+  static _onClearTitle() {
+    if (!this.isEditable) return;
+    return this.actor.update({ "system.details.title": "", [`flags.${game.system.id}.classTitles`]: false });
+  }
+
+  static _onResetTitle() {
+    if (!this.isEditable) return;
+    return this.actor.update({ "system.details.title": "", [`flags.${game.system.id}.-=classTitles`]: null });
   }
 }
