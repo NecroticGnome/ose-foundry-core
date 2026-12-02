@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { deriveFromClasses, describeDerivation, summariseClasses } from "../derive";
+import { characterTitle, deriveFromClasses, describeDerivation, summariseClasses, titleEdit } from "../derive";
 import type { ClassLevelRow } from "../progression";
 
 const r = (thac0: number, death: number, xp = 0, spellSlots: Record<string, number> = {}): ClassLevelRow => ({
@@ -77,4 +77,23 @@ describe("summariseClasses", () => {
     });
   });
   it("returns null without classes", () => expect(summariseClasses([])).toBeNull());
+});
+
+describe("characterTitle", () => {
+  it("uses the class titles until one is set", () => {
+    expect(characterTitle("", ["Warrior", "Seer"])).toBe("Warrior / Seer");
+    expect(characterTitle("Lord", ["Warrior"])).toBe("Lord");
+  });
+  it("stays blank once class titles are turned off (#224)", () =>
+    expect(characterTitle("", ["Warrior"], false)).toBe(""));
+});
+
+describe("titleEdit", () => {
+  it("doesn't store an unchanged class title", () =>
+    expect(titleEdit("Warrior", "", "Warrior")).toEqual({ store: false }));
+  it("turns class titles off when the shown title is erased (#224)", () => {
+    expect(titleEdit("", "", "Warrior")).toEqual({ store: true, classTitles: false });
+    expect(titleEdit("", "Lord", "Lord")).toEqual({ store: true, classTitles: false });
+  });
+  it("stores a typed title", () => expect(titleEdit("Lord", "", "Warrior")).toEqual({ store: true }));
 });

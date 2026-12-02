@@ -71,6 +71,8 @@
   "OSE.details.name": "Name",
   "OSE.details.class": "Class",
   "OSE.details.title": "Title",
+  "OSE.details.titleClear": "Clear title",
+  "OSE.details.titleReset": "Use automatic class title",
   "OSE.details.alignment": "Alignment",
   "OSE.details.level": "Level",
   "OSE.details.experience.base": "Experience",

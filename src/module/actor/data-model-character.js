@@ -2,7 +2,7 @@
  * @file The data model for Actors of type Character.
  */
 import { deriveTables } from "../classes/actor-tables";
-import { deriveFromClasses, summariseClasses } from "../classes/derive";
+import { characterTitle, deriveFromClasses, summariseClasses } from "../classes/derive";
 import { clampRaceModifier, readChanges } from "../classes/effects";
 import { advancedHitDiceOn } from "../classes/hit-dice";
 import { primeReqBonus, SAVE_KEYS, scoreValues } from "../classes/progression";
@@ -32,12 +32,11 @@ export default class OseDataModelCharacter extends foundry.abstract.TypeDataMode
         ...this.details,
         level: summary.level,
         class: summary.className,
-        title:
-          this.details.title ||
-          classes
-            .map((c) => c.system.title)
-            .filter(Boolean)
-            .join(" / "),
+        title: characterTitle(
+          this.details.title,
+          classes.map((c) => c.system.title),
+          this.parent?.flags?.[game.system.id]?.classTitles !== false,
+        ),
         xp: { ...this.details.xp, value: summary.xp, next: summary.xpNext ?? summary.xp },
       };
     }
