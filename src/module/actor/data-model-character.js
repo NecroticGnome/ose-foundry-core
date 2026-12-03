@@ -235,6 +235,7 @@ export default class OseDataModelCharacter extends foundry.abstract.TypeDataMode
         id: w.id,
         name: w.name,
         tags: (w.system.tags ?? []).map((t) => t.value),
+        granted: !!w.getFlag(game.system.id, "grantedBy"),
       })),
       // Requirements are checked against the rolled scores, before race or class adjustments.
       scores: Object.fromEntries(

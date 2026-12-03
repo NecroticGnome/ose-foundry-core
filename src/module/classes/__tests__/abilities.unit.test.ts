@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isAbilityOwned } from "../abilities";
+import { isAbilityOwned, isGrantable } from "../abilities";
 
 const owned = [
   { name: "Combat", requirements: "fighter", source: "" },
@@ -19,5 +19,16 @@ describe("isAbilityOwned", () => {
     expect(isAbilityOwned(owned, { name: "Backstab", requirements: "", uuid: "Compendium.x.abilities.Item.bs" })).toBe(
       true,
     );
+  });
+});
+
+describe("isGrantable", () => {
+  it("counts abilities and other items a class or race can grant", () => {
+    expect(isGrantable("ability")).toBe(true);
+    expect(isGrantable("weapon")).toBe(true);
+  });
+  it("leaves out the classes and races themselves", () => {
+    expect(isGrantable("class")).toBe(false);
+    expect(isGrantable("race")).toBe(false);
   });
 });
