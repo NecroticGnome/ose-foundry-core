@@ -83,6 +83,12 @@ describe("computeWarnings", () => {
     expect(keys(input({ classes: [cleric, cls()], equippedWeapons: [sword] }))).toEqual([]);
   });
 
+  it("doesn't warn about weapons a class or race granted", () => {
+    const cleric = cls({ weapons: ["blunt"] });
+    const breath = { id: "b", name: "Breath Weapon", tags: [], granted: true };
+    expect(keys(input({ classes: [cleric], equippedWeapons: [breath] }))).toEqual([]);
+  });
+
   it("matches weapons by tag", () => {
     const druid = cls({ weapons: ["blunt"] });
     expect(keys(input({ classes: [druid], equippedWeapons: [{ id: "c", name: "Cudgel", tags: ["Blunt"] }] }))).toEqual(

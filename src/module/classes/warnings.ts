@@ -38,7 +38,7 @@ export interface WarningInput {
   classes: ClassInput[];
   race: RaceInput | null;
   equippedArmour: ArmourInput[];
-  equippedWeapons: { id: string; name: string; tags: string[] }[];
+  equippedWeapons: { id: string; name: string; tags: string[]; granted?: boolean }[];
   scores: Record<string, number>;
   unallocatedSpells: { id: string; name: string }[];
   abilities: { id: string; name: string; requirements: string }[];
@@ -156,6 +156,7 @@ export const computeWarnings = (input: WarningInput): Warning[] => {
     if (blocking) out.push(warn("stealth", cls.id, { cls: cls.name, item: blocking.name }));
   }
   for (const weapon of restricted ? input.equippedWeapons : []) {
+    if (weapon.granted) continue; // a class or race's own Item
     if (!classes.some((c) => allowsWeapon(c, weapon))) out.push(warn("weapon", weapon.id, { item: weapon.name }));
   }
   classes.forEach((cls, i) => {

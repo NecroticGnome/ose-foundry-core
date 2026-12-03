@@ -1,4 +1,4 @@
-import { isAbilityOwned } from "../classes/abilities";
+import { isAbilityOwned, isGrantable } from "../classes/abilities";
 import { statChanges } from "../classes/changes";
 import { abilitiesGrantedBy } from "../classes/granted";
 import { advancedHitDiceOn, applyAdvancedHd } from "../classes/hit-dice";
@@ -384,7 +384,7 @@ export default class OseActor extends Actor {
   async offerAbilities(item, level, { upTo = false, confirm = true } = {}) {
     if (confirm && !game.settings.get(game.system.id, "promptAddClassAbilities")) return;
     const owned = this.items
-      .filter((i) => i.type === "ability")
+      .filter((i) => isGrantable(i.type))
       .map((i) => ({
         name: i.name,
         requirements: i.system.requirements ?? "",
@@ -432,7 +432,7 @@ export default class OseActor extends Actor {
       if (doc) links.push({ uuid, name: doc.name, requirements: doc.system?.requirements ?? "" });
     }
     const owned = this.items
-      .filter((i) => i.type === "ability")
+      .filter((i) => isGrantable(i.type))
       .map((i) => ({
         id: i.id,
         name: i.name,

@@ -7,6 +7,9 @@ export interface OwnedAbility {
   source: string;
 }
 
+// Classes and races grant abilities and other items but not each other.
+export const isGrantable = (type: string) => type !== "class" && type !== "race";
+
 const key = (name: string, requirements: string) => `${name}|${requirements}`.toLocaleLowerCase().trim();
 
 // Same compendium source, or same name for the same class.
