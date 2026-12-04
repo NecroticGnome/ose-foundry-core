@@ -5,7 +5,7 @@ import copy from "rollup-plugin-copy";
 
 const { id: systemId } = JSON.parse(readFileSync("./system.json", "utf-8"));
 
-const staticFileFolders = ["lang", "packs", "templates"];
+const staticFileFolders = ["lang", "templates"];
 
 export default {
   input: "src/ose.js",
@@ -26,10 +26,10 @@ export default {
       },
     }),
     copy({
-      targets: staticFileFolders.map((folderName) => ({
-        src: `src/${folderName}`,
-        dest: "dist",
-      })),
+      targets: [
+        ...staticFileFolders.map((folderName) => ({ src: `src/${folderName}`, dest: "dist" })),
+        { src: ["src/packs/*", "!src/packs/_source"], dest: "dist/packs" },
+      ],
     }),
   ],
 };

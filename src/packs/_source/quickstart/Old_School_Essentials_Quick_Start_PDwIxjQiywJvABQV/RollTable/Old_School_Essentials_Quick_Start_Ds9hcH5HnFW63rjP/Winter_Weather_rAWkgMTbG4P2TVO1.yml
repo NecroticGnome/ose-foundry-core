@@ -1,0 +1,135 @@
+_id: rAWkgMTbG4P2TVO1
+name: Winter Weather
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 2d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: pCSKgsEH8j0vXD9m
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>Heavy snowfall, freezing temperatures, icy terrain. (Movement rate is
+      halved.)</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: Q0g8CAKK7KqHwZ7Y
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Light snowfall or cold rain.</p>
+    weight: 1
+    range:
+      - 3
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: W4mX21dToP3dw1tz
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Sunny, mild temperatures.</p>
+    weight: 1
+    range:
+      - 6
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: Feb0vbrdbSSxslGD
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Grey skies, chill, biting wind.</p>
+    weight: 1
+    range:
+      - 9
+      - 11
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: zoWJlCi2lUh6ZO1p
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Freezing temperatures, icy terrain. (Movement rate is halved.)</p>
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

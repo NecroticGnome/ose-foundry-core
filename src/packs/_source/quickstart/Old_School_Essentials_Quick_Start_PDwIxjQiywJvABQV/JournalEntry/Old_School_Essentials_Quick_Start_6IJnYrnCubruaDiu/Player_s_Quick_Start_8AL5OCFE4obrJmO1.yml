@@ -1,0 +1,2726 @@
+_id: 8AL5OCFE4obrJmO1
+name: Player’s Quick-Start
+pages:
+  - _id: SXJLxSAnb5InCRDo
+    name: Rules Cheat Sheet
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The most commonly used game rules are summarised below, with page
+        references to the full
+        explanations.</p><h2>@UUID[.6q12BEM2aGgTAuHl#rolling-dice]{Dice}</h2><p><strong>Target
+        number rolls:</strong> Roll the specified die, add any modifiers, aim to
+        equal or beat the target number.</p><p><strong>Chance-in-6
+        rolls:</strong> Roll [[/r 1d6]], aim to roll equal or under the
+        specified chance.</p><p><strong>Percentage chance rolls:</strong> Roll
+        two d10s (one for “tens” and one for “ones”), aim to roll equal or under
+        the specified chance. Two 0s means
+        100.</p><h2>@UUID[.ZRWdmcqK3T5qhnLJ]{Basic Game
+        Statistics}</h2><p><strong>Hit points (hp):</strong> Ability to avoid
+        dying. Reduced when damaged. 0 = death.</p><p><strong>Armour Class
+        (AC):</strong> Ability to avoid being hit in combat. Higher is harder to
+        hit.</p><p><strong>Ability scores:</strong> Strength, Intelligence,
+        Wisdom, Dexterity, Constitution, Charisma. 9–12 is average, 3–8 incurs
+        penalties, 13–18 grants bonuses.</p><p><strong>Saving throws:</strong>
+        Targets to roll against when affected by certain hazards (e.g. poison,
+        spells). Higher is harder to avoid.</p><h2>Time and
+        Movement</h2><p>Character sheets and monster stats
+        list:</p><p>@UUID[.spbWVAiEjoCzLhvb]{Exploration movement}: Feet per
+        turn (10 mins) when exploring
+        dungeons.</p><p>@UUID[.OGauw3gCktoeDbgv#combat-movement]{Combat
+        movement}: Feet per round (10 secs) when in combat.</p><h2>Adventuring
+        Skills</h2><p>Any character can try these, with the chance-in-6 listed
+        on character sheet.</p><p>@UUID[.spbWVAiEjoCzLhvb#doors]{Barge stuck
+        door}: Failure alerts any monsters on the other
+        side.</p><p>@UUID[.spbWVAiEjoCzLhvb#search-for-traps]{Find room traps}:
+        Search a 10′ × 10′ area for pits, pressure plates, and similar traps.
+        One attempt per character per
+        area.</p><p>@UUID[.spbWVAiEjoCzLhvb#search-for-secret-doors]{Find secret
+        doors}: Search a 10′ × 10′ area for hidden or secret doors. One attempt
+        per character per area.</p><p>@UUID[.spbWVAiEjoCzLhvb]{Hear noise}:
+        Listen for subtle sounds of monsters on the other side. One attempt per
+        character per door.</p><h2>Encounters and
+        Combat</h2><p>@UUID[.x4qC3czOEpUtizPr#1.-surprise]{Surprise}: When two
+        sides meet, the referee determines if either is already aware of the
+        other’s presence. Unaware sides have a [2-in-6](chance:2) chance of
+        being surprised: cannot move or act for 1
+        round.</p><p>@UUID[.x4qC3czOEpUtizPr#monster-reaction-roll]{Reaction
+        rolls}: If monsters’ initial disposition towards characters is unclear,
+        the referee may roll [[/r 2d6]] and consult the reaction
+        table.</p><p>@UUID[.OGauw3gCktoeDbgv#2.-initiative]{Initiative}: Each
+        side rolls [[/r 1d6]]. Highest goes first. Re-roll
+        ties.</p><p>@UUID[.2ZVbdba920KQUBGM#attack-rolls-(or-hit-rolls)]{Attack
+        rolls}: Roll [[/r 1d20]] + modifiers (Strength for melee, Dexterity for
+        missile) against the defender’s Armour Class. Equal or higher = hit;
+        roll
+        damage.</p><p>@UUID[.2ZVbdba920KQUBGM#attack-rolls-(or-hit-rolls)]{Damage
+        rolls}: Die to roll depends on type of attack (e.g. fists [[/r 1d2]],
+        bow [[/r 1d6]], sword [[/r 1d8]]). Subtract damage from defender’s hit
+        points. 0 hp =
+        death.</p><p>@UUID[.2ZVbdba920KQUBGM#saving-throws-(or-saves)]{Saving
+        throws}: Roll [[/r 1d20]] against the target for the specified category
+        of hazard. Equal or higher = avoid
+        hazard.</p><p>@UUID[.OGauw3gCktoeDbgv#combat-actions]{Morale checks}: If
+        monsters are losing a battle, roll [[/r 2d6]] against their morale
+        score. Equal or lower = keep fighting; higher = surrender or
+        flee.</p><h2>@UUID[.h1npDFPXuaJYpLZv#experience-point-awards]{Experience
+        and Levelling}</h2><p><strong>Experience points (XP):</strong> For
+        defeating monsters and recovering treasure (1gp = 1 XP). Awarded on
+        returning to town.</p><p><strong>Levelling:</strong> Upon accumulating
+        enough XP for next level, as listed on character sheet.</p>
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: uJ0iTB4b5FJJQJoI
+    name: Credits
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>Writing:</strong> Gavin Norman, Chance
+        Dudinack.</p><p><strong>Editing:</strong> Noah Green, Gavin Norman.
+        <strong>Layout:</strong> Gavin Norman. <strong>Cover art:</strong> Jacob
+        Fleming.</p><p><strong>Interior art:</strong> Felipe Faria, Chris Huth,
+        Kennon James, Lucas Korte, Mark Lyons, William McAusland, Juan Ochoa,
+        Peter Pagano, Matt Ray, Frank Scacalossi, Glynn Seal, DC
+        Stow.</p><p><strong>Inspiration:</strong> Deepest gratitude to the
+        pioneers Gary Gygax, Dave Arneson, John Eric Holmes, Tom Moldvay, Steve
+        Marsh, Dave Cook, Frank Mentzer, Erol Otus, Jeff
+        Easley.</p><p><strong>Foundry VTT Conversion</strong>: Blair
+        McMillan</p><p></p><img
+        src="systems/ose/assets/quickstart/art/players-03-1.webp">
+    sort: 200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: QHMdxjr8CZECN8vY
+    name: Legal
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p>The content provided as part of the Old-School Essentials Quick-Start
+        is used with permission and remains the copyright of its respective
+        owners. It is not licensed under the GPL or OGL.</p><p>Text and design ©
+        Necrotic Gnome 2026.<br />Cover illustration © Necrotic Gnome 2026.<br
+        />Unless noted otherwise, all interior illustrations © Necrotic Gnome
+        2026.<br />Dimitri © Fontalicious – Derivative Versions © Font Bros. –
+        www.fontbros.com.<br />Economica © TipoType – Derivative Versions © Font
+        Bros. – www.fontbros.com.</p><p>Old-School Essentials is a trademark of
+        Necrotic Gnome. This work includes material taken from the System
+        Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and
+        available at
+        https://dnd.wizards.com/resources/systems-reference-document. The SRD
+        5.1 is licensed under the Creative Commons Attribution 4.0 International
+        License available at
+        https://creativecommons.org/licenses/by/4.0/legalcode. Necrotic Gnome is
+        not affiliated with Wizards of the Coast, holder of the Dungeons &amp;
+        Dragons trademark.</p>
+    sort: 250000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Oe7DRjZcuzefRDdb
+    name: 'Part 1: Getting Started'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: ''
+    sort: 300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: vweIuOWekuSPZsDS
+    name: Welcome Adventurer!
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><em>In the dead of night, a horrible, acid-spitting monster attacks
+        the town where you have been staying and kills several locals before
+        being slain. In the light of day, the people of the town gather round
+        the corpse: a grotesque beast with bristling spines, slimy tentacles,
+        and great snapping jaws. The monster left a muddy trail in its wake,
+        which the townsfolk say leads towards the ruins of an ancient beast cult
+        temple in the nearby forest. The town elders call for volunteers to
+        follow the trail, locate the beast’s lair, and ensure there is no
+        further danger. As bold adventurers short on coin, you agree to explore
+        the ruins, hoping to also pilfer some of the lost treasures said to be
+        interred within. The monster’s trail winds through the forest to a
+        clearing, where you find a stony crag chiselled into the shape of a
+        gigantic ape head. Inside its gaping, fanged mouth, a stair descends
+        into darkness.</em></p><h2>Ready for Adventure?</h2><p>This
+        <em>Quick-Start</em> is a gateway into the thrilling world of fantasy
+        role-playing games (RPGs). RPGs are founded on imagination, where
+        players have ongoing adventures in a world of swords and sorcery. One
+        person, the referee, describes the situation players find themselves in,
+        and the players respond by describing how they react. The game’s rules
+        help to adjudicate what happens next.</p><h2>About Old-School
+        RPGs</h2><p>This book teaches the basic rules of the
+        <em><strong>Old-School Essentials</strong></em>
+        (<em><strong>OSE</strong></em>) game. <em><strong>OSE</strong></em> is a
+        game of fantastic adventure inspired by 1970s and 1980s editions of
+        <em>Dungeons &amp; Dragons</em>, from the early days of the fantasy
+        role-playing hobby. Games of this era (known as <em><strong>old-school
+        RPGs</strong></em>) have a particular style that distinguishes them from
+        more modern games, and are still popular today. Some of the main
+        features of old-school RPGs are as
+        follows.</p><p><strong>Peril:</strong> Monsters, traps, and weird magic
+        conspire to harm and kill adventurers. The challenge and fun of the game
+        are to survive in the face of danger.</p><p><strong>Treasure:</strong>
+        Players advance in the game by retrieving treasure from ruins and
+        subterranean dungeons. Treasure is usually guarded by traps or fearsome
+        monsters. Stealth, negotiation, and trickery are all valid ways of
+        acquiring treasure, in addition to slaying the monsters that guard
+        it.</p><p><strong>Challenge:</strong> More dangerous monsters lurk
+        deeper underground and guard more valuable treasures. Players can decide
+        to try their luck by delving into deeper dungeon
+        levels.</p><p><strong>Creativity:</strong> Ingenuity and careful
+        exploration are rewarded. Players are encouraged to think outside the
+        box and come up with creative plans to survive and get their hands on
+        valuable loot.</p><p><strong>Rulings:</strong> The game’s rules are a
+        framework for the most common situations, but do not cover all
+        eventualities. In other cases, the referee imagines the situation and
+        uses common sense to resolve it.</p><h2>Starting Play</h2><p>First of
+        all, you need a group of around 4–7 friends who want to play. One person
+        must be the <em><strong>referee</strong></em>—the keeper of the
+        adventure’s secrets (described in the accompanying
+        @UUID[JournalEntry.IbNWIIRnug528cWk]{Referee’s Quick-Start}), lead
+        storyteller, and judge of the game’s rules. This is the most important,
+        creative, and engaging role in the game, but requires more reading and
+        preparation time. The other participants are
+        <em><strong>players</strong></em>, each taking on the role of an
+        adventurer exploring the ruined beast cult temple. This
+        <em>Quick-Start</em> presents seven pre-made adventurers to choose
+        from.</p><h2>What to Read First</h2><p>Before you start play, it is
+        important to read the basic game rules. Reading Parts 1 and 2 of this
+        book will put you in good stead. Here’s what’s
+        covered.</p><ol><li><p><strong>Choosing a character:</strong>
+        @UUID[.xBFo46hhXSCaljch]{Pages 4–21} guide you through choosing one of
+        seven characters and understanding their game
+        statistics.</p></li><li><p><strong>Basic rules:</strong>
+        @UUID[.3NEWwGOcEmVGgPvK]{Pages 22–25} explain the basics of how to play,
+        different types of dice rolls, and the most commonly used game
+        rules.</p></li><li><p><strong>Situational rules:</strong>
+        @UUID[.spbWVAiEjoCzLhvb]{Pages 26–33} provide rules for dungeon
+        exploration, encounters with monsters, combat, magic, and returning to
+        the safety of town to rest and
+        re-equip.</p></li><li><p><strong>Equipment:</strong>
+        @UUID[.CX5IAxhplJWaUSx5]{Pages 34–37} describe adventuring gear,
+        weapons, and armour that characters might use during their
+        adventures.</p></li></ol><h3>For the Referee</h3><p>The referee should
+        also read the accompanying
+        @UUID[JournalEntry.IbNWIIRnug528cWk]{Referee’s Quick-Start}, which has
+        guidelines on how to prepare and run the adventure.</p><h2>The Full
+        Old-School Essentials Game</h2><p>This <em>Quick-Start</em> presents a
+        slightly simplified version of the <em><strong>OSE</strong></em> rules,
+        designed to help beginners learn the system. For more information on the
+        full game see
+        @UUID[.vweIuOWekuSPZsDS#the-full-old-school-essentials-game]{The Full
+        Old-School Essentials Game}.</p><h2>Familiar With Modern Editions of
+        Dungeons &amp; Dragons?</h2><p>The rules and play style of old-school
+        RPGs differ somewhat from modern games like <em>D&amp;D 5th
+        Edition</em>, emphasising exploration, peril, and problem solving over
+        rules mastery and powerful characters. If you’re coming to old-school
+        gaming from more modern games, check out the advice on
+        @UUID[.qIU8a8ywQotEtQR6]{The Old-School Play Style}.</p><h2>Required
+        Materials</h2><p>In addition to this <em>Quick-Start</em>, all players
+        need the items listed below. Players can share, but it is more
+        convenient if each person has their
+        own.</p><ul><li><p><strong>Dice:</strong> A set of standard RPG dice,
+        including 4-sided, 6-sided, 8-sided, 10-sided, 12-sided, and 20-sided
+        dice.</p></li><li><p><strong>Character sheet:</strong> A sheet to record
+        character details. It’s recommended to print out the two pages about
+        your character to refer to during the
+        game.</p></li><li><p><strong>Notebook:</strong> Pencils, blank paper,
+        and gridded paper (or equivalent software) for making notes and
+        mapping.</p></li></ul><div class="ose-notice"><p>You are using Foundry
+        VTT which provides the required materials built into this system, but
+        some players may wish to adopt a hybrid approach, combining physical and
+        digital.</p></div><p></p><h2>Further
+        Reading</h2><p>@UUID[.8KaRsl19TTwHS4Ws]{Part 3} of this book has
+        additional guidance that you can read as you become more experienced
+        with the game.</p>
+    sort: 400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: xBFo46hhXSCaljch
+    name: Choose Your Character
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Each player takes on the role of a single character in the game. This
+        <em>Quick-Start</em> includes seven pre-generated characters to choose
+        from. Their abilities, personalities, strengths, and weaknesses are
+        summarised here. Discuss which character you are interested in with the
+        other players and decide which character you are each going to play.
+        When all players have picked a character, your party is ready for
+        adventure! It’s recommended to print out the two pages about your
+        character (your <em><strong>character sheet</strong></em>) to refer to
+        during the game. See @UUID[.ZRWdmcqK3T5qhnLJ]{Reading Your Character
+        Sheet} for an explanation of the information you see on the character
+        sheets.</p><h2 style="clear:both">@UUID[.jhCNDe7D1xtillgu]{Varus —
+        Cleric}</h2><img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-06-1.webp"><p>A devout
+        warrior-priest of the Black Alderman, god of skulls. You are a capable
+        fighter and can wield magic to repel undead monsters. However, you must
+        act in accordance with the tenets of your deity, and holy edicts forbid
+        you from using bladed
+        weapons.</p><p>@UUID[Actor.r586xGb5YcbgGqCa]{Varus}</p><h2
+        style="clear:both">@UUID[.dI71gBebOQogkCXJ]{Besmar — Dwarf}</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-06-2.webp"><p>A proud
+        dwarf raised in the mines of Minitol. A life underground has given you
+        the ability to see in the dark and allows you to more easily detect
+        traps and construction tricks. You are exceptionally hardy and a capable
+        fighter, but you cannot wield larger weapons due to your short
+        stature.</p><p>@UUID[Actor.P45WP6CI61Bzzjx4]{Besmar}</p><p></p><h2
+        style="clear:both">@UUID[.DmZuT0GUjY5OZVeA]{Dragonfly — Elf}</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-06-3.webp"><p>An aloof
+        and mysterious elf warrior obsessed with learning the secrets of dark
+        magic. You can wield both sword and spell with equal potency, but your
+        many skills make advancement slow. Your keen hearing and eyesight allow
+        you to more easily detect secret doors, and your innate magic makes you
+        immune to the paralysing touch of
+        ghouls.</p><p>@UUID[Actor.kAOpEbsMLInZzQCA]{Dragonfly}</p><h2
+        style="clear:both">@UUID[.IatAEppm7hAyUWxs]{Korag — Fighter}</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-07-2.webp"><p>A barbarian
+        of the northern mountains on a quest for revenge against orc raiders.
+        You are a skilled warrior able to wield all types of weapons and armour,
+        but lack any magic or other special
+        abilities.</p><p>@UUID[Actor.SD7uo3EFB01LFQnN]{Korag}</p><h2
+        style="clear:both">@UUID[.LrfyvHVCOlYWR3nD]{Janari —
+        Magic-User}</h2><img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-07-1.webp"><p>A former
+        street rat seeking tutelage in the arcane arts. You have limited combat
+        ability and cannot wear armour. Though you only know one spell—an
+        enchantment of magical slumber—as you advance, you will gain access to
+        powerful spells and magic
+        items.</p><p>@UUID[Actor.LB5bMKdBVt11bt7C]{Janari}</p><p></p><h2
+        style="clear:both">@UUID[.JBi7wjjFkiSkUhTR]{Erskine — Halfling}</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-07-3.webp"><p>A
+        travelling performer with a lust for adventure. Your small stature
+        allows you to better avoid danger and hide from the sight of the bigger
+        folk. You can wear any armour, but your size prevents you from wielding
+        large
+        weapons.</p><p>@UUID[Actor.T8OQdvasNrOOPN5q]{Erskine}</p><p></p><h2
+        style="clear:both">@UUID[.bVPGFbvbKQriIbTP]{Zorra — Thief}</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-07-4.webp"><p>A cat
+        burglar seeking fortune and an escape from past crimes. You possess a
+        wide range of adventuring skills that other characters do not, and
+        advance more quickly. However, you lack strong combat ability and must
+        rely on stealth and deceit to overcome your
+        foes.</p><p>@UUID[Actor.RI5Mu87axoCcC70Z]{Zorra}</p><p
+        style="clear:both"></p>
+    sort: 500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: ZRWdmcqK3T5qhnLJ
+    name: Reading Your Character Sheet
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Character sheets are divided into ten sections, each noting different
+        details about the character, including various numbers and statistics
+        used in the game. Each of these sections is explained here.</p><p><img
+        src="systems/ose/assets/quickstart/art/character-sheet-1.webp"
+        style="width:48%;display:inline-block"> <img
+        src="systems/ose/assets/quickstart/art/character-sheet-2.webp"
+        style="width:48%;display:inline-block"></p><p>[Take the
+        tour](tour:character-sheet)</p><h2>1. Name and Class</h2><p>Your name
+        and character class. Classes represent simple fantasy archetypes of
+        different adventuring professions and cultures—for example, a thief or a
+        dwarf.</p><h2>2. Background</h2><p>A brief telling of your origins,
+        personal history, goals, and what led you to take up a life of
+        adventure.</p><h2>3. Class Abilities</h2><img
+        style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-08-1.webp"><p>Any special
+        abilities you can use due to your class, including the
+        following.</p><p><strong>Armour training:</strong> The types of armour
+        you can use.</p><p><strong>Weapons training:</strong> The types of
+        weapons you can use.</p><p><strong>Languages:</strong> The fantasy
+        languages you know how to speak. All characters can speak the Common
+        tongue used by most intelligent creatures. Some characters can speak
+        additional languages, allowing them to speak with a wider range of
+        creatures when adventuring.</p><h2>4. Equipment</h2><p>Gear that you
+        carry with you on adventures, including armour, weapons, and special
+        tools. Adventuring gear is explained in
+        @UUID[.CX5IAxhplJWaUSx5]{Adventuring Gear} and armour and weapons in
+        @UUID[.L09BA3Isy44xRYpk]{Armour &amp; Weapons}.</p><h2>5.
+        Combat</h2><p><strong>Hit points (hp):</strong> Your ability to avoid
+        dying. The higher your hit points, the more resilient you are. The
+        number listed is your maximum hit point total, when at full health.
+        Damage reduces your hit points. If you reach 0 hit points you die. Rest
+        and healing can restore lost hit points, but never above your maximum
+        value.</p><p><strong>Armour Class (AC):</strong> Your ability to avoid
+        being hit in combat. An unarmoured person has AC 10. Different types of
+        armour grant AC above 10. Higher AC is better.</p><h2>6. Ability
+        Scores</h2><p>Your defining physical and mental attributes. There are 6
+        abilities: Strength, Intelligence, Wisdom, Dexterity, Constitution, and
+        Charisma.</p><p><strong>Scores:</strong> Ability scores are listed as
+        numbers from 3 to 18, with 3 being the worst score possible and 18 the
+        best.</p><p><strong>Modifiers:</strong> Ability scores above 12 have an
+        associated bonus (+1 to +3) that is applied to various rolls in the
+        game. Likewise, scores below 9 have an associated penalty (–1 to
+        –3).</p><h2>7. Saving Throws</h2><p>Your ability to avoid perils such as
+        a snake’s venomous bite or a dragon’s fiery breath. The number listed
+        under each category of hazard is a target to equal or beat with a die
+        roll, so a lower saving throw number is better. Rolling saving throws is
+        explained in @UUID[.2ZVbdba920KQUBGM#saving-throws-(or-saves)]{Saving
+        Throws}.</p><h2>8. Movement</h2><p>The speed (in feet) at which you can
+        move around, determined by the weight of your
+        equipment.</p><p><strong>Dungeon exploration:</strong> The distance you
+        can move each game turn (approximately 10 minutes) when exploring a
+        perilous dungeon. This is a very slow rate of movement that accounts for
+        exploring in a dark, unknown environment, moving carefully and
+        stealthily, and drawing a map as you explore. See
+        @UUID[.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons}.</p><p><strong>Combat:</strong> The distance you can move each
+        round (approximately 10 seconds). Movement in combat is explained in
+        @UUID[.OGauw3gCktoeDbgv#combat-movement]{Combat Movement}.</p><h2>9.
+        Adventuring Skills</h2><p>Your chance of succeeding at various common
+        adventuring tasks. These are explained in
+        @UUID[.2ZVbdba920KQUBGM#adventuring-skills]{Adventuring
+        Skills}.</p><h2>10. Experience</h2><p>Your power and experience as an
+        adventurer are denoted by your <em><strong>level</strong></em>. You
+        begin play at 1st level—the lowest experience
+        level.</p><p><strong>Experience points (XP):</strong> The “score” you
+        accumulate in the game by defeating monsters and recovering
+        treasure.</p><p><strong>XP for next level:</strong> The experience point
+        total at which you advance to the next level, gaining hit points and
+        perhaps other abilities. Earning XP and levelling up are explained in
+        @UUID[.h1npDFPXuaJYpLZv]{Returning to Town}.</p><div
+        class="ose-notice"><h2>Updating Your Character</h2><p>Some of the
+        details on your character sheet will change as you play. For example,
+        you might shoot arrows at enemies, or you might lose hit points when
+        damaged. Use pencil to make any updates, so you can easily erase and
+        rewrite details.</p></div>
+    sort: 600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: jhCNDe7D1xtillgu
+    name: Varus—Cleric
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-10-1.webp"><p><strong>Human
+        warrior-priest with holy power against the undead</strong></p><p>After
+        your family of pig farmers was slain by lizardfolk raiders, you were
+        adopted by the cult of the Black Alderman. Raised in the Micmar Ossuary,
+        you were educated in funerary rites and the indexing of notable bones.
+        You now travel the world seeking the skulls of legendary beasts and
+        historic people as offerings to your temple. In spare moments, you
+        practise the art of mask-carving, seeking to replicate the visages of
+        lost heroes.</p><h2>Class Abilities</h2><p><strong>Armour
+        training:</strong> All plus shields</p><p><strong>Weapons
+        training:</strong> Club, mace, sling, staff, war hammer. (Holy edicts
+        forbid clerics to use sharp slashing or stabbing
+        weapons)</p><p><strong>Turning the undead:</strong> Brandish your holy
+        symbol to drive away undead monsters. Roll [[/r 2d6]], trying to equal
+        or beat a target number depending on the type of undead monster:
+        skeleton: 7, zombie: 9, ghoul: 11. On a success, targeted undead flee
+        from the area and will not harm you. The number affected depends on the
+        type of undead monster: [[/r 2d6]] skeletons, [[/r 1d6]] zombies or
+        ghouls</p><p><strong>Use divine magic items:</strong> You can use holy
+        magic items such as spell scrolls</p><p><strong>Religious
+        tenets:</strong> You must collect a tooth from defeated foes. For
+        particularly worthy foes, you must collect the whole
+        skull</p><p><strong>Languages:</strong>
+        Common</p><h2>Equipment</h2><p><strong>Plate mail (AC 16):</strong>
+        Studded with teeth</p><p><strong>Shield (+1 AC):</strong> Painted with a
+        skull</p><p><strong>Mace ([[/r 1d6]] damage):</strong> Skull
+        shaped</p><p><strong>Backpack:</strong> Black leather</p><p><strong>Holy
+        symbol:</strong> Silver skull</p><p><strong>Torches:</strong> 6 (burn
+        for 1 hour)</p><p><strong>Tinder box:</strong> Flint and steel for
+        lighting fires</p><p><strong>Belt pouch:</strong>
+        18gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>5</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>17</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>13</p></td><td><p><em>+1
+        to saving throws against
+        magic</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>8</p></td><td><p><em>–1
+        to hit point
+        rolls</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>13</p></td><td><p><em>+1
+        to reaction rolls talking with
+        monsters</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><p><strong>[Death / Poison
+        (D)](save:death)</strong></p></td><td><p>11</p></td></tr><tr><td><p><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></p></td><td><p>12</p></td></tr><tr><td><p><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></p></td><td><p>14</p></td></tr><tr><td><p><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></p></td><td><p>16</p></td></tr><tr><td><p><strong>[Spells
+        (S)](save:spell)</strong></p></td><td><p>15</p></td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>60′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>20′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><p><strong>Barge Stuck
+        Door</strong></p></td><td><p>[2-in-6](chance:2)</p></td></tr><tr><td><p><strong>Find
+        Room
+        Traps</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Find
+        Secret
+        Doors</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Hear
+        Noise</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><p><strong>Experience
+        Points</strong></p></td><td><p>0</p></td></tr><tr><td><p><strong>XP For
+        Next Level</strong></p></td><td><p>1,500</p></td></tr></tbody></table>
+    sort: 700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: dI71gBebOQogkCXJ
+    name: Besmar—Dwarf
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-12-1.webp"><p><strong>Hardy
+        dwarf warrior experienced in life below ground</strong></p><p>You belong
+        to the Stonebreaker clan, a mining family from the fortress-city of
+        Minitol. When your family’s mines were condemned following an
+        infestation of giant worms, you decided to strike out into the world
+        beyond the mountain, seeking fortune and glory. Fascinated by other
+        cultures, you keep a diary of customs you observe, planning to shake up
+        staid Minitol society with strange dances, odd etiquette, and exotic
+        cuisine.</p><h2>Class Abilities</h2><p><strong>Armour training:</strong>
+        All plus shields</p><p><strong>Weapons training:</strong> All except
+        longbows and two-handed swords</p><p><strong>Find construction
+        tricks:</strong> [2-in-6](chance:2). Notice new construction, moving
+        walls, and sloping passages when
+        searching</p><p><strong>Infravision:</strong> See heat patterns in the
+        dark up to 60′ away</p><p><strong>Languages:</strong> Common, Dwarvish,
+        Gnomish, Goblin, Kobold</p><h2>Equipment</h2><p><strong>Chain mail (AC
+        14):</strong> Bronze</p><p><strong>Shield (+1 AC):</strong> Round,
+        wooden</p><p><strong>Spear ([[/r 1d6]] damage, throw 60′):</strong>
+        Winged head</p><p><strong>2 hand axes ([[/r 1d6]] damage, throw
+        30′):</strong> Inscribed with Dwarvish runes—“Cutter” and
+        “Ripper”</p><p><strong>Backpack:</strong> Bulky</p><p><strong>Hammer and
+        iron spikes:</strong> 12</p><p><strong>Waterskin:</strong> Sloshing with
+        half a pint of dwarven spirits</p><p><strong>Rations:</strong> 7 days
+        (mushrooms and goat cheese)</p><p><strong>Torches:</strong> 4 (burn for
+        1 hour)</p><p><strong>Tinder box:</strong> Flint and steel for lighting
+        fires</p><p><strong>Belt pouch:</strong>
+        10gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>9</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>15</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>10</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>17</p></td><td><p><em>+2
+        to hit point
+        rolls</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or penalties</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><strong>[Death / Poison
+        (D)](save:death)</strong></td><td>8</td></tr><tr><td><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></td><td>9</td></tr><tr><td><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></td><td>10</td></tr><tr><td><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></td><td>13</td></tr><tr><td><strong>[Spells
+        (S)](save:spell)</strong></td><td>12</td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>60′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>20′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><strong>Barge Stuck
+        Door</strong></td><td>[2-in-6](chance:2)</td></tr><tr><td><strong>Find
+        Room
+        Traps</strong></td><td>[2-in-6](chance:2)</td></tr><tr><td><strong>Find
+        Secret
+        Doors</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Hear
+        Noise</strong></td><td>[2-in-6](chance:2)</td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><strong>Experience
+        Points</strong></td><td>0</td></tr><tr><td><strong>XP For Next
+        Level</strong></td><td>2,200</td></tr></tbody></table>
+    sort: 800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: DmZuT0GUjY5OZVeA
+    name: Dragonfly—Elf
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-14-1.webp"><p><strong>Elf
+        magician/warrior wielding sword, bow, and spell</strong></p><p>You hail
+        from the Forest of Gong, where you were to be inducted into the order of
+        spell-blades—until you were banished for studying forbidden magic. Now
+        you live as a wandering vagabond, delving into ancient ruins to uncover
+        lost magical knowledge. You love birds, and adorn your skin with avian
+        tattoos and your cap with feathers. You dream of taming a magical bird
+        as a companion.</p><h2>Class Abilities</h2><p><strong>Armour
+        training:</strong> All plus shields</p><p><strong>Weapons
+        training:</strong> All</p><p><strong>Spell:</strong> <em>Charm
+        person</em>. Can be cast once a day. A single dwarf, elf, halfling,
+        human, or human-like monster within 120′ must make a <strong>saving
+        throw versus spells</strong> or regard you as a close friend. The
+        subject obeys your commands, if understood, but resists obviously
+        harmful commands. Once per week, the subject may make another saving
+        throw to try to shake off the charm. Undead and creatures of 5 Hit Dice
+        or more are immune. See @UUID[.nMC5xJIYdDSCp2GM]{Magic} for magic
+        rules</p><p><strong>Infravision:</strong> See heat patterns in the dark
+        up to 60′ away</p><p><strong>Use arcane magic items:</strong> You can
+        use magic items such as wands</p><p><strong>Immunity to ghoul
+        paralysis:</strong> You are unaffected by ghouls’ paralysing
+        attacks</p><p><strong>Languages:</strong> Common, Elvish, Gnoll,
+        Hobgoblin, Orcish</p><h2>Equipment</h2><p><strong>Chain mail (AC
+        14):</strong> Silvery white</p><p><strong>Shield (+1 AC):</strong>
+        Leaf-shaped</p><p><strong>Sword ([[/r 1d8]] damage):</strong>
+        Gleaming</p><p><strong>Longbow ([[/r 1d6]] damage, shoot 210′):</strong>
+        20 arrows</p><p><strong>Backpack:</strong> Woven
+        leaves</p><p><strong>Spell book:</strong> Cover inlaid with
+        crystals</p><p><strong>Torches:</strong> 3 (burn for 1
+        hour)</p><p><strong>Tinder box:</strong> Flint and steel for lighting
+        fires</p><p><strong>Belt pouch:</strong> 8gp</p><h2>Combat</h2><p><em>If
+        your hit points reach 0, your character dies</em></p><p><em>Your AC is
+        the target number attackers need to equal or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>4</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>14</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>13</p></td><td><p><em>+1
+        to melee attack and damage
+        rolls</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>10</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>8</p></td><td><p><em>–1
+        to missile attack rolls and Armour
+        Class</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>8</p></td><td><p><em>–1
+        to hit point
+        rolls</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>14</p></td><td><p><em>+1
+        to reaction rolls talking with
+        monsters</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><strong>[Death / Poison
+        (D)](save:death)</strong></td><td>12</td></tr><tr><td><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></td><td>13</td></tr><tr><td><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></td><td>13</td></tr><tr><td><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></td><td>15</td></tr><tr><td><strong>[Spells
+        (S)](save:spell)</strong></td><td>15</td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>60′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>20′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><strong>Barge Stuck
+        Door</strong></td><td>[3-in-6](chance:3)</td></tr><tr><td><strong>Find
+        Room
+        Traps</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Find
+        Secret
+        Doors</strong></td><td>[2-in-6](chance:2)</td></tr><tr><td><strong>Hear
+        Noise</strong></td><td>[2-in-6](chance:2)</td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><strong>Experience
+        Points</strong></td><td>0</td></tr><tr><td><strong>XP For Next
+        Level</strong></td><td>4,000</td></tr></tbody></table>
+    sort: 900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: IatAEppm7hAyUWxs
+    name: Korag—Fighter
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-16-1.webp"><p><strong>Human
+        warrior wielding a mighty two-handed sword</strong></p><p>You are a
+        warrior from an isolated village in the hinterlands north of Grame. Your
+        settlement was razed by a horde of orcs while you were out hunting, and
+        you have been pursuing them ever since. The trail went cold in the
+        Plains of Gnaron, but you still keep an ear out for rumours of the horde
+        of wolf-taming orcs. You dream of becoming a great captain, leading a
+        merry band of mercenaries to defend the lands of the highest-paying
+        noble.</p><h2>Class Abilities</h2><p><strong>Armour training:</strong>
+        All plus shields</p><p><strong>Weapons training:</strong>
+        All</p><p><strong>Languages:</strong>
+        Common</p><h2>Equipment</h2><p><strong>Plate mail (AC 16):</strong>
+        Dented</p><p><strong>Two-handed sword ([[/r 1d10]] damage):</strong>
+        Notched for every kill</p><p><strong>Shortbow ([[/r 1d6]] damage, shoot
+        150′):</strong> 20 arrows</p><p><strong>Backpack:</strong>
+        Oilskin</p><p><strong>Rations:</strong> 7 days (jerky, nuts, roasted
+        bone marrow)</p><p><strong>Waterskin:</strong>
+        Rainwater</p><p><strong>Torches:</strong> 8 (burn for 1
+        hour)</p><p><strong>Tinder box:</strong> Flint and steel for lighting
+        fires</p><p><strong>Belt pouch:</strong>
+        10gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>6</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>16</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>14</p></td><td><p><em>+1
+        to melee attack and damage
+        rolls</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or penalties</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><p><strong>[Death / Poison
+        (D)](save:death)</strong></p></td><td><p>12</p></td></tr><tr><td><p><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></p></td><td><p>13</p></td></tr><tr><td><p><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></p></td><td><p>14</p></td></tr><tr><td><p><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></p></td><td><p>15</p></td></tr><tr><td><p><strong>[Spells
+        (S)](save:spell)</strong></p></td><td><p>16</p></td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>60′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>20′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><p><strong>Barge Stuck
+        Door</strong></p></td><td><p>[3-in-6](chance:3)</p></td></tr><tr><td><p><strong>Find
+        Room
+        Traps</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Find
+        Secret
+        Doors</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Hear
+        Noise</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><p><strong>Experience
+        Points</strong></p></td><td><p>0</p></td></tr><tr><td><p><strong>XP For
+        Next Level</strong></p></td><td><p>2,000</p></td></tr></tbody></table>
+    sort: 1000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: JBi7wjjFkiSkUhTR
+    name: Erskine—Halfling
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img src="systems/ose/assets/quickstart/art/players-18-1.webp"
+        style="float:right" width="180"><p><strong>Halfling adventurer skilled
+        at hiding and knife-throwing</strong></p><p>You are a halfling from the
+        Plains of Gnaron. One of the rare few of your folk stricken with
+        wanderlust, you left home at a young age and joined a troupe of
+        travelling entertainers. After years of hard living, buffoonery, and
+        busking for change on the city streets of Sracka, you seek more
+        lucrative business ventures. Adventuring might do, for now, but you see
+        yourself entering high society and becoming a confidant of the
+        Emperor.</p><h2>Class Abilities</h2><p><strong>Armour training:</strong>
+        All plus shields</p><p><strong>Weapons training:</strong> Club, dagger,
+        hand axe, mace, shortbow, short sword, sling, spear, staff, war
+        hammer</p><p><strong>Defensive bonus:</strong> +2 Armour Class when
+        attacked by larger than human-sized foes</p><p><strong>Hiding:</strong>
+        Vanish from sight. Chance of success depends on environment: 90% in
+        woods/undergrowth, 33% in dungeons when motionless in a shadowy area.
+        (The <em>Referee’s Quick-Start</em> has guidance on adjudicating use of
+        this skill)</p><p><strong>Missile attacks:</strong> +1 to attack rolls
+        with all missile weapons</p><p><strong>Languages:</strong> Common,
+        Halfling</p><h2>Equipment</h2><p><strong>Chain mail (AC 14):</strong>
+        Hidden under patchwork clothes</p><p><strong>Shield (+1 AC):</strong>
+        Round, painted like a target</p><p><strong>Short sword ([[/r 1d6]]
+        damage):</strong> Slender, for swallowing</p><p><strong>3 daggers ([[/r
+        1d4]] damage, throw 30′):</strong> For
+        juggling</p><p><strong>Backpack:</strong> Patched
+        up</p><p><strong>Torches:</strong> 3 (burn for 1 hour), also for
+        juggling</p><p><strong>Tinder box:</strong> Flint and steel for lighting
+        fires</p><p><strong>Rations:</strong> 7 days (honey cakes, cheese, dried
+        berries)</p><p><strong>Belt pouch:</strong>
+        12gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>5</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>15</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>10</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>8</p></td><td><p><em>–1
+        to saving throws against
+        magic</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>10</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>15</p></td><td><p><em>+1
+        to hit point
+        rolls</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>13</p></td><td><p><em>+1
+        to reaction rolls talking with
+        monsters</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><p><strong>[Death / Poison
+        (D)](save:death)</strong></p></td><td><p>8</p></td></tr><tr><td><p><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></p></td><td><p>9</p></td></tr><tr><td><p><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></p></td><td><p>10</p></td></tr><tr><td><p><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></p></td><td><p>13</p></td></tr><tr><td><p><strong>[Spells
+        (S)](save:spell)</strong></p></td><td><p>12</p></td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>60′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>20′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><p><strong>Barge Stuck
+        Door</strong></p></td><td><p>[2-in-6](chance:2)</p></td></tr><tr><td><p><strong>Find
+        Room
+        Traps</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Find
+        Secret
+        Doors</strong></p></td><td><p>[1-in-6](chance:1)</p></td></tr><tr><td><p><strong>Hear
+        Noise</strong></p></td><td><p>[2-in-6](chance:2)</p></td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><p><strong>Experience
+        Points</strong></p></td><td><p>0</p></td></tr><tr><td><p><strong>XP For
+        Next Level</strong></p></td><td><p>2,000</p></td></tr></tbody></table>
+    sort: 1100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: LrfyvHVCOlYWR3nD
+    name: Janari—Magic-User
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-20-1.webp"><p><strong>Human
+        magician wielding magic and a brace of daggers</strong></p><p>An orphan
+        from Sracka’s mercantile middle city, you were nurtured in the ways of
+        magic by local potion mongers, amulet hawkers, and fortune tellers.
+        After learning what you could on the streets, you decided to study the
+        mystic arts your own way, leaving the big city to travel the world in
+        search of tomes of ancient power and wondrous magical hats. You aim to
+        become the foremost purveyor of enchanted headgear in all the
+        Imperium.</p><h2>Class Abilities</h2><p><strong>Armour
+        training:</strong> None</p><p><strong>Weapons training:</strong>
+        Dagger</p><p><strong>Spell:</strong> <em>Sleep</em>. Can be cast once a
+        day. Creatures around a point you choose within 240′ come under a
+        magical slumber. A total of [[/r 2d8]] Hit Dice of creatures are
+        affected and fall asleep for [[/r 4d4]] turns. Creatures with the lowest
+        Hit Dice are affected first. Sleeping creatures can be killed by a
+        single attack with a bladed weapon, and can be awakened with force (e.g.
+        slapping). Undead and creatures of 5 Hit Dice or more are immune. See
+        @UUID[.nMC5xJIYdDSCp2GM]{Magic} for magic rules</p><p><strong>Use arcane
+        magic items:</strong> You can use magic items such as
+        wands</p><p><strong>Languages:</strong> Common,
+        Orcish</p><h2>Equipment</h2><p><strong>7 daggers ([[/r 1d4]] damage,
+        throw 30′):</strong> Hidden in the folds of your
+        cloak</p><p><strong>Backpack:</strong> Under robes</p><p><strong>Spell
+        book:</strong> Leather-bound, embroidered eye appears to
+        move</p><p><strong>Lantern:</strong> Mysterious purple
+        glass</p><p><strong>Oil flasks:</strong> 2 (burn for 4
+        hours)</p><p><strong>Tinder box:</strong> Flint and steel for lighting
+        fires</p><p><strong>50′ rope:</strong> Braided unicorn hair
+        (fake)</p><p><strong>Waterskin:</strong> 2 pints of Sracka Sweet Cider
+        (sewer apples)</p><p><strong>10′ pole:</strong> Wooden, useful for
+        poking things</p><p><strong>Belt pouch:</strong>
+        6gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>3</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>10</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>7</p></td><td><p><em>–1
+        to melee attack and damage
+        rolls</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>13</p></td><td><p><em>1
+        extra language:
+        Orcish</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>11</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or penalties</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><strong>[Death / Poison
+        (D)](save:death)</strong></td><td>13</td></tr><tr><td><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></td><td>14</td></tr><tr><td><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></td><td>13</td></tr><tr><td><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></td><td>16</td></tr><tr><td><strong>[Spells
+        (S)](save:spell)</strong></td><td>15</td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>120′</p></td><td><p><em>Feet per
+        turn (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>40′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><strong>Barge Stuck
+        Door</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Find
+        Room
+        Traps</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Find
+        Secret
+        Doors</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Hear
+        Noise</strong></td><td>[1-in-6](chance:1)</td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><strong>Experience
+        Points</strong></td><td>0</td></tr><tr><td><strong>XP For Next
+        Level</strong></td><td>2,500</td></tr></tbody></table>
+    sort: 1200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: bVPGFbvbKQriIbTP
+    name: Zorra—Thief
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/players-22-1.webp"><p><strong>Human
+        skulker, cat burglar, and treasure-finder
+        extraordinaire</strong></p><p>A native of the trade city of Micmar, you
+        were forced to skip town after you were caught trying to steal a
+        priceless heirloom from a powerful merchant family. After a narrow
+        escape, you decided to lie low and join up with a party of adventurers
+        for work. You hope to one day amass enough wealth to leave the thieving
+        business behind and build a comfortable manor somewhere, with a lavishly
+        stocked wine cellar and pantry.</p><h2>Class
+        Abilities</h2><p><strong>Armour training:</strong> Leather armour, no
+        shields</p><p><strong>Weapons training:</strong>
+        All</p><p><strong>Back-stab:</strong> +4 bonus to attack rolls and
+        double damage when attacking an unaware opponent from
+        behind</p><p><strong>Climb sheer surfaces:</strong> 87% chance of
+        climbing sheer surfaces without tools</p><p><strong>Find/remove treasure
+        traps:</strong> 10% chance of finding or disabling small, fiddly traps
+        (e.g. on locks or handles)</p><p><strong>Hide in shadows:</strong> 10%
+        chance of hiding when shadows are the only cover</p><p><strong>Move
+        silently:</strong> 20% chance of moving without sound</p><p><strong>Open
+        locks:</strong> 15% chance of picking a lock using thieves’
+        tools</p><p><strong>Pick pockets:</strong> 20% chance of filching from
+        someone’s pocket. On a roll of above 40, the victim
+        notices</p><p><strong>(Using thief skills in play:</strong> The
+        <em>Referee’s Quick-Start</em> has guidance on adjudicating use of the
+        above skills)</p><p><strong>Languages:</strong>
+        Common</p><h2>Equipment</h2><p><strong>Leather armour (AC 12):</strong>
+        Battered</p><p><strong>Short sword ([[/r 1d6]] damage):</strong>
+        Curved</p><p><strong>3 daggers ([[/r 1d4]] damage, throw 30′):</strong>
+        One in boot</p><p><strong>Shortbow ([[/r 1d6]] damage, shoot
+        150′):</strong> 20 arrows</p><p><strong>Backpack:</strong> Black
+        leather</p><p><strong>50′ rope:</strong> With grappling
+        hook</p><p><strong>Crowbar:</strong> Engraved with skulls and
+        crossbones</p><p><strong>Lantern:</strong> Jet black</p><p><strong>Oil
+        flasks:</strong> 2 (burn for 4 hours)</p><p><strong>Tinder box:</strong>
+        Flint and steel for lighting fires</p><p><strong>Thieves’
+        tools:</strong> Wrapped in snakeskin</p><p><strong>Belt pouch:</strong>
+        12gp</p><h2>Combat</h2><p><em>If your hit points reach 0, your character
+        dies</em></p><p><em>Your AC is the target number attackers need to equal
+        or beat on [[/r 1d20]] to hit
+        you</em></p><table><tbody><tr><td><p><strong>HP</strong></p></td><td><p>4</p></td><td><p><em>Hit
+        points</em></p></td></tr><tr><td><p><strong>AC</strong></p></td><td><p>13</p></td><td><p><em>Armour
+        Class</em></p></td></tr></tbody></table><h2>Ability
+        Scores</h2><p><em>Scores of 9–12 are average; scores above 12 grant
+        bonuses; scores below 9 incur
+        penalties</em></p><table><tbody><tr><td><p><strong>[Strength](ability:str)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Intelligence](ability:int)</strong></p></td><td><p>10</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Wisdom](ability:wis)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Dexterity](ability:dex)</strong></p></td><td><p>13</p></td><td><p><em>+1
+        to missile attack rolls and Armour
+        Class</em></p></td></tr><tr><td><p><strong>[Constitution](ability:con)</strong></p></td><td><p>12</p></td><td><p><em>No
+        bonuses or
+        penalties</em></p></td></tr><tr><td><p><strong>[Charisma](ability:cha)</strong></p></td><td><p>9</p></td><td><p><em>No
+        bonuses or penalties</em></p></td></tr></tbody></table><h2>Saving
+        Throws</h2><p><em>Required to avoid certain hazardous effects. Roll [[/r
+        1d20]]: equal to or greater than the listed number
+        succeeds</em></p><table><tbody><tr><td><strong>[Death / Poison
+        (D)](save:death)</strong></td><td>13</td></tr><tr><td><strong>[Magic
+        Wands
+        (W)](save:wand)</strong></td><td>14</td></tr><tr><td><strong>[Petrification
+        / Paralysis
+        (P)](save:paralysis)</strong></td><td>13</td></tr><tr><td><strong>[Breath
+        Attacks
+        (B)](save:breath)</strong></td><td>16</td></tr><tr><td><strong>[Spells
+        (S)](save:spell)</strong></td><td>15</td></tr></tbody></table><h2>Movement</h2><table><tbody><tr><td><p><strong>Dungeon
+        Exploration</strong></p></td><td><p>90′</p></td><td><p><em>Feet per turn
+        (10 mins) in
+        dungeons</em></p></td></tr><tr><td><p><strong>Combat</strong></p></td><td><p>30′</p></td><td><p><em>Feet
+        per round (10 secs) in
+        combat</em></p></td></tr></tbody></table><h2>Adventuring
+        Skills</h2><p><em>Chance of succeeding at common adventuring tasks. Roll
+        [[/r 1d6]]: equal to or lower than the listed chance
+        succeeds</em></p><table><tbody><tr><td><strong>Barge Stuck
+        Door</strong></td><td>[2-in-6](chance:2)</td></tr><tr><td><strong>Find
+        Room
+        Traps</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Find
+        Secret
+        Doors</strong></td><td>[1-in-6](chance:1)</td></tr><tr><td><strong>Hear
+        Noise</strong></td><td>[2-in-6](chance:2)</td></tr></tbody></table><h2>Experience</h2><p><em>You
+        gain experience points (XP) by defeating monsters and recovering
+        treasure from adventures, levelling up when you gain the listed
+        amount</em></p><table><tbody><tr><td><strong>Experience
+        Points</strong></td><td>0</td></tr><tr><td><strong>XP For Next
+        Level</strong></td><td>1,200</td></tr></tbody></table>
+    sort: 1300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 3NEWwGOcEmVGgPvK
+    name: 'Part 2: Playing the Game'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: ''
+    sort: 1400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 6q12BEM2aGgTAuHl
+    name: RPG Basics
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Whether exploring a tangled forest, delving into an ancient tomb, or
+        browsing market stalls for equipment, the following basic sequence of
+        play is used.</p><h2>Basic Sequence of
+        Play</h2><ol><li><strong>Description:</strong> The referee describes the
+        situation you find yourself in, depicting the environment, any
+        characters, monsters, hazards, or objects present, and noting prominent
+        smells, sounds, etc.</li><li><strong>Clarification:</strong> Ask
+        questions of the referee to clarify any descriptive elements that are
+        unclear to you.</li><li><strong>Action:</strong> Putting yourself in
+        your character’s shoes, discuss with the other players what to do. This
+        could be anything imaginable, from speaking with characters or monsters
+        present, to investigating or interacting with objects or hazards, to
+        using special class abilities.</li><li><strong>Judgement:</strong> The
+        referee judges the result of the proposed action, using common sense and
+        their knowledge of the situation. Certain game rules may apply, or the
+        referee may make a ruling on the specific
+        situation.</li><li><strong>Resolution:</strong> The action is resolved,
+        making any applicable dice rolls. Play then returns to step 1, as the
+        referee describes what happens next.</li></ol><h2>Rolling
+        Dice</h2><p>Similar to many other RPGs, <strong><em>Old-School
+        Essentials</em></strong> uses polyhedral dice, each referred to by the
+        number of sides it has—see opposite.</p><h3>Multi-Dice Rolls</h3><p>When
+        multiple dice should be rolled and the results added, the number of dice
+        is noted before the “d”. For example, “3d6” indicates that three
+        six-sided dice should be rolled and the results added
+        together.</p><h3>Modifiers</h3><p>Modifiers to the roll are applied
+        after the results of all dice have been summed. For example, “3d6+2”
+        indicates that three six-sided dice should be rolled, the results added
+        together, then 2 added on top.</p><h3>“Natural” Results</h3><p>The rules
+        occasionally refer to the “natural” result of rolling (e.g. “a natural
+        20”). This means the number rolled on the die, before any modifiers are
+        applied.</p><h3>Unusual Types of Dice</h3><p><strong>d2:</strong> A
+        two-sided die can be mimicked with a d6: a roll of 1–3 indicates “one”
+        and 4–6 indicates “two”.</p><p><strong>d3:</strong> Similarly, for a d3,
+        a roll of 1–2 indicates “one”, 3–4 indicates “two”, and 5–6 indicates
+        “three”.</p><p><strong>d100:</strong> A hundred-sided die can be
+        mimicked with two d10s: the first treated as “tens” and the second
+        treated as “ones”. For example, a roll of 2 and 3 would be 23. If two 0s
+        are rolled, the result counts as 100. Many dice sets include a special
+        d10 to use for the “tens” roll.</p><p><img
+        src="systems/ose/assets/quickstart/art/players-25-1.webp"
+        /></p><h2>Types of Dice Rolls</h2><p>When the outcome of an action in
+        the game is uncertain, dice are often used to determine what happens.
+        The most common types of dice rolls are explained below.</p><h3>Rolling
+        Against a Target Number</h3><p>Many game rules specify the difficulty of
+        an action as a <strong><em>target number</em></strong>—that is, a number
+        that a die roll must equal or beat to succeed. Lower target numbers
+        represent easier tasks; higher target numbers represent harder
+        tasks.</p><h3>Chance Rolls</h3><p>Some rules specify the chance of an
+        action succeeding as a simple <strong><em>percentage</em></strong> (e.g.
+        a 50% chance of success) or as a <strong><em>chance-in-6</em></strong>
+        (e.g. a 2-in-6 chance of success). These are handled as
+        follows.</p><p><strong>Chance-in-6 rolls:</strong> A d6 roll of equal or
+        under the specified chance-in-6 indicates success. For example, with a
+        2-in-6 chance, a roll of 1 or 2 on d6 is a
+        success.</p><p><strong>Percentage chance rolls:</strong> A d100 roll of
+        equal or under the specified percentage indicates success.</p><h2>Game
+        Rules</h2><p>The following pages explain the rules for the most common
+        adventuring situations:</p><ul><li>@UUID[.2ZVbdba920KQUBGM]{Core
+        rules}.</li><li>@UUID[.spbWVAiEjoCzLhvb]{Exploring
+        dungeons}.</li><li>@UUID[.x4qC3czOEpUtizPr]{Encounters}.</li><li>@UUID[.OGauw3gCktoeDbgv]{Combat}.</li><li>@UUID[.nMC5xJIYdDSCp2GM]{Magic}.</li></ul><h2>Referee
+        Rulings</h2><p>RPGs provide rules for common adventuring situations, but
+        the rules cannot cover all possible eventualities. Situations sometimes
+        emerge that are not covered by a codified game rule. Part of the
+        referee’s role is to decide when to apply the game’s rules and to make
+        common-sense judgements about what happens when the rules do not cover
+        the situation at hand. For example, in cases where no specific rule
+        applies, the referee may judge the chance of success and ask you to make
+        a chance roll.</p><p><img
+        src="systems/ose/assets/quickstart/art/players-25-2.webp" /></p>
+    sort: 1500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 2ZVbdba920KQUBGM
+    name: Core Rules
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The most commonly used game rules are described
+        here.</p><ul><li><strong><em>Attack rolls</em></strong> and
+        <strong><em>damage rolls</em></strong> usually occur during
+        @UUID[.OGauw3gCktoeDbgv]{combat}.</li></ul><h2>Attack Rolls (or “Hit
+        Rolls”)</h2><p>When you attempt to attack an opponent with a weapon like
+        a sword or bow, you make an attack roll to see if your attack bypasses
+        the opponent’s defences.</p><p><strong>Melee attacks:</strong> Attacks
+        with hand-held weapons or fists on nearby targets.</p><p><strong>Missile
+        attacks:</strong> Attacks with thrown or fired weapons on distant
+        targets.</p><h2>Making an Attack Roll</h2><p>An attack roll is a [[/r
+        1d20]]{d20} roll against a target number: the opponent’s Armour
+        Class.</p><ol><li><strong>Roll [[/r
+        1d20]].</strong></li><li><strong>Apply modifiers:</strong> Add your
+        Strength modifier to melee attack rolls. Add your Dexterity modifier to
+        missile attack rolls.</li><li><strong>Result:</strong> If the roll
+        equals or beats the opponent’s Armour Class, the attack hits: make a
+        damage roll.</li></ol><p><strong>1s and 20s:</strong> A natural 20
+        attack roll always hits. A natural 1 attack roll always
+        misses.</p><ul><li><strong><em>Saving throws</em></strong> can occur in
+        any situation, but most commonly when you are affected by
+        @UUID[.nMC5xJIYdDSCp2GM]{magic}.</li><li><strong><em>Adventuring
+        skills</em></strong> are used when @UUID[.spbWVAiEjoCzLhvb]{exploring
+        dungeons}.</li><li><strong><em>Experience and levelling</em></strong>
+        come into play when you return to the safety of town following a dungeon
+        delve (@UUID[.h1npDFPXuaJYpLZv]{Returning to Town}).</li></ul><h2>Damage
+        Rolls</h2><p>When you hit an opponent, you make a damage roll to see
+        whether you achieved a glancing blow or a solid
+        impact.</p><p><strong>Damage dice:</strong> Different kinds of weapons
+        inflict different amounts of damage. For example, a bow inflicts [[/r
+        1d6]] damage and a sword [[/r 1d8]].</p><p><strong>Unarmed
+        attacks:</strong> Fists and kicks inflict [[/r 1d2]]
+        damage.</p><h2>Making a Damage Roll</h2><p>A damage roll is a die roll
+        subtracted from a creature’s hit points.</p><ol><li><strong>Roll
+        damage:</strong> Roll the damage die listed for the weapon
+        used.</li><li><strong>Apply modifiers:</strong> Add your Strength
+        modifier to melee attack damage rolls. (No damage modifiers apply to
+        missile attacks.)</li><li><strong>Subtract damage:</strong> Decrease the
+        opponent’s hit points by the amount
+        rolled.</li></ol><p><strong>Death:</strong> A creature reduced to 0 hit
+        points or less is killed.</p><p><strong>Minimum damage:</strong> An
+        attack that hits always inflicts at least 1 point of damage, even when
+        damage modifiers reduce the number rolled to 0 or less.</p><p><img
+        src="systems/ose/assets/quickstart/art/players-26-1.webp"
+        /></p><p><strong>Invulnerabilities:</strong> Some monsters are immune to
+        certain attacks. In this case, even if an attack hits, damage is not
+        rolled.</p><p><img
+        src="systems/ose/assets/quickstart/art/players-27-1.webp"
+        /></p><h2>Saving Throws (or “Saves”)</h2><p>You may be targeted by
+        magical effects or special attacks, such as a dragon’s breath or a spell
+        to freeze you in place. The rules for spells and monsters’ special
+        attacks sometimes call for a saving throw, specifying a roll against one
+        of five categories of hazard: Death / Poison, Magic Wands, Petrification
+        / Paralysis, Breath Attacks, Spells.</p><h2>Making a Saving
+        Throw</h2><p>A saving throw is a [[/r 1d20]]{d20} roll against a target
+        number: the saving throw number listed on your character sheet for the
+        specified category of hazard.</p><ol><li><strong>Roll [[/r
+        1d20]].</strong></li><li><strong>Apply modifiers:</strong> If you are
+        saving against an effect of magical origin (for example a spell), add
+        your Wisdom modifier to the roll.</li><li><strong>Result:</strong> If
+        the roll equals or beats your saving throw target for the category, the
+        saving throw succeeds.</li><li><strong>Resolution:</strong> The
+        description of the spell or monster attack that called for the saving
+        throw describes what happens when you fail or succeed. Typically, if you
+        succeed at a saving throw you completely avoid the harmful effect. For
+        example, you might dive out of the blast of a dragon’s breath or steel
+        your nerves to resist a magical charm.</li></ol><h2>Adventuring
+        Skills</h2><p>All adventurers can attempt four common skills useful in
+        dungeon exploration:</p><ul><li>Barge open a stuck door.</li><li>Hear
+        subtle noises through a door.</li><li>Search for secret
+        doors.</li><li>Search for room traps.</li></ul><p><strong>Uses:</strong>
+        The uses of adventuring skills are explained in
+        @UUID[.spbWVAiEjoCzLhvb]{Exploring Dungeons}.</p><p><strong>Chance of
+        success:</strong> Your character sheet lists your chance-in-6 to succeed
+        with these actions.</p><h2>Experience and Levelling</h2><p>You advance
+        in the game by accumulating experience points (XP), awarded by the
+        referee after each dungeon delve.</p><p><strong>Defeating
+        monsters:</strong> A small amount of XP is awarded for monsters defeated
+        (i.e. slain, captured, forced to flee).</p><p><strong>Recovering
+        treasure:</strong> The main source of XP awards is bringing treasure
+        from the dungeon back to town: 1 XP per gold piece value of
+        treasure.</p><p><strong>Levelling:</strong> When your experience point
+        total reaches a certain amount (noted on your character sheet), you
+        increase in level. When this happens, your hit points increase and you
+        may gain additional class abilities. See
+        @UUID[.h1npDFPXuaJYpLZv]{Returning to Town} for information on XP awards
+        and levelling.</p>
+    sort: 1600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: spbWVAiEjoCzLhvb
+    name: Exploring Dungeons
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>When exploring dungeons, game time is measured in
+        <em><strong>turns</strong></em> (approximately 10 minutes long). Every
+        turn, each character can perform one action. Follow the procedure
+        outlined below each turn.</p><h2>Dungeon Sequence Per
+        Turn</h2><ol><li><p><strong>Wandering monsters:</strong> The referee
+        checks to see if monsters
+        arrive.</p></li><li><p><strong>Actions:</strong> Decide what actions to
+        take and inform the
+        referee.</p></li><li><p><strong>Description:</strong> The referee
+        describes what happens.</p></li><li><p><strong>End of turn:</strong> The
+        referee updates time records.</p></li></ol><h2>1. Wandering
+        Monsters</h2><p>Some monsters dwell in specific dungeon rooms, while
+        others wander around. The referee makes a secret roll each turn for the
+        chance that a wandering monster is approaching the party. Wandering
+        monsters seldom carry treasure, so are best avoided. Rolling for
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.ngl2EZNeb4aAR7ki]{wandering
+        monsters} is explained in the <em>Referee’s Quick-Start</em>.</p><h2>2.
+        Actions</h2><p>Each character can make one action per turn—see
+        @UUID[.#dungeon-actions]{Dungeon Actions}. Often the whole party will
+        make the same action (e.g. moving together), but individual characters
+        can make separate actions.</p><h2>3. Description</h2><p>The referee
+        considers the results of your actions and describes what happens. Dice
+        rolls may be called for. If monsters are encountered, follow the
+        procedure described in
+        @UUID[.x4qC3czOEpUtizPr]{Encounters}.</p><h2>Adventuring Tip: Marching
+        Order</h2><p>Upon entering the dungeon, determine the normal arrangement
+        of your characters when exploring. For example, you might move in a
+        two-column formation, with well-armoured characters in front, weaker
+        characters in the middle, and a rear guard.</p><h2>4. End of
+        Turn</h2><p>The referee keeps a tally of how many turns have passed
+        during dungeon exploration. This is important for tracking when torches,
+        lanterns, and spells expire.</p><h2>Dungeon
+        Actions</h2><h3>Move</h3><p>You can move up to your dungeon exploration
+        movement rate in one turn (see
+        @UUID[.ZRWdmcqK3T5qhnLJ#8.-movement]{Movement}).</p><h3>Listen at a
+        Door</h3><p>Pressing your ear to a door, you can attempt to notice
+        subtle sounds of monsters beyond. The referee rolls a hear noise check
+        for you, using the chance-in-6 listed on your character
+        sheet.</p><p><strong>One chance:</strong> Each character can only make
+        one attempt to listen at each door.</p><p><strong>Silent
+        monsters:</strong> Some monsters (e.g. undead) cannot be detected by
+        listening.</p><h3>Search for Secret Doors</h3><p>Dungeons often contain
+        doors that are concealed or hidden from plain sight. Secret doors
+        sometimes lead to special dungeon areas or secret treasure caches.
+        Carefully investigating a 10′ × 10′ area, you can attempt to find any
+        secret doors present. The referee rolls a search for secret doors check
+        for you, using the chance-in-6 listed on your character
+        sheet.</p><p><strong>One chance:</strong> Each character can only make
+        one attempt to search each area.</p><h3>Search for Traps</h3><p>Dungeons
+        are often riddled with hidden defence mechanisms such as pits,
+        tripwires, and pressure plates. Carefully investigating a 10′ × 10′
+        area, you can attempt to find any large, architectural traps present
+        (e.g. a pit that opens in the floor when walked over), known as
+        <em><strong>room traps</strong></em>. The referee rolls a search for
+        room traps check for you, using the chance-in-6 listed on your character
+        sheet.</p><p><strong>One chance:</strong> Each character can only make
+        one attempt to search each area.</p><p><strong>Small traps:</strong> The
+        search for room traps skill cannot find small traps placed on items to
+        prevent tampering or theft (e.g. a poison needle on a chest or lock).
+        Thieves have a separate skill that can be used to find small traps,
+        known as <em><strong>treasure traps</strong></em>.</p><h3>Other
+        Actions</h3><p>Other common actions include using special class
+        abilities (e.g. thief skills), quietly standing watch, or filling a bag
+        with treasure. The referee must judge what is feasible within the space
+        of a turn.</p><h2>Darkness, Light, and Vision</h2><p>Perhaps the most
+        terrifying of all dungeon hazards is the pitch dark. Adventurers need to
+        bring a source of light such as a torch or lantern on underground
+        expeditions. These enable normal vision within a 30′
+        radius.</p><p><strong>Light durations:</strong> Torches burn out after 6
+        turns (1 hour). Lanterns burn a flask of oil every 24 turns (4
+        hours).</p><p><strong>Infravision:</strong> Dwarves, elves, and many
+        monsters can see heat tones, enabling them to see in the dark. Warm
+        objects (such as living creatures) appear white, cold objects black, and
+        cool objects grey. It is not possible to read in the dark with
+        infravision, because fine detail cannot be perceived. Light and large
+        heat sources prevent infravision.</p><h2>Adventuring Tip: Use Time
+        Wisely</h2><p>Time is of the essence in the dungeon. Every turn that
+        passes consumes valuable light source fuel and carries the risk of
+        wandering monsters approaching.</p><h2>Doors</h2><p>Doors are common in
+        dungeons, some hidden, some obvious, some locked, and some
+        stuck.</p><p><strong>Locked doors:</strong> If the key cannot be found,
+        locks can be opened by thieves or by certain magic.</p><p><strong>Secret
+        doors:</strong> See @UUID[.#dungeon-actions]{Dungeon
+        Actions}.</p><p><strong>Stuck doors:</strong> Some dungeon doors are
+        hard to open—for example, swollen with damp or overgrown with roots. You
+        can roll a barge stuck door check, using the chance-in-6 listed on your
+        character sheet. If the roll fails, any monsters behind the door are
+        aware of your presence.</p><h2>Encumbrance</h2><p>The armour you are
+        wearing determines the movement rate listed on your character sheet. In
+        addition to your equipment, you can carry up to 1,600 coins of treasure.
+        When laden with treasure (a large item or 200+ coins), your movement
+        rate is reduced as follows:</p><ul><li><p><strong>Exploration movement
+        rate:</strong> Reduced by 30′ per turn.</p></li><li><p><strong>Combat
+        movement rate:</strong> Reduced by 10′ per
+        round.</p></li></ul><h2>Adventuring Tip: Mapping</h2><p>Make a map of
+        the dungeon as you explore, based on the referee’s descriptions. Use
+        graph paper, with a scale of 10′ per square. A map is invaluable in
+        tracking explored and unexplored areas, monsters encountered, clues to
+        puzzles, and so on. See @UUID[.aHAlRWcYax1yvuVY#keep-a-good-map]{Keep a
+        Good Map} for advice on mapping.</p>
+    sort: 1700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: x4qC3czOEpUtizPr
+    name: Encounters
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img src="systems/ose/assets/quickstart/art/players-30-1.webp"><p>An
+        encounter begins when characters meet a monster. This can happen when
+        entering a dungeon area where the referee knows there are monsters, or
+        after a wandering monster roll (see
+        @UUID[.spbWVAiEjoCzLhvb#1.-wandering-monsters]{Wandering
+        Monsters}).</p><p><strong>Sides:</strong> Each group of creatures
+        involved in an encounter is a <em><strong>side</strong></em>. Usually
+        there are two sides: characters and monsters.</p><h2>Encounter
+        Sequence</h2><ol><li><p><strong>Surprise:</strong> Roll for surprise, if
+        one or both sides are unaware of the
+        other.</p></li><li><p><strong>Positioning:</strong> The referee
+        determines the initial position of each
+        side.</p></li><li><p><strong>Actions:</strong> Non-surprised sides
+        decide how they will respond to the other side. The encounter is played
+        out.</p></li><li><p><strong>Conclusion:</strong> One turn has
+        passed.</p></li></ol><h2>1. Surprise</h2><p>Sometimes characters are not
+        aware of monsters’ presence before encountering them. This is called
+        <em><strong>surprise</strong></em>. Monsters can also be surprised, if
+        they are unaware of characters’ presence.</p><h3>Awareness</h3><p>The
+        referee must first judge whether each side is aware of the other, using
+        common sense and the guidelines below.</p><p><strong>Light:</strong>
+        Carrying a light source (e.g. a torch or lantern) in a dark environment
+        gives away a side’s presence.</p><p><strong>Noise:</strong> Making a lot
+        of noise (e.g. combat, shouting, barging open a stuck door, using noisy
+        tools like hammers) gives away a side’s
+        presence.</p><p><strong>Movement:</strong> The dungeon exploration
+        movement rate (see @UUID[.ZRWdmcqK3T5qhnLJ#8.-movement]{Movement})
+        assumes careful, stealthy movement. Moving at this rate does not give
+        away a side’s presence, but moving faster does.</p><h3>Surprise
+        Checks</h3><p>The referee rolls [[/r 1d6]] for each side that is not
+        already aware of the other.</p><p><strong>Surprise:</strong> A result of
+        1–2 means the side is surprised (see step 3). A result of 3–6 means the
+        side is not surprised.</p><p><strong>If both sides are
+        surprised:</strong> There is simply a momentary confusion—neither side
+        has any advantage. Treat this situation as if no surprise
+        occurred.</p><h2>2. Positioning</h2><p>When an encounter begins, the
+        referee should determine the position of each side on the
+        map.</p><p><strong>Characters:</strong> The referee has tracked
+        characters’ location on the map as they explore, so it is usually
+        obvious where they are positioned.</p><p><strong>Monsters:</strong> The
+        referee decides where monsters are positioned. For example, a monster
+        might be standing guard by a chest or eating at a table. Monsters that
+        were already aware of the characters may have moved into a strategic
+        position, in anticipation of the encounter. For example, a monster might
+        be standing quietly beside a door, waiting for characters to step
+        through.</p><p><strong>Wandering monsters:</strong> If the referee
+        rolled a wandering monster (see
+        @UUID[.spbWVAiEjoCzLhvb#1.-wandering-monsters]{Wandering Monsters}), it
+        is located [[/r 2d6*10]]{2d6 × 10′} away from the characters, moving
+        towards them. The referee should determine the monster’s position, in an
+        adjacent room or corridor this distance away from the
+        characters.</p><h2>3. Actions</h2><p>Each non-surprised side decides
+        whether to attack, flee, talk, or simply wait to see what the other side
+        will do—see @UUID[.#encounter-actions]{Encounter
+        Actions}.</p><p><strong>Surprise:</strong> A surprised side cannot act
+        immediately; it is treated as waiting and cannot move or act in the
+        first round of a combat or pursuit.</p><p><strong>Character
+        actions:</strong> Players choose their party’s
+        action.</p><p><strong>Monster actions:</strong> The referee determines
+        monsters’ action. Circumstances sometimes make it obvious how monsters
+        react to an encounter with adventurers. For example, monsters posted as
+        guards may attack or call for reinforcements. Otherwise, the referee
+        rolls [[/r 2d6]] on the table below to determine how monsters react to
+        adventurers.</p><h3>@UUID[RollTable.vDbZ47Pmq3WK6rEh]{Monster Reaction
+        Roll}</h3><table><thead><tr><th><p><strong>2d6</strong></p></th><th><p><strong>Result</strong></p></th></tr></thead><tbody><tr><td><p><strong>2
+        or
+        less</strong></p></td><td><p>Attacks</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Hostile,
+        may
+        attack</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Unsure,
+        confused,
+        cautious</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Indifferent,
+        may negotiate</p></td></tr><tr><td><p><strong>12 or
+        more</strong></p></td><td><p>Eager,
+        friendly</p></td></tr></tbody></table><p><strong>Unsure:</strong> The
+        referee may optionally roll again after a short time has
+        passed.</p><h2>4. Conclusion</h2><p>An encounter takes 1 turn (see
+        @UUID[.spbWVAiEjoCzLhvb#dungeon-sequence-per-turn]{Dungeon Sequence Per
+        Turn}), including time afterwards to rest, regroup, clean weapons, bind
+        wounds, and so on.</p><h2>Encounter Actions</h2><h3>Attack</h3><p>If
+        either side attacks, casts spells, or makes tactical movement, follow
+        the procedure described in
+        @UUID[.OGauw3gCktoeDbgv]{Combat}.</p><h3>Flee</h3><p>If one side decides
+        to flee, the other may decide to pursue. If the fleeing side’s movement
+        rate is faster, it escapes. Otherwise, follow the
+        @UUID[.OGauw3gCktoeDbgv]{combat procedure} to track each side’s movement
+        and actions during the pursuit.</p><p><strong>Running:</strong> During a
+        pursuit, characters and monsters run at three times their normal combat
+        movement rate each round. Players cannot update their map while
+        running.</p><p><strong>Line of sight:</strong> Most monsters will stop
+        pursuing if they lose sight of characters.</p><h2>Adventuring Tip:
+        Dropping Items</h2><p>Pursuing monsters have a [3-in-6](chance:3) chance
+        of stopping to pick up food, treasure, or other items they desire.
+        Dropping items can be an effective method of
+        escape!</p><h3>Talk</h3><p>Sides may barter, threaten, ask questions,
+        offer gifts, negotiate, and so on. If both sides decide to talk, tell
+        the referee what your character says. You can either explain what you
+        want to say or act out the conversation. The referee will play the role
+        of the monsters. As the discussion progresses, one or both sides may
+        decide to attack or flee (see above).</p><p><strong>Charisma:</strong>
+        The Charisma modifier of the main character speaking with monsters is
+        applied to the [[/r 2d6]] monster reaction roll (see
+        @UUID[.#3.-actions]{step 3}).</p><img
+        src="systems/ose/assets/quickstart/art/players-31-1.webp"><h3>Wait</h3><p>A
+        side may simply wait to see what the other side does.</p>
+    sort: 1800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: OGauw3gCktoeDbgv
+    name: Combat
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>During combat, game time is measured in
+        <em><strong>rounds</strong></em> (approximately 10 seconds long). Every
+        round, each combatant (character or monster) can move and perform one
+        other action. Follow the procedure outlined below each
+        round.</p><p><strong>Ending combat:</strong> Combat ends when all
+        combatants on one side are slain, surrender, or flee.</p><img
+        src="systems/ose/assets/quickstart/art/players-32-1.webp"><h2>Combat
+        Sequence Per Round</h2><ol><li><p><strong>Declare:</strong> Spells,
+        retreats from melee.</p></li><li><p><strong>Initiative:</strong> Each
+        side rolls [[/r 1d6]].</p></li><li><p><strong>Winning side moves then
+        acts.</strong></p></li><li><p><strong>Other side moves then
+        acts.</strong></p></li></ol><h2>1. Declare</h2><p>Inform the referee
+        before initiative is rolled if you intend to <em><strong>cast a
+        spell</strong></em> or <em><strong>retreat from melee</strong></em>.
+        Other actions need not be declared.</p><p><strong>Casting
+        spells:</strong> You cannot move this round. If you lose initiative and
+        are harmed, your spell is disrupted.</p><img
+        src="systems/ose/assets/quickstart/art/players-32-2.webp"><p><strong>Retreating
+        from melee:</strong> The opponent you are retreating from gains a bonus
+        to attacks against you this round. This is especially dangerous if you
+        lose initiative.</p><h2>2. Initiative</h2><p>Roll [[/r 1d6]] for each
+        side. The side with the highest roll acts first, followed by the other
+        side.</p><p><strong>Re-roll ties:</strong> If both sides roll the same
+        initiative, simply roll again.</p><h2>3. Winning Side Moves Then
+        Acts</h2><p>Combatants on the side that won initiative can first
+        move—see @UUID[.#combat-movement]{Combat Movement}. After any desired
+        movements have been resolved, each combatant on the side can perform one
+        action—see @UUID[.#combat-actions]{Combat Actions}.</p><h2>4. Other Side
+        Moves Then Acts</h2><p>Repeat step 3 for the side that lost
+        initiative.</p><h2>Combat Movement</h2><p><strong>Combatants not in
+        melee:</strong> Can move up to their combat movement rate each
+        round.</p><p><strong>Combatants in melee:</strong> When in melee with a
+        foe (attacking or being attacked within 5′), only the following forms of
+        movement are possible:</p><ul><li><p><strong>Fighting
+        withdrawal:</strong> The combatant moves backwards up to half their
+        combat movement rate. There must be clear space behind the
+        combatant.</p></li><li><p><strong>Retreat:</strong> The combatant turns
+        and flees from melee, moving up to their combat movement rate. The
+        retreating combatant cannot attack this round. The opponent gains a +2
+        bonus to all attacks against the retreating combatant this
+        round.</p></li></ul><img
+        src="systems/ose/assets/quickstart/art/players-33-1.webp"><h2>Combat
+        Actions</h2><h3>Melee Attack</h3><p>Attacks with melee weapons, fists,
+        and claws are possible when within 5′ of an enemy. Attack and damage
+        rolls are described in @UUID[.2ZVbdba920KQUBGM]{Core
+        Rules}.</p><p><strong>Modifiers:</strong> A character’s Strength
+        modifier applies to both attack and damage rolls for melee
+        attacks.</p><h3>Missile Attack</h3><p>Attacks with missile weapons are
+        possible when the enemy is more than 5′ away. Attack and damage rolls
+        are described in @UUID[.2ZVbdba920KQUBGM]{Core
+        Rules}.</p><p><strong>Modifiers:</strong> A character’s Dexterity
+        modifier applies to attack rolls (but not damage rolls) for missile
+        attacks.</p><p><strong>Ammunition:</strong> For weapons that fire
+        ammunition, count the number of shots available. When ammunition runs
+        out, the weapon can no longer be used.</p><p><strong>Cover:</strong> A
+        target behind complete cover (e.g. hiding behind a wall) cannot be hit.
+        For targets behind partial cover, the referee judges an attack roll
+        penalty from –1 to –4. For example, a small table might incur a –1
+        penalty to missile attacks; dense woods might incur a –4
+        penalty.</p><h3>Cast a Spell</h3><p>Casting spells is explained in
+        @UUID[.nMC5xJIYdDSCp2GM]{Magic}. If a spell is not disrupted (see
+        below), it takes effect automatically. No die roll is required for spell
+        casting, but some spells require an attack roll or saving
+        throw.</p><p><strong>No movement:</strong> Casting a spell requires full
+        concentration: the caster cannot move in the same
+        round.</p><p><strong>Disruption:</strong> If a spell caster loses
+        initiative and is successfully attacked or fails a saving throw before
+        their turn, the spell being cast is disrupted and fails. The caster
+        loses this usage of the spell for this day, as if the spell had been
+        cast.</p><h3>Surrender or Flee</h3><p><strong>Players:</strong> If
+        players surrender, the referee decides how monsters react. If players
+        flee, follow the guidelines on
+        @UUID[.x4qC3czOEpUtizPr#flee]{Flee}.</p><p><strong>Monsters:</strong> To
+        decide whether monsters surrender or flee, the referee can make a morale
+        check (usually for the whole group): a roll of [[/r 2d6]] compared
+        against the morale score listed in the monsters’ description. If the
+        roll is higher than the morale score, they surrender or flee. The
+        <em>Referee’s Quick-Start</em> has guidance for the referee on when to
+        check morale.</p><h3>Other Actions</h3><p>Other common actions include
+        using magic items, interacting with objects, and clerics attempting to
+        turn the undead. The referee must judge what is feasible within the
+        space of a round.</p><p><strong>Momentary actions:</strong> The referee
+        may allow combatants to take momentary actions (e.g. shouting a few
+        words, dropping a held object) in addition to their main action for the
+        round.</p>
+    sort: 1900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: nMC5xJIYdDSCp2GM
+    name: Magic
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Elves and magic-users can cast magic spells. Clerics also gain this
+        ability after reaching 2nd level.</p><p><strong>Arcane magic:</strong>
+        The magic of elves and magic-users is learned by esoteric study in
+        libraries and laboratories. This is called <strong><em>arcane
+        magic</em></strong>.</p><p><strong>Divine magic:</strong> The magic of
+        clerics is granted by the deity the cleric worships. This is called
+        <strong><em>divine magic</em></strong>.</p><p><strong>Spells per
+        day:</strong> Your level determines how many spells you can cast each
+        day.</p><h2>Casting Spells</h2><p>Your character casts a spell by
+        precisely replicating a special sequence of hand motions and magic
+        words.</p><p><strong>Freedom:</strong> You must be able to speak and
+        move freely. You cannot cast a spell if bound, gagged, or magically
+        silenced.</p><p><strong>No roll:</strong> No die roll is required to
+        cast a spell, but some spells allow the target a saving throw to avoid
+        or reduce the effect.</p><p><strong>Once per day:</strong> Once a spell
+        is cast, you cannot cast it again until the next day.</p><h2>Selecting
+        Targets</h2><p>Most spells are cast on a specific creature, object, or
+        area—the spell’s <strong><em>target</em></strong> (sometimes called the
+        <strong><em>subject</em></strong>, in the case of spells placed on a
+        creature).</p><p><strong>Line of sight:</strong> Unless noted in a
+        spell’s description, you must be able to see the intended
+        target.</p><p><strong>Single and multiple targets:</strong> Some spells
+        affect a single target which you must choose when casting the spell.
+        Other spells affect multiple targets within a physical area specified by
+        the spell description (e.g. a 20′ radius around a point chosen when
+        casting the spell).</p><h2>Adventuring Tip: When You’ve Cast</h2><h2>All
+        Your Spells</h2><p>Low-level magic-users can only cast a few spells each
+        day. Here are some ideas for how to keep contributing to the game once
+        you’ve used up your spells.</p><p><strong>Role-play:</strong> Act like a
+        wizard! Pretend to work magic or threaten to cast spells you don’t have.
+        A convincing act could keep superstitious monsters at
+        bay.</p><p><strong>Languages:</strong> Magic-users often have higher
+        Intelligence than other characters, granting them knowledge of
+        additional languages. Use these to negotiate, bargain, threaten, get
+        information, and avoid conflict whenever you
+        can.</p><p><strong>Equipment:</strong> Magic-users are not typically
+        burdened with heavy armour and weapons, which gives you space to bring
+        along useful adventuring gear (e.g. 10′ pole, oil flasks, torches,
+        rope). Burning oil and holy water are potent
+        weapons.</p><p><strong>Magic items:</strong> Magic-users can use many
+        types of magic items that other characters cannot (e.g. magic wands).
+        Seek out these items to keep a few extra tricks up your
+        sleeve.</p><p><strong>Hit Dice (HD):</strong> Certain spells only affect
+        creatures of up to a specific power level, known as a creature’s
+        <strong><em>Hit Dice (HD)</em></strong>. This is the number of dice
+        rolled to determine a creature’s hit points. Creatures with higher Hit
+        Dice have more hit points and are more powerful. The referee can look up
+        a monster’s Hit Dice by referring to its description in the
+        <em>Referee’s Quick-Start</em>. Characters have Hit Dice equal to their
+        level (e.g. a 2nd-level character has 2 HD).</p><p><strong>Hit Dice
+        totals:</strong> Certain spells affect one or more targets based on a
+        total number of Hit Dice. For example, a spell might affect a group of
+        monsters whose Hit Dice total up to 10.</p>
+    sort: 2000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: h1npDFPXuaJYpLZv
+    name: Returning to Town
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><em>Emerging from the ruined beast cult temple, you retrace your
+        steps along the old forest pathways back towards the local town. Laden
+        with treasures, or perhaps the dead body of a not-so-fortunate
+        companion, you seek a comfortable bed to rest and recuperate before your
+        next delve.</em></p><h2>Experience Point Awards</h2><p>When you return
+        to town after a dungeon delve, the referee awards experience points (XP)
+        to the party as follows.</p><p><strong>Monsters defeated:</strong> Each
+        monster the party defeated (i.e. slew, outsmarted, captured, scared
+        away, etc.) grants a certain amount of XP. This amount is listed in
+        monster descriptions in the
+        @UUID[JournalEntry.IbNWIIRnug528cWk]{Referee’s
+        Quick-Start}.</p><p><strong>Treasure acquired:</strong> Coins, gems,
+        jewellery, and other items of value retrieved from the dungeon grant 1
+        XP per gold piece value. Magic items do not grant XP, but have special
+        powers useful during adventuring.</p><p><strong>Dividing XP:</strong> XP
+        awarded to the party is divided evenly between all characters who
+        survived the adventure.</p><p><strong>Accumulating XP:</strong> Add any
+        XP you gained to the XP total on your character sheet. When your XP
+        total equals or exceeds the amount noted under “XP For Next Level”, you
+        advance to the next experience level—congratulations! See the full
+        <em><strong>Old-School Essentials</strong></em> game for rules on
+        advancing to 2nd level and beyond.</p><h2>If Your Character
+        Died</h2><p>Adventuring is a career with great rewards and great risks.
+        Every time characters delve into the underworld, they risk an untimely
+        death at the hands of horrid monsters, fiendish traps, or evil magic.
+        This danger is part of the fun and challenge of the
+        game!</p><p><strong>Choosing a new character:</strong> If your character
+        dies, you can choose a new adventurer to join the party on their next
+        delve. If there are spare characters not being used by another player,
+        pick one of these. Characters can be reused multiple times by changing
+        their name and background details.</p><p><strong>Rolling a
+        character:</strong> See the full <em><strong>Old-School
+        Essentials</strong></em> game for rules on creating new characters of
+        your own.</p><h2>Dividing Treasure</h2><p>Upon returning to safety,
+        divide the spoils of the adventure between surviving characters in any
+        way agreed by the group.</p><p><strong>Monetary treasure:</strong> Is
+        usually divided evenly between characters.</p><p><strong>Magic
+        items:</strong> Discuss among the group which character is best able to
+        use each item. Make sure that all characters receive a fair share of
+        magic items over time.</p><h2>While in Town</h2><p>Spending time in town
+        gives you the chance to rest, heal, and spend your hard-earned
+        gold.</p><p><strong>Rest and healing:</strong> Staying at an inn costs 1
+        gold piece per day. You heal [[/r 1d3]] hit points per full day of
+        rest.</p><img
+        src="systems/ose/assets/quickstart/art/players-35-1.webp"><p><strong>Buying
+        equipment:</strong> See @UUID[.CX5IAxhplJWaUSx5]{Adventuring Gear} and
+        @UUID[.L09BA3Isy44xRYpk]{Armour &amp; Weapons} for details on items you
+        can buy. Note any items you purchase on your character sheet, and be
+        sure to deduct the appropriate amount of gold.</p>
+    sort: 2100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: CX5IAxhplJWaUSx5
+    name: Adventuring Gear
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <div class="ose-notice"><h2>Coinage</h2><p>The most commonly used coins
+        are gold pieces (gp), silver pieces (sp—worth 1/10th of a gold piece),
+        and copper pieces (cp—worth 1/100th of a gold
+        piece).</p></div><h3>Containers</h3><table><thead><tr><th><p><strong>Item</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th></tr></thead><tbody><tr><td><p>Backpack</p></td><td><p>5</p></td></tr><tr><td><p>Sack</p></td><td><p>2</p></td></tr><tr><td><p>Waterskin</p></td><td><p>1</p></td></tr></tbody></table><h3>Light
+        Sources</h3><table><thead><tr><th><p><strong>Item</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th></tr></thead><tbody><tr><td><p>Lantern</p></td><td><p>10</p></td></tr><tr><td><p>Oil
+        (1 flask)</p></td><td><p>2</p></td></tr><tr><td><p>Tinder box (flint
+        &amp; steel)</p></td><td><p>3</p></td></tr><tr><td><p>Torches
+        (6)</p></td><td><p>1</p></td></tr></tbody></table><h3>Tools</h3><table><thead><tr><th><p><strong>Item</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th></tr></thead><tbody><tr><td><p>Crowbar</p></td><td><p>10</p></td></tr><tr><td><p>Grappling
+        hook</p></td><td><p>25</p></td></tr><tr><td><p>Hammer</p></td><td><p>2</p></td></tr><tr><td><p>Holy
+        symbol</p></td><td><p>25</p></td></tr><tr><td><p>Holy water (1
+        vial)</p></td><td><p>25</p></td></tr><tr><td><p>Iron spikes
+        (12)</p></td><td><p>1</p></td></tr><tr><td><p>Mirror (hand-sized,
+        steel)</p></td><td><p>5</p></td></tr><tr><td><p>Pole (10′ long,
+        wooden)</p></td><td><p>1</p></td></tr><tr><td><p>Rations (7
+        days)</p></td><td><p>15</p></td></tr><tr><td><p>Rope (50′
+        long)</p></td><td><p>1</p></td></tr><tr><td><p>Thieves’
+        tools</p></td><td><p>25</p></td></tr></tbody></table><h2>Containers</h2><p>Useful
+        for storing adventuring tools and supplies, and for filling with
+        treasure found on a successful delve.</p><p><strong>Backpack:</strong> A
+        leather bag that can be strapped over the shoulders, requiring no hands.
+        Can hold up to 400 coins.</p><p><strong>Sack:</strong> Can hold up to
+        600 coins.</p><p><strong>Waterskin:</strong> A leather container that
+        holds up to 2 pints (1 quart) of liquid.</p><h2>Light
+        Sources</h2><p>Essential for any delves into the dark places of the
+        earth.</p><p><strong>Lantern:</strong> Shutters allow the light to be
+        hidden and the flame protected. Burns one oil flask every four hours (24
+        turns). Casts light in a 30′ radius.</p><p><strong>Oil flask:</strong> A
+        flask of oil fuels a lantern for 4 hours (24
+        turns).</p><p><strong>Tinder box:</strong> Flint, steel, and tinder
+        contained in a small box. Used to light fires, including torches. Using
+        a tinder box takes one round. There is a [2-in-6](chance:2) chance of
+        success per round.</p><p><strong>Torch:</strong> When lit, casts light
+        in a 30′ radius and burns for 1 hour (6 turns). A burning torch can also
+        be used as a melee weapon in combat, dealing [[/r 1d4]] damage on a
+        hit.</p><div class="ose-notice"><h2>Adventuring Tip: Burning
+        Oil</h2><p>Adventurers often stock up on extra oil flasks, as they can
+        be used offensively.</p><p><strong>Throwing:</strong> A flask can be
+        thrown up to 50′ as a missile attack, soaking a creature on a successful
+        hit. When lit (e.g. by a torch), the oil deals [[/r 1d8]] damage, plus
+        another [[/r 1d8]] damage next combat
+        round.</p><p><strong>Pools:</strong> Pouring a flask of oil on the
+        ground creates a 3′ diameter pool. If lit, it burns for 1 turn.
+        Creatures passing through the flames suffer [[/r 1d8]]
+        damage.</p></div><h2>Tools</h2><p>Miscellaneous items useful during
+        adventures.</p><p><strong>Crowbar:</strong> An iron bar, 2–3′ long. Used
+        for prying open doors, chest lids, etc.</p><p><strong>Grappling
+        hook:</strong> Made of iron, with 3–4 hooks and a ring to attach a rope.
+        Useful for climbing and swinging.</p><p><strong>Hammer:</strong> Useful
+        for hammering in iron spikes or tapping stonework.</p><p><strong>Holy
+        symbol:</strong> Clerics must carry their deity’s holy symbol, often as
+        a pendant around the neck. Each deity has their own holy symbol (see
+        examples below).</p><p><strong>Holy water:</strong> Water blessed by a
+        holy person, stored in a special vial for use in religious rituals. Holy
+        water is harmful to undead monsters: a vial can be thrown up to 50′ as a
+        missile attack, dealing [[/r 1d8]] damage on a hit, plus another [[/r
+        1d8]] damage next combat round.</p><p><strong>Iron spikes:</strong> Can
+        be used for wedging doors open or shut, as an anchor to attach a rope
+        to, and many other purposes.</p><p><strong>Mirror:</strong> Useful for
+        looking around corners or for reflecting a monster’s
+        gaze.</p><p><strong>Pole, 10′:</strong> A 2″ thick wooden pole useful
+        for poking and prodding suspicious items in a
+        dungeon.</p><p><strong>Rations:</strong> Preserved food for long
+        journeys, sufficient for one person for a
+        week.</p><p><strong>Rope:</strong> Strong enough to hold the weight of
+        three people and their equipment.</p><p><strong>Thieves’ tools:</strong>
+        A set of lock-picking tools in a small
+        case.</p><table><tbody><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-backpack.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Backpack</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-sack.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Sack</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-waterskin.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Waterskin</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-lantern.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Lantern</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-oil-flask.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Oil
+        flask</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-tinder-box.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Tinder
+        box</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-torch.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Torch</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-crowbar.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Crowbar</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-grappling-hook.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Grappling
+        hook</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-hammer.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Hammer</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-holy-symbols.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Holy symbols
+        (L–R: Austerus, Black Alderman, Klath-Karnath,
+        Moumb)</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-holy-water-vial.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Holy water
+        vial</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-iron-spikes.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Iron
+        spikes</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-mirror.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Mirror</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-10-pole.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>10′
+        pole</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-rope.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Rope
+        (50′)</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/gear-thieves-tools.webp"
+        style="max-width:90px;max-height:90px"></p></td><td><p><em>Thieves’
+        tools (open and
+        rolled)</em></p></td><td></td><td></td></tr></tbody></table>
+    sort: 2200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: L09BA3Isy44xRYpk
+    name: Armour & Weapons
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <h2>Armour</h2><p><strong>Chain mail:</strong> A suit of interlocking
+        metal rings over a backing of quilted
+        fabric.</p><p><strong>Clothing:</strong> All characters start with a set
+        of standard clothing.</p><p><strong>Leather armour:</strong> A
+        breastplate of hardened leather segments, with soft leather covering the
+        rest of the body.</p><p><strong>Plate mail:</strong> Metal plates shaped
+        to the contours of the body. Sections of chain mail provide flexibility
+        at the joints.</p><p><strong>Shield:</strong> Made of metal or
+        reinforced wood. Increases the character’s AC by
+        1.</p><table><thead><tr><th><p><strong>Armour</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th><th><p><strong>Armour
+        Class</strong></p></th></tr></thead><tbody><tr><td><p>Clothing</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p>Leather</p></td><td><p>20</p></td><td><p>12</p></td></tr><tr><td><p>Chain
+        mail</p></td><td><p>40</p></td><td><p>14</p></td></tr><tr><td><p>Plate
+        mail</p></td><td><p>60</p></td><td><p>16</p></td></tr><tr><td><p>Shield</p></td><td><p>10</p></td><td><p>+1</p></td></tr></tbody></table><h2>Weapons</h2><p><strong>Arrow:</strong>
+        A wooden shaft tipped with a metal head.</p><p><strong>Battle
+        axe:</strong> A heavy axe with a 3′ haft.</p><p><strong>Club:</strong> A
+        2–3′ length of stout wood with a heavy
+        head.</p><p><strong>Dagger:</strong> A 1′-long, two-edged
+        blade.</p><p><strong>Hand axe:</strong> A 2′-long
+        hatchet.</p><p><strong>Longbow:</strong> A bow of around the wielder’s
+        height, typically 6′ in length.</p><p><strong>Mace:</strong> A 2–3′ haft
+        with a studded or flanged head.</p><p><strong>Pole arm:</strong> A long
+        haft (8′ or longer) tipped with a stabbing point or slashing
+        blade.</p><p><strong>Shortbow:</strong> A bow of around 4′ in
+        length.</p><p><strong>Short sword:</strong> A 2′ blade designed as a
+        thrusting and stabbing weapon.</p><p><strong>Sling:</strong> A strap of
+        leather or fabric used to twirl and launch stones at high
+        speed.</p><p><strong>Sling stone:</strong> A normal round
+        stone.</p><p><strong>Spear:</strong> A haft of strong, flexible wood,
+        typically around 5′ long, tipped with a stabbing metal
+        point.</p><p><strong>Staff:</strong> A stout wooden pole, 6–8′
+        long.</p><p><strong>Sword:</strong> Typically double-edged and around
+        3–4′ in length.</p><p><strong>Two-handed sword:</strong> A great, heavy
+        sword, 5–6′ in length.</p><p><strong>War hammer:</strong> A 2–3′ haft
+        tipped with a heavy metal hammer
+        head.</p><table><thead><tr><th><p><strong>Weapon</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th><th><p><strong>Damage</strong></p></th><th><p><strong>Notes</strong></p></th></tr></thead><tbody><tr><td><p>Battle
+        axe</p></td><td><p>7</p></td><td><p>[[/r 1d8]]</p></td><td><p>Melee,
+        Two-handed</p></td></tr><tr><td><p>Club</p></td><td><p>3</p></td><td><p>[[/r
+        1d4]]</p></td><td><p>Melee</p></td></tr><tr><td><p>Dagger</p></td><td><p>3</p></td><td><p>[[/r
+        1d4]]</p></td><td><p>Melee, Thrown (range
+        30′)</p></td></tr><tr><td><p>Hand
+        axe</p></td><td><p>4</p></td><td><p>[[/r 1d6]]</p></td><td><p>Melee,
+        Thrown (range
+        30′)</p></td></tr><tr><td><p>Longbow</p></td><td><p>40</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Shoots arrows (range 210′),
+        Two-handed</p></td></tr><tr><td><p>Mace</p></td><td><p>5</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Melee</p></td></tr><tr><td><p>Pole
+        arm</p></td><td><p>7</p></td><td><p>[[/r 1d10]]</p></td><td><p>Melee,
+        Two-handed</p></td></tr><tr><td><p>Shortbow</p></td><td><p>25</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Shoots arrows (range 150′),
+        Two-handed</p></td></tr><tr><td><p>Short
+        sword</p></td><td><p>7</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Melee</p></td></tr><tr><td><p>Silver
+        dagger</p></td><td><p>30</p></td><td><p>[[/r 1d4]]</p></td><td><p>Melee,
+        Thrown (range
+        30′)</p></td></tr><tr><td><p>Sling</p></td><td><p>2</p></td><td><p>[[/r
+        1d4]]</p></td><td><p>Shoots sling stones (range
+        160′)</p></td></tr><tr><td><p>Spear</p></td><td><p>3</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Melee, Thrown (range
+        60′)</p></td></tr><tr><td><p>Staff</p></td><td><p>2</p></td><td><p>[[/r
+        1d4]]</p></td><td><p>Melee,
+        Two-handed</p></td></tr><tr><td><p>Sword</p></td><td><p>10</p></td><td><p>[[/r
+        1d8]]</p></td><td><p>Melee</p></td></tr><tr><td><p>Two-handed
+        sword</p></td><td><p>15</p></td><td><p>[[/r 1d10]]</p></td><td><p>Melee,
+        Two-handed</p></td></tr><tr><td><p>War
+        hammer</p></td><td><p>5</p></td><td><p>[[/r
+        1d6]]</p></td><td><p>Melee</p></td></tr></tbody></table><h3>Notes</h3><p><strong>Melee:</strong>
+        Close quarters only (5′ or less).</p><p><strong>Shoots:</strong> Fires
+        the specified kind of ammunition up to the listed
+        range.</p><p><strong>Thrown:</strong> Thrown by hand up to the listed
+        range.</p><p><strong>Two-handed:</strong> Requires two hands to use. The
+        character cannot use a shield or carry a torch or
+        lantern.</p><h3>Ammunition</h3><table><thead><tr><th><p><strong>Ammunition</strong></p></th><th><p><strong>Cost
+        (gp)</strong></p></th></tr></thead><tbody><tr><td><p>Arrows (quiver of
+        20)</p></td><td><p>5</p></td></tr><tr><td><p>Silver-tipped arrow
+        (1)</p></td><td><p>5</p></td></tr><tr><td><p>Sling
+        stones</p></td><td><p>Free</p></td></tr></tbody></table><div
+        class="ose-notice"><h2>Adventuring Tip: Silver Weapons</h2><p>Some
+        undead monsters are immune to normal weapons but can be harmed by silver
+        daggers or silver-tipped arrows.</p></div><table><tbody><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-leather-armour.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Leather
+        armour, chain mail, plate mail, shield</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-dagger.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Dagger,
+        short sword, sword, two-handed sword</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-hand-axe.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Hand axe,
+        battle axe</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-war-hammer.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>War hammer,
+        club, mace</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-sling-with-stone.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Sling with
+        stone</em></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-longbow.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Longbow,
+        shortbow, arrow</em></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/weapons-spear.webp"
+        style="max-width:160px;max-height:160px"></p></td><td><p><em>Spear,
+        staff, pole arm</em></p></td><td></td><td></td></tr></tbody></table>
+    sort: 2300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 8KaRsl19TTwHS4Ws
+    name: 'Part 3: Appendices'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: ''
+    sort: 2400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 7seddN7rYbogE4Do
+    name: Glossary
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><strong>Ability modifier:</strong> A –3 to +3 modifier derived from a
+        character’s ability score and applied to various rolls in the
+        game.</p><p><strong>Ability scores:</strong> A character’s physical and
+        mental aptitudes—Strength, Intelligence, Wisdom, Dexterity,
+        Constitution, and Charisma. Each is rated from 3 to
+        18.</p><p><strong>Adventure:</strong> A series of one or more game
+        sessions during which a party of adventurers explores a specific
+        location or engages with a particular
+        plot.</p><p><strong>Adventurer:</strong> A person who embarks on
+        dangerous quests to acquire wealth and renown. All adventurers belong to
+        a class, and all player characters are
+        adventurers.</p><p><strong>Adventuring skills:</strong> Common skills
+        that all adventurers can use: barge stuck door, find room trap, find
+        secret door, hear noise.</p><p><strong>Arcane magic:</strong> Learned by
+        esoteric study.</p><p><strong>Area (of effect):</strong> The space in
+        the game world affected by a spell or special attack (e.g. a dragon’s
+        breath). Creatures within the area are affected.</p><p><strong>Armour
+        Class (AC):</strong> A creature’s ability to avoid being hit in
+        combat.</p><p><strong>Attack roll (or “hit roll”):</strong> A [[/r
+        1d20]]{d20} roll to determine whether an attack succeeds, aiming to
+        equal or beat an opponent’s Armour
+        Class.</p><p><strong>Campaign:</strong> A series of adventures, usually
+        involving a consistent set of characters and a consistent game
+        world.</p><p><strong>Character:</strong> A person in the imagined game
+        world, played by the referee (NPC) or a player
+        (PC).</p><p><strong>Class:</strong> Simple fantasy archetypes of
+        different adventuring professions and cultures (e.g. cleric, dwarf,
+        fighter, thief).</p><p><strong>Common (tongue):</strong> A language that
+        is widespread among intelligent species. All player characters—as well
+        as many monsters—are able to speak
+        Common.</p><p><strong>Concentration:</strong> Focusing completely on a
+        specific action. Unless stated otherwise, performing any other action or
+        being distracted (e.g. attacked) causes concentration to
+        end.</p><p><strong>cp:</strong> Copper piece. 100cp = 1 gold
+        piece.</p><p><strong>Creature:</strong> Any character or
+        monster.</p><p><strong>Damage roll:</strong> A die roll subtracted from
+        a creature’s hit point total when it suffers harm (often from an
+        attack).</p><p><strong>Deity:</strong> A god, goddess, demigod, or
+        similar higher power.</p><p><strong>Divine magic:</strong> Granted by a
+        deity or higher power.</p><p><strong>Dungeon:</strong> Indoor,
+        underground, or enclosed adventuring locales, for example tombs,
+        castles, or mines.</p><p><strong>Duration:</strong> The amount of game
+        time an effect (e.g. a spell) lasts for, typically specified in rounds,
+        turns, or hours.</p><p><strong>Encounter:</strong> An encounter occurs
+        when player characters meet another group of creatures while
+        adventuring.</p><p><strong>Experience points (XP):</strong> Awarded by
+        the referee for monsters defeated and treasures recovered on an
+        adventure. When a character accumulates a certain number of XP, they
+        increase in level.</p><p><strong>Exploration movement:</strong> Slow,
+        careful movement speed used when exploring dungeons.</p><p><strong>Game
+        time:</strong> The time that passes in the imagined game world as the
+        game is played.</p><p><strong>gp:</strong> Gold piece. The most common
+        coins.</p><p><strong>Hit Dice (HD):</strong> The number of dice used to
+        roll a creature’s hit points. HD is a broad indication of a creature’s
+        power.</p><p><strong>Hit points (hp):</strong> A creature’s ability to
+        avoid dying. Damage reduces a creature’s hp total. If reduced to 0, the
+        creature dies.</p><p><strong>Infravision:</strong> A kind of heat vision
+        possessed by certain characters and monsters, allowing them to see in
+        the dark to a certain range.</p><p><strong>Initiative roll:</strong> A
+        [[/r 1d6]]{d6} roll to determine which side acts first in
+        combat.</p><p><strong>Level (dungeon):</strong> The challenge and reward
+        of a dungeon level, usually based on its depth below the
+        surface.</p><p><strong>Level (experience):</strong> A character’s
+        experience as an adventurer. Characters begin at 1st level and advance
+        through successful adventuring.</p><p><strong>Level (spell):</strong>
+        The difficulty and power of a magic spell that can be
+        cast.</p><p><strong>Melee:</strong> Attacks with close-quarters weapons
+        or natural weaponry (e.g. swords, axes, claws,
+        fists).</p><p><strong>Missile:</strong> Attacks with thrown or fired
+        weapons (e.g. arrows, spears).</p><p><strong>Monster:</strong> Any
+        creature encountered by the party during an adventure. All monsters are
+        played by the referee.</p><p><strong>Morale:</strong> A rating for a
+        creature’s bravery and perseverance in battle.</p><p><strong>Movement
+        rate:</strong> The distance a creature can move in one exploration turn
+        and one combat round.</p><p><strong>Non-player character (NPC):</strong>
+        Any character not played by a player. The referee plays all
+        NPCs.</p><p><strong>Party:</strong> The group of characters who go on
+        adventures together.</p><p><strong>Player:</strong> A participant in the
+        game. Each player usually runs a single character.</p><p><strong>Player
+        character (PC):</strong> The imagined character played by a
+        player.</p><p><strong>Range:</strong> The maximum distance a spell or
+        missile weapon can target.</p><p><strong>Reaction roll:</strong> A [[/r
+        2d6]] roll determining a creature’s reaction when
+        encountered.</p><p><strong>Real time:</strong> The time that passes in
+        the real world as the game is played.</p><p><strong>Referee:</strong>
+        The person who designs the game world and runs game sessions for the
+        other players, arbitrating the rules and determining the reactions of
+        people and creatures encountered.</p><p><strong>Role-playing:</strong>
+        The act of deciding a character’s actions and speech by considering
+        their point of view in the imagined world.</p><p><strong>Round:</strong>
+        A span of game time (about 10 seconds) used in
+        combat.</p><p><strong>Saving throw (or “save”):</strong> A [[/r
+        1d20]]{d20} roll to avoid a detrimental effect (e.g. poison, dragon’s
+        breath), aiming to equal or beat a number defined by the character’s
+        class.</p><p><strong>Session:</strong> Each time the players and referee
+        gather to play the game is referred to as a session. Sessions typically
+        last around 2–6 hours.</p><p><strong>sp:</strong> Silver piece. 10sp = 1
+        gold piece.</p><p><strong>Surprise roll:</strong> A [[/r 1d6]]{d6} roll
+        to determine whether a group of creatures is taken unawares when
+        encountering another group.</p><p><strong>Thief skills:</strong>
+        Specialised skills of stealth and infiltration that only thieves can
+        use.</p><p><strong>Treasure:</strong> Coins, gems, and other precious
+        items, often hoarded by monsters.</p><p><strong>Turn:</strong> A span of
+        game time (about 10 minutes) used in dungeon
+        exploration.</p><p><strong>Turning the undead:</strong> A cleric’s
+        ability to channel their deity’s power to cause undead monsters to
+        flee.</p><p><strong>Undead:</strong> Monsters that were once alive but
+        which have been dragged back from death by evil magic. For example,
+        skeletons, zombies, ghouls.</p><p><strong>Wilderness:</strong> Outdoor
+        adventuring locales, for example forests or deserts.</p>
+    sort: 2500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: aHAlRWcYax1yvuVY
+    name: Tips for Successful Adventuring
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img src="systems/ose/assets/quickstart/art/players-42-1.webp"><h2>Set
+        an Objective</h2><p>Before you set out on an adventure, decide an
+        objective for the group to accomplish for the game session. For example,
+        you may resolve to investigate a rumour, defeat a previously encountered
+        monster, or reach a deeper level of the dungeon. Having a clear
+        objective will help you better prepare for the challenges ahead, making
+        decisions like where to go, what equipment to bring, and what spells to
+        memorise easier.</p><h2>Think Outside the Box</h2><p>The solutions to
+        challenges you encounter are often not found on your character sheet.
+        Your character, especially at low levels, has few special abilities—but
+        they can still do anything a normal person can do. For example, you
+        could discover a pit trap by prodding the floor ahead with a 10′ pole,
+        or lure away a tough monster with food or treasure. Think about the game
+        world as a real place to interact with, and you will be able to
+        accomplish more than you ever could using solely the game statistics and
+        abilities on your character sheet.</p><h2>Work Together</h2><p>A party
+        is stronger together. Not only do numbers benefit the party in combat,
+        but a well-balanced group allows you to approach challenges with
+        different skills and abilities. Working together is especially important
+        at low levels, as individuals are unlikely to survive dangerous dungeons
+        alone.</p><h2>Use Time Wisely</h2><p>Don’t waste time while adventuring.
+        Each turn spent in the dungeon depletes your resources and risks an
+        encounter with wandering monsters.</p><h2>Avoid Unnecessary
+        Encounters</h2><p>Don’t try to fight every enemy you come into contact
+        with. Ultimately, your goal is to obtain treasure, so needless fights
+        will only deplete your resources. Utilise stealth and reconnaissance to
+        avoid potential threats. If your enemies are sentient, try to talk to
+        them. You may be able to negotiate or even form
+        alliances.</p><h2>Prepare for Combat</h2><p>Sometimes, combat is
+        inevitable. In situations where you must fight, don’t fight fair. Use
+        planning and tactics to tip chances in your favour. Utilise anything in
+        the combat area, or the whole of the dungeon, that might give you an
+        advantage.</p><h2>Know When to Retreat</h2><p>Keep track of your party’s
+        resources and strength so that you can retreat back to the safety of
+        town before it’s too late. Retreating may also be the best option in a
+        combat encounter, if your party is outnumbered or outmatched. In these
+        situations, it is better to flee than die a needless death.</p><h2>Keep
+        a Good Map</h2><p>Draw a map of the dungeon to track your progress as
+        you explore. The map need not be overly detailed or precise, but it
+        should be enough to navigate the dungeon. A good map can help you
+        discover hidden areas or features and plan out combat encounters. For
+        accurate and detailed maps, mapping on graph paper is best—use a scale
+        of 10′ per square. Some commonly used dungeon mapping symbols are shown
+        below.</p><h2>Keep Notes</h2><p>Make notes about your party’s
+        adventures, keeping track of the places you’ve explored, battles you’ve
+        fought, people and monsters met, treasures obtained, and mysteries to be
+        solved. Good notes can be invaluable in recalling events from previous
+        sessions.</p><h2>Common Dungeon Mapping
+        Symbols</h2><table><tbody><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/map-open-doorway.webp"
+        width="90"></p><p><strong>Open Doorway</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-door.webp"
+        width="90"></p><p><strong>Door</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-double-door.webp"
+        width="90"></p><p><strong>Double Door</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-secret-door.webp"
+        width="90"></p><p><strong>Secret Door</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-one-way-door.webp"
+        width="90"></p><p><strong>One-Way Door</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-one-way-secret-door.webp"
+        width="90"></p><p><strong>One-Way Secret
+        Door</strong></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/map-revolving-door.webp"
+        width="90"></p><p><strong>Revolving Door</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-portcullis.webp"
+        width="90"></p><p><strong>Portcullis</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-stairs-wide-steps-at-top.webp"
+        width="90"></p><p><strong>Stairs (wide steps at
+        top)</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-spiral-stairs-wide-at-top.webp"
+        width="90"></p><p><strong>Spiral Stairs (wide at
+        top)</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-open-pit.webp"
+        width="90"></p><p><strong>Open Pit</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-covered-pit.webp"
+        width="90"></p><p><strong>Covered
+        Pit</strong></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/map-trap.webp"
+        width="90"></p><p><strong>Trap</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-sliding-stairs-trap.webp"
+        width="90"></p><p><strong>Sliding Stairs
+        Trap</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-slide.webp"
+        width="90"></p><p><strong>Slide</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-trapdoor-in-floor.webp"
+        width="90"></p><p><strong>Trapdoor in Floor</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-trapdoor-in-ceiling.webp"
+        width="90"></p><p><strong>Trapdoor in
+        Ceiling</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-ladder.webp"
+        width="90"></p><p><strong>Ladder</strong></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/map-fireplace.webp"
+        width="90"></p><p><strong>Fireplace</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-curtain-or-tapestry.webp"
+        width="90"></p><p><strong>Curtain or
+        Tapestry</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-illusionary-wall.webp"
+        width="90"></p><p><strong>Illusionary Wall</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-dais.webp"
+        width="90"></p><p><strong>Dais</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-statue.webp"
+        width="90"></p><p><strong>Statue</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-pool.webp"
+        width="90"></p><p><strong>Pool</strong></p></td></tr><tr><td><p><img
+        src="systems/ose/assets/quickstart/art/map-pillar-or-column.webp"
+        width="90"></p><p><strong>Pillar or Column</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-altar.webp"
+        width="90"></p><p><strong>Altar</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-table.webp"
+        width="90"></p><p><strong>Table</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-chest.webp"
+        width="90"></p><p><strong>Chest</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-bed.webp"
+        width="90"></p><p><strong>Bed</strong></p></td><td><p><img
+        src="systems/ose/assets/quickstart/art/map-rubble.webp"
+        width="90"></p><p><strong>Rubble</strong></p></td></tr></tbody></table><img
+        src="systems/ose/assets/quickstart/art/players-43-1.webp">
+    sort: 2600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: qIU8a8ywQotEtQR6
+    name: The Old-School Play Style
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The rules and play style of <strong><em>OSE</em></strong> and other
+        old-school RPGs differ somewhat from modern games like <em>D&amp;D 5th
+        Edition</em> and <em>Pathfinder</em>—old-school games emphasise
+        exploration, peril, and problem solving over rules mastery and powerful
+        characters. Some of the main differences are discussed here, to
+        introduce players familiar with modern RPGs to the unique style of
+        old-school games.</p><h2>Danger is Real</h2><p>1st-level characters in
+        <strong><em>OSE</em></strong> are very vulnerable. They are daring or
+        foolhardy individuals at the beginning of their adventuring careers,
+        with limited special abilities and few hit points. Part of the fun of
+        the game is the challenge of working as a team to survive perilous
+        adventures. Characters may die, but with clever play the party as a
+        whole will prevail. Advancing to 2nd level and higher is an achievement
+        to be celebrated!</p><h2>Combat is Not Fair</h2><p>Characters entering
+        into battle place their lives in the hands of fate. Monsters are not
+        ranked by challenge level, and encounters are not guaranteed to be
+        matched to characters’ capabilities. This produces a challenging and
+        engaging game, where players must find clever ways to defeat more
+        powerful enemies.</p><h2>XP for Treasure</h2><p>While characters earn a
+        small number of experience points for defeating monsters, the main
+        source of XP in <strong><em>OSE</em></strong> is treasure brought back
+        from dangerous adventure sites: 1 XP per 1gp value of treasure. This
+        encourages players to think outside the box. Fighting monsters head-on
+        is often not the best way to get treasure; stealth, bargaining, and
+        trickery are equally valid (and often less dangerous!)
+        approaches.</p><h2>Creativity and Customisation</h2><p>Even at higher
+        levels, <strong><em>OSE</em></strong> characters have a limited number
+        of special abilities and very few options for mechanical customisation.
+        The game thus encourages players to cultivate skills of creative
+        problem-solving and adventuring savvy, rather than mastery of intricate
+        character builds and rules options. Instead of build options on the
+        character sheet, characters are customised by their deeds in the game.
+        Equipment, magic items, relationships, character traits, and personal
+        goals all differentiate one character from another.</p><h2>Magic Is Rare
+        and Powerful</h2><p>Most <strong><em>OSE</em></strong> characters cannot
+        cast spells. Even clerics do not gain the ability to cast spells until
+        attaining 2nd level. Those who do have access to magic have a very
+        limited number of spells they can cast each day. For example, a
+        1st-level magic-user can memorise and cast but a single spell each day.
+        However, spells tend to be very powerful. For example, <em>charm
+        person</em> can turn a foe into an ally with a near-permanent duration,
+        and <em>sleep</em> can put large groups of monsters to sleep for
+        hours.</p><h2>Class Balance</h2><p>The <strong><em>OSE</em></strong>
+        character classes are designed as fun archetypes that play an important
+        role in an adventuring party, but they are not all equally powerful.
+        This imbalance is addressed by differing class advancement tables. Some
+        classes have more powerful abilities but require more XP to advance in
+        level, while others are weaker but advance more
+        quickly.</p><h2>Randomness in Character Creation</h2><p>When creating a
+        character in <strong><em>OSE</em></strong>, many factors are determined
+        purely at random. A prime example is character ability scores, each of
+        which is rolled on [[/r 3d6]]. Players must come to character creation
+        with an attitude of open-mindedness, allowing the random rolls to fire
+        the imagination and inspire original and unexpected character concepts.
+        Random character creation also tends to be quick, as the number of
+        decision points players need to consider is minimised.</p><h2>Ability
+        Checks Not Common</h2><p>Ability scores in <strong><em>OSE</em></strong>
+        determine modifiers to a number of actions in the game, but are
+        otherwise seldom used. Low rolls for ability scores are therefore not
+        absolutely crippling to a character.</p><h2>Dwarf, Elf, and Halfling
+        Classes</h2><p>The full <strong><em>OSE</em></strong> game provides two
+        ways of creating non-human characters: either by separately choosing
+        race and class or by choosing a “demihuman class” that wraps up all
+        traits into a single simple package. The dwarf, elf, and halfling
+        characters in this <em>Quick-Start</em> are created using the latter
+        option, for simplicity.</p><h2>Theatre of the Mind</h2><p>While some
+        groups use miniatures when playing <strong><em>OSE</em></strong>, the
+        game rules assume the use of the “theatre of the mind” play style.
+        Character abilities do not rely on precise placement, leading to
+        simpler, faster combat encounters.</p><h2>Emergent
+        Story</h2><p>Characters in <strong><em>OSE</em></strong> typically start
+        play with only minimal pre-established history or background. With
+        character death an ever-present possibility at low levels, players tend
+        not to spend time imagining an elaborate character history in advance of
+        play. Instead, each character’s story and background are developed
+        through play. The skilled and lucky few who make it to higher experience
+        levels carry with them tales of epic deeds, narrow escapes from doom,
+        and glorious triumphs that players can cherish and celebrate.</p><h2>The
+        Party Is Foremost</h2><p>All of the preceding points combine to place
+        the focus of the game firmly on the adventuring party as a whole, rather
+        than on the capabilities or stories of individual characters. If
+        characters are to emerge victorious from perilous dungeons and
+        wilderness regions, they must work together and contribute their skills
+        to the group’s survival.</p>
+    sort: 2700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: SYcpXHmXaZRYBNVr
+    name: The Full Old-School Essentials Game
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>This <em>Quick-Start</em> is your stepping stone into a vast realm of
+        imagination and fantasy adventure. Once you’ve completed the adventure
+        in this <em>Quick-Start</em> and feel comfortable with the basic rules,
+        you are ready to graduate to the full <em><strong>Old-School
+        Essentials</strong></em> game!</p><h2>Old-School Essentials
+        Books</h2><img src="systems/ose/assets/quickstart/art/players-46-1.webp"
+        width="200" style="float:right"><p>The full game consists of two core
+        books: the <em>Player’s Book</em> and the <em>Referee’s Book</em>.
+        <strong>Which book to buy?</strong> If you intend to play in games run
+        by someone else, the <em>Player’s Book</em> has everything you need. If
+        you want to run your own games as referee, you need both
+        books.</p><h3>The Player’s Book</h3><p>The complete game rules, 13
+        fantastic classes, 10 classic races (fantasy species and cultures), full
+        equipment lists, and over 200 weird and wonderful spells. 256-page
+        hardcover.</p><h3 style="clear:both">The Referee’s Book</h3><img
+        src="systems/ose/assets/quickstart/art/players-46-2.webp" width="200"
+        style="float:right"><p>Full guidelines for creating and running
+        adventures, over 330 fearsome monsters, and over 300 wondrous magic
+        items. 256-page hardcover.</p><h3>Accessories and Adventures</h3><p>A
+        range of <em><strong>OSE</strong></em> supplements, pre-made adventures,
+        and accessories such as referee screens are also available from Necrotic
+        Gnome.</p><p><a href="https://ose-rpg.com/"
+        target="_blank">ose-rpg.com</a></p><h2 style="clear:both">What’s in The
+        Full Game?</h2><p>Armed with the <em><strong>OSE</strong></em>
+        <em>Player’s Book</em>, you are set for decades of adventure! Here’s a
+        look at what’s in this tome of lore.</p><p><strong>2nd level and
+        beyond:</strong> Rules for advancing characters to the heights of power,
+        as mighty lords and arch-wizards.</p><p><strong>More classes:</strong>
+        Acrobat, assassin, barbarian, bard, cleric, druid, fighter, illusionist,
+        knight, magic-user, paladin, ranger, thief.</p><p><strong>More fantasy
+        races:</strong> Drow, duergar, dwarf, elf, gnome, half-elf, halfling,
+        half-orc, human, svirfneblin.</p><p><strong>More character
+        options:</strong> Create a character by choosing class and race
+        separately (e.g. an elf knight or a halfling thief). Customise your
+        character with weapon proficiencies, secondary skills, languages,
+        alignment, and more.</p><p><strong>More spells:</strong> Over 200 spells
+        in total: 34 cleric spells, 34 druid spells, 72 illusionist spells, 72
+        magic-user spells.</p><p><strong>More items:</strong> Including poisons,
+        dogs, mounts, land vehicles, and ships.</p><p><strong>Wilderness and
+        waterborne adventures:</strong> Rules and procedures for adventuring in
+        the wilderness and at sea.</p><p><strong>Followers and
+        strongholds:</strong> Rules for hiring retainers, specialists, and
+        mercenaries, as well as complete price lists for building your own
+        castle or wizard tower.</p><p><strong>Optional rules:</strong> Dozens of
+        options to tweak the game to your preferences.</p><h2>The Full Game
+        Rules</h2><p>This <em>Quick-Start</em> presents a slightly simplified
+        version of the <em><strong>OSE</strong></em> rules, designed to help
+        beginners learn the system. Following are some of the more detailed
+        rules and options in the full game.</p><p><strong>Descending / ascending
+        AC:</strong> RPGs from the 1970s–1990s used a different Armour Class
+        system, where lower AC values are better. This is known as
+        <em><strong>descending AC</strong></em>, in contrast to the more modern
+        <em><strong>ascending AC</strong></em> used in this
+        <em>Quick-Start</em>. <em><strong>OSE</strong></em> supports both AC
+        systems, for easy compatibility with vintage
+        adventures.</p><p><strong>Combat phases:</strong> Instead of simply
+        moving and acting each round, combat actions are resolved in phases:
+        movement, missile attacks, spells, melee attacks. This helps to manage
+        large combats.</p><p><strong>Missile weapon range brackets:</strong>
+        Each missile weapon has short, medium, and long ranges. Short-range
+        attacks gain a bonus, while those at long range are
+        penalised.</p><p><strong>Prime requisites:</strong> Each class has an
+        ability score (or scores) that affects the rate at which characters of
+        that class accumulate experience points. Characters with a higher score
+        in their class’s prime requisite advance more quickly.</p><img
+        src="systems/ose/assets/quickstart/art/players-47-1.webp">
+    sort: 2800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+folder: 6IJnYrnCubruaDiu
+sort: 100000
+categories: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

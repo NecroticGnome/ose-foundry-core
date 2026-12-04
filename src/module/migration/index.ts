@@ -1,7 +1,7 @@
 /**
  * @file Opt-in world migration from typed classes to class items.
  */
-import { worldActors } from "../effects/tweak-effects";
+import { saveTweaks, worldActors } from "../effects/tweak-effects";
 import { buildClassIndex } from "./class-index";
 import { convertActor, type ReportEntry } from "./convert-actor";
 import { isBlankSpellSlotChange } from "./plan-conversion";
@@ -122,6 +122,23 @@ export const promptClassMigration = async () => {
   if (!entries.some((e) => e.status === "error")) {
     await game.settings.set(game.system.id, "systemMigrationVersion", CLASS_ITEMS_MIGRATION);
   }
+};
+
+// The Quick-Start adventure's pregenerated characters which are not yet migrated.
+// biome-ignore lint/suspicious/noExplicitAny: Foundry's importAdventure hook arguments
+export const quickStartPregens = (adventure: any, created: any, updated: any): any[] => {
+  if (adventure?.pack !== `${game.system.id}.quickstart`) return [];
+  return [...(created?.Actor ?? []), ...(updated?.Actor ?? [])].filter(isPending);
+};
+
+// Gives the Quick-Start's pregens class items as they're imported.
+// biome-ignore lint/suspicious/noExplicitAny: Foundry's importAdventure hook arguments
+export const migrateQuickStartPregens = async (adventure: any, _options: unknown, created: any, updated: any) => {
+  const actors = quickStartPregens(adventure, created, updated);
+  if (!actors.length) return;
+  await runClassMigration(actors);
+  // New characters have no old XP bonus to keep: their class item's prime requisite bonus applies.
+  for (const actor of actors) await saveTweaks(actor, { xp: 0 });
 };
 
 // #210: drops the bad spell slot changes 3.2.0-3.3.0 added to Migration Adjustments; runs once.

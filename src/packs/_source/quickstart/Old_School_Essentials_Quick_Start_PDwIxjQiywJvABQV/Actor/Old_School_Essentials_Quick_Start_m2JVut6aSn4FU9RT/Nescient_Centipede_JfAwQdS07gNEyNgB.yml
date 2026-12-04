@@ -1,0 +1,176 @@
+_id: JfAwQdS07gNEyNgB
+name: Nescient Centipede
+type: monster
+img: systems/ose/assets/quickstart/tokens/letter-c.webp
+folder: m2JVut6aSn4FU9RT
+sort: 0
+system:
+  retainer:
+    enabled: false
+    loyalty: 0
+    wage: ''
+  hp:
+    hd: 1d4
+    value: 2
+    max: 2
+  ac:
+    value: 9
+    mod: 0
+  aac:
+    value: 10
+    mod: 0
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  saves:
+    death:
+      value: 12
+    wand:
+      value: 13
+    paralysis:
+      value: 14
+    breath:
+      value: 15
+    spell:
+      value: 16
+  movement:
+    base: 60
+    value: ''
+  initiative:
+    value: 0
+    mod: 0
+  languages:
+    value: []
+  details:
+    biography: >-
+      <p>2′-long centipede with orange freckles splattered across its iridescent
+      purple
+      exoskeleton.</p><p>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.lkJOQhoKVOcL79s2]</p>
+    alignment: Neutral
+    xp: '6'
+    specialAbilities: '0'
+    treasure:
+      table: ''
+      type: ''
+    appearing:
+      d: ''
+      w: ''
+    morale: '7'
+    movement: 60′ (20′)
+  attacks: ''
+  config: {}
+prototypeToken:
+  name: Nescient Centipede
+  displayName: 20
+  actorLink: false
+  disposition: -1
+  displayBars: 20
+  bar1:
+    attribute: hp
+  lockRotation: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/letter-c.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: DYKGN0Cphvrjpb4C
+    name: Bite
+    type: weapon
+    sort: 400000
+    flags: {}
+    img: icons/skills/melee/swords-parry-block-blue.webp
+    effects: []
+    folder: null
+    system:
+      description: poison
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      save: poison
+      equipped: false
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: green
+      damage: ''
+      bonus: 0
+      tags: []
+      slow: false
+      missile: false
+      melee: true
+      counter:
+        value: 1
+        max: 1
+      itemslots: 1
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: dRq8rD7APKJB4WtE
+    name: Poison
+    type: ability
+    sort: 100000
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>Causes victims to suffer total amnesia for 1d3 turns (save versus
+        poison to resist). Affected victims are unable to cast spells and have a
+        3-in-6 chance (per turn or round) of milling around doing nothing.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

@@ -1,0 +1,164 @@
+_id: nQIFz1MHvXQWQnvj
+name: Wandering Monsters
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 1d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: 8QhGEJyZSFl5cx0h
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>[[/r 1d6+1]] @UUID[Actor.90ySZnq31EUDRQQn]{gullygug warriors}
+      (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-warrior]{p7}</strong></em>)
+      with clubs (1d4 damage) searching for threats to their baths (Area
+      @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}).</p>
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: NbU7m7QhU7RAoO3l
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>[[/r 1d4]] @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeletons}
+      (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#ape-skeletons]{p7}</strong></em>)
+      mindlessly patrolling.</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: LE5t0nOgi9ePr5UZ
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      Hideous squelching and slurping sounds: the
+      @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid}
+      (<strong><em>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.nEWfHzkP7BIsOTSH]{p14}</em></strong>)
+      from Area
+      @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.nEWfHzkP7BIsOTSH]{15}
+      appears!
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+  - _id: zFSt9O668UJILQUm
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: Ghostly ape screeches echo from an unknown source.
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+  - _id: aPdnb3DdvcpAHOYK
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: Errant plumes of steam vent from cracks in the walls.
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+  - _id: beicS7EY27P3zcLe
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: An ill wind extinguishes torches and slams doors shut.
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null

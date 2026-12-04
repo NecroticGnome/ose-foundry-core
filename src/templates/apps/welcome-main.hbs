@@ -1,0 +1,35 @@
+<section class="tab {{#if tab.active}}active{{/if}}" data-group="{{tab.group}}" data-tab="{{tab.id}}">
+  <img class="hero" src="{{hero}}" alt="" />
+  <fieldset class="help">
+    <legend>{{localize "OSE.welcome.Help"}}</legend>
+    <ul class="links">
+      <li><a href="{{links.guide}}" target="_blank" rel="noopener">{{localize "OSE.welcome.LinkGuide"}}</a></li>
+      <li><a href="{{links.rules}}" target="_blank" rel="noopener">{{localize "OSE.welcome.LinkRules"}}</a></li>
+      <li><a href="{{links.issues}}" target="_blank" rel="noopener">{{localize "OSE.welcome.LinkIssues"}}</a></li>
+      <li><a href="{{links.discord}}" target="_blank" rel="noopener">{{localize "OSE.welcome.LinkDiscord"}}</a></li>
+    </ul>
+  </fieldset>
+  <fieldset class="settings">
+    <legend>{{localize "OSE.welcome.QuickSettings"}}</legend>
+    {{#each fields}}
+    <div class="form-group">
+      <label for="ose-welcome-{{name}}">{{label}}</label>
+      <div class="form-fields">
+        {{#if boolean}}
+        <input type="checkbox" id="ose-welcome-{{name}}" name="{{name}}" {{checked value}} {{disabled (not @root.gm)}} />
+        {{else}}
+        <select id="ose-welcome-{{name}}" name="{{name}}" {{disabled (not @root.gm)}}>
+          {{#each choices}}<option value="{{value}}" {{#if (eq value ../value)}}selected{{/if}}>{{label}}</option>{{/each}}
+        </select>
+        {{/if}}
+      </div>
+      {{#if hint}}<p class="hint">{{hint}}</p>{{/if}}
+    </div>
+    {{/each}}
+    {{#if gm}}
+    <button type="button" data-action="allSettings">
+      <i class="fa-solid fa-gears"></i> {{localize "SETTINGS.Title"}}
+    </button>
+    {{/if}}
+  </fieldset>
+</section>

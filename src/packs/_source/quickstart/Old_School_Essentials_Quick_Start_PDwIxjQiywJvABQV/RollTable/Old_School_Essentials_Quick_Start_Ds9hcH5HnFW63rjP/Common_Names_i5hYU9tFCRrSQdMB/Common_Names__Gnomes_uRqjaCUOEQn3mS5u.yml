@@ -1,0 +1,199 @@
+_id: uRqjaCUOEQn3mS5u
+name: 'Common Names: Gnomes'
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 1d8
+replacement: true
+displayRoll: true
+folder: i5hYU9tFCRrSQdMB
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: SQSwnoXYS2JUPCV3
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Blimbold</p>
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: 9WCZVG5WKl8GOCej
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Flimwizzle</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: dWfSWjVvkGlmTUQf
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Fob</p>
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: mfMErDkXQrMHJydb
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Grumbl</p>
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: GPGyX9J00E6KHaXq
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Hergl</p>
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: w0ymKBiV8jhuXZmK
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Mordrigg</p>
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: VWA2P8AusHICPv2J
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Trogmir</p>
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: lpqE1bxHJSpnMl3T
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Shagrolf</p>
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

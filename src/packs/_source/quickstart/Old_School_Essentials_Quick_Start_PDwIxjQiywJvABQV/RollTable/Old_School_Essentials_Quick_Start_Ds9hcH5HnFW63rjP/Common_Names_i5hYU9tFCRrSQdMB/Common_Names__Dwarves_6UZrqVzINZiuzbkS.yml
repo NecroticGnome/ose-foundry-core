@@ -1,0 +1,199 @@
+_id: 6UZrqVzINZiuzbkS
+name: 'Common Names: Dwarves'
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 1d8
+replacement: true
+displayRoll: true
+folder: i5hYU9tFCRrSQdMB
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: OIPqTdx0OmyJIJMI
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Bagrum</p>
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: ksvY9wEEiPOoMBNZ
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Dorulf</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: jmzfEaU6ggslYYPK
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Farga</p>
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: RwO0ZdX9sPl6PM5j
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Ingish</p>
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: vPe7SdVuTT7FQDZN
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Lokk</p>
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: XG1WnrSHnZ0aZLxn
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Magnar</p>
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: Ku68nHD2WxzlCtPD
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Torbek</p>
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: ytztfNh0TZZ2veqf
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Zarbaz</p>
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

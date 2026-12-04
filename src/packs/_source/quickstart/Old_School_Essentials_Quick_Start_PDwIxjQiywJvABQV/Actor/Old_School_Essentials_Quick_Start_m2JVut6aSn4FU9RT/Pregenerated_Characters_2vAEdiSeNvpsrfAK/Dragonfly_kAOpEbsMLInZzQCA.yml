@@ -1,0 +1,605 @@
+_id: kAOpEbsMLInZzQCA
+name: Dragonfly
+type: character
+img: systems/ose/assets/quickstart/art/players-14-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Elf
+    title: Elf magician/warrior wielding sword, bow, and spell
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Elf magician/warrior wielding sword, bow, and spell</em></p><p>You
+      hail from the Forest of Gong, where you were to be inducted into the order
+      of spell-blades—until you were banished for studying forbidden magic. Now
+      you live as a wandering vagabond, delving into ancient ruins to uncover
+      lost magical knowledge. You love birds, and adorn your skin with avian
+      tattoos and your cap with feathers. You dream of taming a magical bird as
+      a companion.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.DmZuT0GUjY5OZVeA]{Dragonfly—Elf}</p>
+    xp:
+      share: 100
+      next: 4000
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 13
+      bonus: 0
+    int:
+      value: 12
+      bonus: 0
+    wis:
+      value: 10
+      bonus: 0
+    dex:
+      value: 8
+      bonus: 0
+    con:
+      value: 8
+      bonus: 0
+    cha:
+      value: 14
+      bonus: 0
+  hp:
+    hd: 1d6
+    value: 4
+    max: 4
+  saves:
+    death:
+      value: 12
+    wand:
+      value: 13
+    paralysis:
+      value: 13
+    breath:
+      value: 15
+    spell:
+      value: 15
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 3
+    sd: 2
+    ft: 1
+    hn: 2
+    ld: 2
+    fg: 1
+  languages:
+    value:
+      - Common
+      - Elvish
+      - Gnoll
+      - Hobgoblin
+      - Orcish
+  spells:
+    '1':
+      max: 1
+    enabled: true
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Dragonfly
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/dragonfly.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: HmmvSHPurHomJ7Gb
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>All plus shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 2cebiJIxMBgPosRP
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: <p>All</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: oXqG5IyYhM9qjsYL
+    name: Charm Person
+    type: spell
+    img: icons/magic/control/hypnosis-mesmerism-swirl.webp
+    sort: 3000
+    system:
+      description: >-
+        <p>Can be cast once a day. A single dwarf, elf, halfling, human, or
+        human-like monster within 120′ must make a saving throw versus spells or
+        regard you as a close friend. The subject obeys your commands, if
+        understood, but resists obviously harmful commands. Once per week, the
+        subject may make another saving throw to try to shake off the charm.
+        Undead and creatures of 5 Hit Dice or more are immune. See p32 for magic
+        rules</p>
+      lvl: 1
+      class: Magic-User
+      duration: ''
+      range: ''
+      roll: ''
+      save: ''
+      memorized: 1
+      cast: 1
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Ilc70xf1QdgbsKZL
+    name: Infravision
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: <p>See heat patterns in the dark up to 60′ away</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Zm17BnaSISZzPHNe
+    name: Use arcane magic items
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 5000
+    system:
+      description: <p>You can use magic items such as wands</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 5ItGIezAXOVl4z06
+    name: Immunity to ghoul paralysis
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 6000
+    system:
+      description: <p>You are unaffected by ghouls’ paralysing attacks</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: TVYiRK3ZyDzRUxe1
+    name: Chain mail
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Silvery white</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 5
+      aac:
+        value: 14
+      type: heavy
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: UOHLEKYyVDNT6avW
+    name: Shield
+    type: armor
+    img: icons/equipment/shield/heater-steel-worn.webp
+    sort: 2000
+    system:
+      description: <p>Leaf-shaped</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 1
+      aac:
+        value: 1
+      type: shield
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: WkJ48rRv4AwMZxm5
+    name: Sword
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>Gleaming</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d8
+      bonus: 0
+      melee: true
+      missile: false
+      slow: false
+      save: ''
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: bFa8cGII2xPrzH1J
+    name: Longbow
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 4000
+    system:
+      description: <p>20 arrows</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: false
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 70
+        medium: 140
+        long: 210
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: xE4Vabt1KhnMwli4
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>Woven leaves</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: lSlYV3iqss9uqv05
+    name: Spell book
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>Cover inlaid with crystals</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: wsXbTBQqm4Arz26z
+    name: Torches
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>3 (burn for 1 hour)</p>
+      quantity:
+        value: 3
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Pj23hs3GCuz6DjI6
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: pW4Q4Cbm4Tdlv4GQ
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 9000
+    system:
+      description: ''
+      quantity:
+        value: 8
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

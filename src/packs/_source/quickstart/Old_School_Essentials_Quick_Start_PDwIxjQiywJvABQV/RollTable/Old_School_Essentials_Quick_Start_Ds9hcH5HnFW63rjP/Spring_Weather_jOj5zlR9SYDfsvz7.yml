@@ -1,0 +1,137 @@
+_id: jOj5zlR9SYDfsvz7
+name: Spring Weather
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 2d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: 6syNmVefE4UcBg2O
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>Thunderstorms: Chance of lightning and flash floods.</p><p>Armoured
+      characters travelling during thunderstorms have a [1-in-20](chance:1/20)
+      chance of being struck by lightning ([save versus death](save:death) or
+      die).</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: pjN6F5eNqNsIXqv7
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Persistent fog, low visibility, prolific dampness.</p>
+    weight: 1
+    range:
+      - 3
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: BoPxLD4bS6UlJxJh
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Mild weather, overcast skies, occasional rain.</p>
+    weight: 1
+    range:
+      - 6
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: 7IROCwqgjmF1GFaI
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Sunny, mild temperatures.</p>
+    weight: 1
+    range:
+      - 9
+      - 11
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: sR40rUvcAucHBfkK
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: '<p>Wind storm: chance of falling trees and debris.</p>'
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

@@ -182,6 +182,12 @@ const registerSettings = () => {
     type: Boolean,
     config: false,
   });
+  game.settings.register(game.system.id, "welcomeShown", {
+    default: false,
+    scope: "world",
+    type: Boolean,
+    config: false,
+  });
   game.settings.register(game.system.id, "systemMigrationVersion", {
     default: "",
     scope: "world",
@@ -205,6 +211,7 @@ declare global {
       "ose.ignoreAttackBonusOnDamageRoll": boolean;
       "ose.multipleClasses": boolean;
       "ose.groupAbilities": boolean;
+      "ose.welcomeShown": boolean;
       "ose.promptAddClassAbilities": boolean;
       "ose.effectsTab": boolean;
       "ose.tweaksMigrated": boolean;

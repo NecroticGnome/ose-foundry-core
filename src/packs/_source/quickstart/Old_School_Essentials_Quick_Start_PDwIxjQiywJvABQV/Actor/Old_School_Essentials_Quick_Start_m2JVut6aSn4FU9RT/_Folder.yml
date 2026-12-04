@@ -1,0 +1,19 @@
+_id: m2JVut6aSn4FU9RT
+name: Old-School Essentials Quick-Start
+type: Actor
+folder: null
+sorting: m
+sort: 0
+color: null
+description: ''
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

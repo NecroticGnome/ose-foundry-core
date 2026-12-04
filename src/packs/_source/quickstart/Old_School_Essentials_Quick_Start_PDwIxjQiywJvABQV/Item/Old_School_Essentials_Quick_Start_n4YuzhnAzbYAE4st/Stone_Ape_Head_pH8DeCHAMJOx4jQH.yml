@@ -1,0 +1,35 @@
+_id: pH8DeCHAMJOx4jQH
+name: Stone Ape Head
+type: item
+img: icons/commodities/treasure/statue-bust-stone-grey.webp
+system:
+  description: >-
+    <p>A life-size stone ape head with a serene expression and a square-shaped
+    indentation in the base of its neck.</p>
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 0
+  containerId: ''
+  treasure: false
+  tags: []
+  equipped: false
+  save: ''
+  pattern: white
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

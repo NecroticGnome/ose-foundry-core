@@ -1,0 +1,3860 @@
+_id: IbNWIIRnug528cWk
+name: Referee’s Quick-Start
+pages:
+  - _id: 2KvjmJYUgIIEn8Ph
+    name: Referee Cheat Sheet
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Dungeon Sequence / Turn (10 min)</h2><ol><li><p><strong>Wandering
+        monsters:</strong> Check to see if monsters arrive. [1-in-6](chance:1)
+        chance per turn. If a 1 comes up, roll on
+        @UUID[RollTable.nQIFz1MHvXQWQnvj]{Wandering
+        Monsters}.</p></li><li><p><strong>Actions:</strong> Ask players what
+        actions they are taking.</p></li><li><p><strong>Description:</strong>
+        Describe what happens.</p></li><li><p><strong>End of turn:</strong>
+        Update time records.</p></li></ol><p><strong>Encumbrance:</strong>
+        Characters can carry up to 1,600 coins of treasure. When laden down with
+        treasure (a large item or 200+ coins), exploration movement rate is
+        reduced by 30′ per turn and combat movement rate by 10′ per
+        round.</p><p><strong>Infravision:</strong> Dwarves, elves, and all
+        monsters in this adventure can see heat tones in the dark up to 60′
+        away. Cannot perceive fine detail.</p><p><strong>Light:</strong> Torches
+        burn for 6 turns (1 hour). Lanterns burn a flask of oil every 24 turns
+        (4 hours). Both emit light in a 30′
+        radius.</p><p><strong>Searching:</strong> Find secret doors / room traps
+        rolls cover a 10′ × 10′ area and take 1 turn. A character can search
+        each area once.</p><p><strong>Wandering monsters:</strong> Determine the
+        monster’s position in an adjacent room or corridor, [[/r 2d6*10]]{2d6 ×
+        10′} away from characters, moving towards
+        them.</p><h3>@UUID[RollTable.vDbZ47Pmq3WK6rEh]{Monster Reaction Roll}
+        ([[/r
+        2d6]])</h3><table><thead><tr><th><p><strong>2d6</strong></p></th><th><p><strong>Result</strong></p></th></tr></thead><tbody><tr><td><p><strong>2
+        or
+        less</strong></p></td><td><p>Attacks</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Hostile,
+        may
+        attack</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Unsure,
+        confused,
+        cautious</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Indifferent,
+        may negotiate</p></td></tr><tr><td><p><strong>12 or
+        more</strong></p></td><td><p>Eager,
+        friendly</p></td></tr></tbody></table><p><strong>Charisma:</strong> When
+        talking, apply the main character’s Charisma modifier to the
+        roll.</p><p><strong>Unsure:</strong> Optionally roll again after a short
+        time has passed.</p><h2>Encounter
+        Sequence</h2><ol><li><p><strong>Surprise:</strong> For any side unaware
+        of the other, roll [[/r 1d6]] for surprise. A 1 or 2 means the side is
+        surprised.</p></li><li><p><strong>Positioning:</strong> Determine the
+        initial position of each side.</p></li><li><p><strong>Actions:</strong>
+        Non-surprised sides decide how they will respond to the other side. The
+        encounter is played out.</p></li><li><p><strong>Conclusion:</strong> One
+        turn has passed.</p></li></ol><h2>Combat Sequence / Round
+        (10s)</h2><ol><li><p><strong>Declare:</strong> Spells, retreats from
+        melee.</p></li><li><p><strong>Initiative:</strong> Each side rolls [[/r
+        1d6]]. Highest roll wins. (Re-roll ties.)</p></li><li><p><strong>Winning
+        side moves then acts.</strong></p></li><li><p><strong>Other side moves
+        then acts.</strong></p></li></ol><p><strong>Attack rolls:</strong> 1s
+        always miss, 20s always hit.</p><p><strong>Fighting withdrawal:</strong>
+        Move backwards in melee up to ½ combat movement
+        rate.</p><p><strong>Missile cover:</strong> –1 to –4 to enemies’ attack
+        rolls. Full cover: cannot be attacked.</p><p><strong>Morale:</strong> If
+        monsters might surrender or flee, roll [[/r 2d6]]. Higher than the
+        monster’s morale score = surrender or
+        flee.</p><p><strong>Retreat:</strong> Flee from melee at full combat
+        movement rate. Cannot attack, opponent gains +2 attack roll
+        bonus.</p><p><strong>Spells:</strong> Cannot move and cast. Disrupted if
+        caster loses initiative and is harmed.</p><h2>Using the Full OSE
+        Rules</h2><p>If running <em>The Mud Shrines of Lorgg</em> using the full
+        <em><strong>OSE</strong></em> rule books, the monsters’ descending AC,
+        THAC0, and alignments are as
+        follows:</p><p><strong>@UUID[Actor.SBhsedDcrJ2ss9Dl]{Ape skeleton}:
+        AC</strong> 7, <strong>THAC0</strong> 19, <strong>AL</strong>
+        C.</p><p><strong>@UUID[Actor.q2DI6tE5vmv2dUk4]{Gullygug patron}:
+        AC</strong> 7, <strong>THAC0</strong> 19, <strong>AL</strong>
+        C.</p><p><strong>@UUID[Actor.90ySZnq31EUDRQQn]{Gullygug warrior}:
+        AC</strong> 5, <strong>THAC0</strong> 19, <strong>AL</strong>
+        C.</p><p><strong>Giant frog: AC</strong> 7, <strong>THAC0</strong> 19,
+        <strong>AL</strong>
+        N.</p><p><strong>@UUID[Actor.n058WmCqLyw7pFI0]{Bubbo}: AC</strong> 9,
+        <strong>THAC0</strong> 19, <strong>AL</strong>
+        C.</p><p><strong>@UUID[Actor.XEGHsQLZIN3C6Fha]{Lorggoid}: AC</strong> 5,
+        <strong>THAC0</strong> 15, <strong>AL</strong>
+        C.</p><p><strong>Centipede: AC</strong> 9, <strong>THAC0</strong> 19,
+        <strong>AL</strong> N.</p><blockquote><p>Foundry VTT note: monsters have
+        been created with their full details.</p></blockquote>
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: uQbIs5bFnzUlvCkz
+    name: Credits
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>Writing:</strong> Chance Dudinack, Brad Kerr, Gavin Norman.
+        <strong>Editing:</strong> Noah Green, Gavin
+        Norman.</p><p><strong>Layout:</strong> Gavin Norman. <strong>Cover
+        art:</strong> Jacob Fleming.</p><p><strong>Interior art:</strong> Jacob
+        Fleming, Peter Pagano, Kyle Patterson, Matt Ray, Frank
+        Scacalossi.</p><p><strong>Dungeon cartography:</strong> Glynn
+        Seal.</p><p><strong>Gnaron cartography:</strong> Antoine
+        Amelin.</p><p><strong>Play testers:</strong> Alessandro Jean Loro,
+        Alicia Vitale, Andrew Clark, Arun Velamuri, Bugbear Jingo, Catherine
+        Griffin, Charlie Jones, Cid Carbano, Daniel Seimetz, Dill Garlik, Evan
+        McBlain, Guilherme Ockham, Henry Jones, i4mt4nk, Ioana Matache, Jakob
+        Tanchak, Jamie Lynn Denomee, Jeremy Hines, Jesse Pacquin, Joe
+        Vinciguerra, John Higgins, Jonathas Leal, Joonas Oja, Josh Allan, Juhani
+        Rantanen, Katy Mountain, Lenny Rombone, Lindis Haverett, Lucas Blum,
+        Marc Chapman, Marco Iulianella, Matt Kurowski, Melody Phillips, Miriam
+        Reynoldson, Niko Paunikallio, Peter Schwarz, Rachel Stevens, Rafael
+        Carvalho, Rich Chess, Rob Davis, Sarah Higgins, Tim Jones, Tim Saiers,
+        Toni Rumpunen, William West.</p><p><strong>Inspiration:</strong> Deepest
+        gratitude to the pioneers Gary Gygax, Dave Arneson, John Eric Holmes,
+        Tom Moldvay, Steve Marsh, Dave Cook, Frank Mentzer, Erol Otus, Jeff
+        Easley.</p><p><strong>Foundry VTT Conversion:</strong> Blair
+        McMillan</p>
+    sort: 200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: fUzt68fJl036sNyS
+    name: Legal
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p>The content provided as part of the Old-School Essentials Quick-Start
+        is used with permission and remains the copyright of its respective
+        owners. It is not licensed under the GPL or OGL.</p><p>Text and design ©
+        Necrotic Gnome 2026.<br>Cover illustration © Necrotic Gnome
+        2026.<br>Unless noted otherwise, all interior illustrations © Necrotic
+        Gnome 2026.<br>Dimitri © Fontalicious – Derivative Versions © Font Bros.
+        – www.fontbros.com.<br>Economica © TipoType – Derivative Versions © Font
+        Bros. – www.fontbros.com.</p><p>Old-School Essentials is a trademark of
+        Necrotic Gnome. This work includes material taken from the System
+        Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and
+        available at
+        https://dnd.wizards.com/resources/systems-reference-document. The SRD
+        5.1 is licensed under the Creative Commons Attribution 4.0 International
+        License available at
+        https://creativecommons.org/licenses/by/4.0/legalcode. Necrotic Gnome is
+        not affiliated with Wizards of the Coast, holder of the Dungeons &amp;
+        Dragons trademark.</p>
+    sort: 250000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 31qzou7Bt4w6ARCI
+    name: 'Part 1: Getting Started'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: ''
+    sort: 300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: wmiTnSiEQMmSVXoj
+    name: Welcome Referee!
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>As referee, you are taking on the most important, creative, and
+        exciting role in the game. This book will guide you in running engaging
+        game sessions packed with mystery and exciting adventure. Before you can
+        dive into the game, you need to gather a group of players and organise
+        your first game session. Follow the steps below to start
+        playing.</p><h2>Before the First Game Session</h2><p>In order to run
+        game sessions, you must understand the basic rules of the game and
+        familiarise yourself with the adventure presented in this book. Reading
+        the following materials before the first session will put you in good
+        stead.</p><ol><li><p><strong>Game rules:</strong> Make sure you’ve read
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.3NEWwGOcEmVGgPvK]{Part
+        2} of the <em>Player’s Quick-Start</em> first, as this lays out the
+        game’s basic rules.</p></li><li><p><strong>Getting started:</strong>
+        Part 1 of this book guides you in setting up game sessions and running
+        the short adventure, <em>The Mud Shrines of
+        Lorgg</em>.</p></li><li><p><strong>Adventure:</strong>
+        @UUID[.krTFulD2Hdyg7uqu]{Part 2} of this book describes the adventure.
+        Read through the adventure so you are familiar with the areas players
+        can explore and the challenges they might
+        encounter.</p></li><li><p><strong>Referee advice:</strong>
+        @UUID[.Q4a5IMK5sC7NLyRy]{Part 3} of this book explains the fine art of
+        refereeing and provides guidance on running different aspects of the
+        game. While the <em>Player’s Quick-Start</em> explains the rules of the
+        game, this section advises on how to use the rules and how to make your
+        own judgement calls.</p></li></ol><h2>Looking Things Up</h2><p>There’s
+        no need to memorise everything in the <em>Quick-Start</em> before
+        starting play. It’s perfectly fine to look up rules or guidelines during
+        play. Just try to remember how the books are structured so that you know
+        where to find things.</p><h2>Finding Players</h2><p>You’ll need a group
+        of around 4–6 players, in addition to yourself as referee. The easiest
+        way to find players is to ask around friends. Many people have an
+        interest in role-playing games or fantasy, even if they’ve never played
+        before. Failing that, try asking at local gaming stores or in online
+        communities. If possible, have players read
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.3NEWwGOcEmVGgPvK]{Part
+        2} of the <em>Player’s Quick-Start</em>, giving them a grounding in the
+        game’s rules and the adventure they are about to embark
+        on.</p><h2>Organising the First Game Session</h2><p>When you are ready
+        to start playing, arrange a time and place to gather. You’ll need the
+        following:</p><ul><li><p>A location with a table and chairs, ideally
+        without too much background noise.</p></li><li><p>This
+        <em>Quick-Start</em>. Feel free to print the books for personal
+        use.</p></li><li><p>Dice, notepaper, and pencils.</p></li><li><p>Snacks
+        and refreshments.</p></li><li><p>2–4 hours, distraction
+        free.</p></li></ul><h2>The First Game Session</h2><p>Part of your role
+        as referee is to act as facilitator of the group, making everyone feel
+        comfortable and getting the adventure started. Follow these
+        steps:</p><ol><li><p><strong>Introductions:</strong> Ask players to
+        introduce themselves, if everyone does not already know everyone
+        else.</p></li><li><p><strong>Tone:</strong> Talk about the tone of the
+        game to establish everyone’s preferences (see
+        @UUID[.#establishing-tone]{Establishing
+        Tone}).</p></li><li><p><strong>Adventure intro:</strong> Read the
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.vweIuOWekuSPZsDS]{Welcome
+        Adventurer!} adventure introduction in the <em>Player’s Quick-Start</em>
+        together.</p></li><li><p><strong>Characters:</strong> Guide the players
+        through choosing characters. See
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.xBFo46hhXSCaljch]{Choose
+        Your Character}, in the <em>Player’s
+        Quick-Start</em>.</p></li><li><p><strong>The adventure begins:</strong>
+        Players start at the dungeon entrance, Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}.
+        Ask for their actions and adjudicate the results, using the basic
+        sequence of play (under
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.6q12BEM2aGgTAuHl]{RPG
+        Basics} in the <em>Player’s
+        Quick-Start</em>).</p></li><li><p><strong>Make notes:</strong> As
+        players explore, encounter monsters, and find treasure, make notes on
+        their progress and on anything they change (e.g. monsters killed, traps
+        bypassed, etc.).</p></li></ol><h3>Leaving the Dungeon</h3><p>If players
+        wish to return to town to rest and heal, they must make their way back
+        to the dungeon entrance and return to the surface. See
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.h1npDFPXuaJYpLZv]{Returning
+        to Town} in the <em>Player’s Quick-Start.</em> Adventurers might make
+        multiple delves into the dungeon within one game session, if there is
+        sufficient time.</p><h3>Ending the Session</h3><p>When the time allotted
+        to the game session comes to an end, make a note of where players are so
+        you know where to carry on from next session.</p><h2>Establishing
+        Tone</h2><p>As a genre, fantasy adventure gaming encompasses wonder,
+        peril, intrigue, violence, humour, horror, tragedy, and many more tonal
+        elements. The balance and mixture of these diverse elements is
+        determined by the group. For example, some players enjoy high adventure
+        and heroism, while others enjoy horror and gory violence. Before
+        starting play, check in with the players to establish their preferred
+        tone and whether there are any kinds of content or situations they
+        prefer not to explore in the game. In this way, you can ensure the game
+        will be enjoyable for all participants.</p><h2>Subsequent Game
+        Sessions</h2><p>Before each game session, take some time to prepare by
+        re-reading areas in the dungeon that players are likely to explore next.
+        Then just continue where you left off.</p><p><strong>Unavailable
+        players:</strong> Busy lives sometimes make it difficult for players to
+        attend every session. If someone is unavailable, it’s usually best to go
+        ahead with a session, as long as you have at least 3–4 players. You
+        might imagine that the missing player’s character has returned to town
+        or is resting up outside the dungeon. Alternatively, you might simply
+        ignore the fact that characters in the party differ between
+        sessions.</p><h2>Further Adventures</h2><p>Once you’re comfortable with
+        the basic procedures of running the game, read
+        @UUID[.euQCwJ3ynFQvg86W]{Part 4} of this book. This section provides
+        some background information on the region in which the adventure takes
+        place, along with tips on further adventures you can run after you’ve
+        completed this <em>Quick-Start</em>.</p>
+    sort: 400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: BQcYQDipn7AbuweZ
+    name: How to Run the Adventure
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>@UUID[.krTFulD2Hdyg7uqu]{Part 2} of this book describes the adventure
+        <em>The Mud Shrines of Lorgg</em>. The adventure is presented in 8
+        parts, as follows. All of this information is intended for your eyes
+        only as referee, and should only be shared with players as they explore
+        different areas.</p><ol><li><p><strong>Maps:</strong> Two maps are
+        provided for the adventure at the back of this book: an exterior map of
+        the forested surface area and a map of the subterranean
+        dungeon.</p></li><li><p>@UUID[.krTFulD2Hdyg7uqu]{Background}: A brief
+        introduction to the adventure site and its history, setting the
+        scene.</p></li><li><p>@UUID[.US4EfY7UBi1LG6fv]{Factions}: Notes on
+        different groups of monsters that live in the dungeon and how they
+        interrelate.</p></li><li><p>@UUID[.dtpYO5qYUxFyyNd0]{General features}:
+        Notes on the dungeon environment that apply across all
+        areas.</p></li><li><p>@UUID[.CVOpDFtvemu18rOt]{Common monsters}: Stat
+        blocks for monsters that appear in several areas. See
+        @UUID[.#reading-monster-stats]{Reading Monster
+        Stats}.</p></li><li><p>@UUID[.ngl2EZNeb4aAR7ki]{Wandering monsters}: A
+        table of random encounters and other events that might occur as players
+        explore.</p></li><li><p>@UUID[.vbAN2LqDaoFY8ffW]{Area descriptions}:
+        Notes on each numbered area on the map. See
+        @UUID[.#reading-area-descriptions]{Reading Area
+        Descriptions}.</p></li><li><p>@UUID[.eUUk6ZOKAfhXzZDo]{Epilogue}: Notes
+        on possible eventualities following the
+        adventure.</p></li></ol><h2>Beginning the Adventure</h2><p>Players start
+        at Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.vbAN2LqDaoFY8ffW]{p8}</strong></em>).
+        Looking at the map and Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}’s
+        description, describe this area to players and ask them what they want
+        to do. They might decide to go down the stairs (into Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.PLahk8N26M35XqiM]{3})
+        or scout around the back of the rocky outcropping (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.b2todTHWJvglyxZZ]{2}).</p><h2>As
+        Play Continues</h2><p>As players explore, keep track of their location
+        on the map and turn to the corresponding area descriptions. Follow the
+        dungeon play sequence under
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>.</p><p><strong>Describe
+        areas:</strong> Each time players enter a new adventure area, look at
+        the map and relay the dimensions of the area and the locations of any
+        doors or other exits. Then read over the area’s description and describe
+        the environment to the players, including descriptions of any monsters
+        present (see their stat blocks).</p><p><strong>Encounters:</strong> When
+        players enter an area with monsters, follow the encounter sequence under
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>. If an encounter leads to combat,
+        follow the combat sequence under
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.OGauw3gCktoeDbgv]{Combat}
+        in the <em>Player’s Quick-Start</em>. When a combat or encounter
+        concludes, return to the dungeon play sequence.</p><p><strong>Make
+        notes:</strong> As players explore, encounter monsters, and find
+        treasure, make notes on their progress and on anything they change (e.g.
+        monsters killed, traps bypassed, items taken, etc.).</p><h2>Reading Area
+        Descriptions</h2><p>Each area in the adventure is described with a
+        standard format, as follows.</p><p><strong>Number:</strong> A number
+        which marks its location on the map. Characters start play at Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}.</p><p><strong>Name:</strong>
+        A short name summarising the area’s function or main
+        features.</p><p><strong>Initial description:</strong> A description of
+        what characters perceive upon entering the area. Important features are
+        bolded. Information for the referee (e.g. characters’ names, areas
+        linked to exits) is listed in parentheses.</p><p><strong>Important
+        features:</strong> Further details on important features are noted
+        below. These should only be revealed to players upon closer inspection
+        or when a specified action is taken.</p><p><strong>Stat blocks:</strong>
+        If any unique monsters appear in an adventure area, their stat blocks
+        are included alongside the area description. Stat blocks for monsters
+        that appear in multiple locations are found under
+        @UUID[.CVOpDFtvemu18rOt]{Common
+        Monsters}<em><strong>.</strong></em></p><h2>Reading Monster
+        Stats</h2><p>Monsters are described with a simple set of statistics
+        known as a “stat block”.</p><h3>Example stat
+        block:</h3><p><strong>AC</strong> 12 <strong>HD</strong> 1 (4hp)
+        <strong>Att</strong> Spear (1d6) <strong>AB</strong> +0
+        <strong>MV</strong> 60′ (20′) <strong>SV</strong> D12 W13 P14 B15 S16
+        <strong>ML</strong> 9 <strong>XP</strong> 10</p><p><strong>Armour Class
+        (AC):</strong> The monster’s ability to avoid damage in combat. This is
+        the attack roll target number players need to equal or beat to hit the
+        monster.</p><p><strong>Hit Dice (HD):</strong> The number of d8s used to
+        roll an individual’s hit points. Acts as a measure of a monster’s power,
+        roughly equivalent to a player character’s level.</p><p><strong>Hit
+        points:</strong> The average number of hit points is listed in
+        parentheses after the HD. In the case of a stat block for an individual
+        non-player character (NPC) or monster, their hit points are listed in
+        the parentheses, instead of the average.</p><p><strong>Attacks usable
+        per round (Att):</strong> The attacks that the monster can use each
+        round, with the inflicted damage in parentheses. Alternative attack
+        routines are noted with “or” or square brackets.</p><p><strong>Attack
+        bonus (AB):</strong> The modifier applied to the monster’s attack
+        rolls.</p><p><strong>Movement rate (MV):</strong> The speed at which the
+        monster can move. Every monster has a base movement rate and a combat
+        movement rate (noted in parentheses—one third of the base movement
+        rate). If the monster has multiple modes of movement (e.g. walking,
+        flying, climbing), they are listed individually, separated by
+        slashes.</p><p><strong>Saving throw (SV):</strong> The monster’s ability
+        to avoid perils such as poison and magic spells. The numbers are the
+        targets to equal or beat with a d20 roll, so a lower saving throw number
+        is better. The following save categories are
+        listed:</p><ul><li><p><strong>D:</strong> Death /
+        poison.</p></li><li><p><strong>W:</strong> Magic
+        wands.</p></li><li><p><strong>P:</strong> Petrification /
+        paralysis.</p></li><li><p><strong>B:</strong> Breath
+        attacks.</p></li><li><p><strong>S:</strong>
+        Spells.</p></li></ul><p><strong>Morale rating (ML):</strong> The
+        monster’s likelihood to persist in battle. When checking morale (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.OGauw3gCktoeDbgv]{Combat}
+        in the <em>Player’s Quick-Start</em>), a 2d6 roll of above a monster’s
+        morale means it attempts to surrender or flee.</p><p><strong>Experience
+        points (XP):</strong> The number of experience points awarded to player
+        characters for defeating the monster.</p>
+    sort: 500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: krTFulD2Hdyg7uqu
+    name: 'Part 2: The Mud Shrines of Lorgg'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p>Deep within Fnorm Forest lies a cave system of mud-springs with
+        strange magical properties. Centuries ago, a cult of sentient apes
+        constructed a subterranean temple in the caves, dedicated to the beast
+        god Lorgg, along with a magical device that allowed them to heat the mud
+        for use in their rituals. This pleased their god, who gifted the cult
+        eight magic eggs which, when incubated in boiling mud, would hatch into
+        lorggoids: gigantic, mud-dwelling monsters capable of destroying the
+        cult’s foes.</p><p>Before the eggs could be hatched, the cult was
+        destroyed by the Viridian League—a group of hunters and rangers
+        dedicated to defending the forest against the beast cults—and the temple
+        has lain in ruins ever since.</p><p>Recently, a group of gullygugs
+        (frog-like humanoids) discovered the caves and reactivated the ancient
+        magic, taking a liking to the hot, bubbling mud-springs. Unbeknownst to
+        them, re-heating the pools also revitalised the dormant lorggoid eggs,
+        causing two of them to hatch. One of the fledgling horrors fled the
+        caves and attacked a nearby town, where it was narrowly slain. Its
+        sibling still slithers through the Mud Shrines of Lorgg, hungry for
+        flesh.</p><p>The adventure begins with players approaching the temple’s
+        entrance: a giant stone ape head in the forest. It is noon. The players
+        have followed the trail of the monster that attacked the local town, to
+        ensure there is no further danger.</p>
+    sort: 600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: US4EfY7UBi1LG6fv
+    name: Factions
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The dungeon is currently home to a number of creatures and
+        factions:</p><ul><li><p>@UUID[Actor.q2DI6tE5vmv2dUk4]{Gullygugs}: A
+        small group of chaotic, frog-like humanoids who have claimed control of
+        the mud-springs. Avoid the @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeletons}.
+        Fear the
+        @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid}.</p></li><li><p>@UUID[Actor.SBhsedDcrJ2ss9Dl]{Ape
+        skeletons}: Reanimated guardians who mindlessly protect the mud caverns.
+        Instinctively attack all
+        outsiders.</p></li><li><p>@UUID[Actor.XEGHsQLZIN3C6Fha]{The lorggoid}: A
+        grotesque, mud-dwelling monster who devours the flesh of sentient
+        beings. Wants to eat the gullygugs. Ignores the ape
+        skeletons.</p></li></ul>
+    sort: 700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: dtpYO5qYUxFyyNd0
+    name: General Features
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><strong>Construction:</strong> Cavern areas (Areas 4–14) consist of
+        grey-brown flowstone dribbling with mud. Temple areas (Areas 3, 15–20)
+        are built of rough-cut stone bricks and clay mortar. Doors are carved
+        slabs of ancient stone on iron hinges. All ceilings are 10′ high unless
+        stated otherwise.</p><p><strong>Entrances:</strong> The main dungeon
+        entrance, in the mouth of a massive stone ape head (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}),
+        is immediately visible. A second entrance (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.b2todTHWJvglyxZZ]{2})
+        is hidden beyond a nearby marshy pool and requires close investigation
+        of the area.</p><p><strong>Lighting:</strong> All areas are unlit unless
+        stated otherwise. Dungeon denizens can see in the dark with
+        infravision.</p><h2>Mud Doors</h2><p>Magical doors connect Areas
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.fhXZX0W1FKpzIALv]{11}
+        and @UUID[.yZNdYO8VIN5Knoez]{13} and Areas
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.HPQtam8Chs3eEceF]{19}
+        and @UUID[.lkJOQhoKVOcL79s2]{20}. They appear as stone archways engraved
+        with strange glyphs, surrounding a section of spotless blank
+        wall.</p><p><strong>Glyphs:</strong> Arcane spell casters (e.g.
+        magic-users and elves) can interpret the glyphs as some kind of warding
+        spell.</p><p><strong>Passing through:</strong> Creatures and objects
+        coated in mud can pass through the stone threshold; anything else is
+        repelled. The door itself remains unsoiled, as dirt and mud pass through
+        the stone uninhibited.</p><h2>Magical Mud</h2><p>Found throughout the
+        dungeon are naturally occurring pools of magical mud (Areas 4, 5, 7, 9,
+        12, 14, 15, 16, and 18).</p><p><strong>Temperature:</strong> The
+        temperature of the mud pools is controlled by a magical mechanism in
+        Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}.
+        It has two settings, and takes 1 turn for the temperature to fully shift
+        from one to the other:</p><p><strong>Hot:</strong> The mud in certain
+        areas (Areas
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.9GBXn1XfyTmsnOFK]{4},
+        @UUID[.husDH1XOnlr7PDrL]{7}, and @UUID[.XshgjH5zrtea5kz3]{18}) becomes
+        boiling, inflicting [[/r 1d6]] damage per round of contact. Mud in other
+        areas becomes pleasantly, but not harmfully,
+        hot.</p><p><strong>Cold:</strong> All pools throughout the dungeon
+        solidify into hard stone.</p><p><strong>Bathing:</strong> In Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.fzDB8l3RcDfsN5RP]{16},
+        the mud has additional properties that affect those who bathe in
+        it.</p><p><strong>Initial setting:</strong> At the start of the
+        adventure, the temperature control is set to Hot.</p>
+    sort: 800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: CVOpDFtvemu18rOt
+    name: Common Monsters
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <h2>Ape Skeletons</h2><p>Skeletal remains of ancient, sentient apes
+        reanimated to defend the temple from
+        trespassers.</p><h3>@UUID[Actor.SBhsedDcrJ2ss9Dl]{Ape
+        Skeletons}</h3><p><strong>AC</strong> 12 <strong>HD</strong> 1 (4hp)
+        <strong>Att</strong> Claw (1d6) <strong>AB</strong> +0
+        <strong>MV</strong> 60′ (20′) <strong>SV</strong> D12 W13 P14 B15 S16
+        <strong>ML</strong> 12 <strong>XP</strong>
+        10</p><ul><li><p><strong>Undead:</strong> Usually make no noise. Immune
+        to biological effects (e.g. poison) and mind-affecting / mind-reading
+        spells (e.g. <em>charm</em>, <em>hold</em>,
+        <em>sleep</em>).</p></li></ul><h2>Gullygugs</h2><p>Tribal, frog-like
+        humanoids clad in garments of braided grass and uncured reptile skins.
+        Dwell in damp, dark
+        places.</p><h3>@UUID[Actor.q2DI6tE5vmv2dUk4]{Gullygug
+        Patron}</h3><p><strong>AC</strong> 12 <strong>HD</strong> 1 (4hp)
+        <strong>Att</strong> Bite (1d4+1) <strong>AB</strong> +0
+        <strong>MV</strong> 30′ (10′) / 120′ (40′) swimming <strong>SV</strong>
+        D12 W13 P14 B15 S16 <strong>ML</strong> 6 <strong>XP</strong>
+        13</p><ul><li><p><strong>Surprise:</strong> Chameleon-like skin. Other
+        sides are surprised on a roll of
+        1–3.</p></li><li><p><strong>Craven:</strong> Command minions to fight.
+        Only attack if
+        cornered.</p></li></ul><h3>@UUID[Actor.90ySZnq31EUDRQQn]{Gullygug
+        Warrior}</h3><p><strong>AC</strong> 14 <strong>HD</strong> 1 (4hp)
+        <strong>Att</strong> Weapon (weapon damage die) or [2 × claw (1d2) +
+        bite (1d4+1)] <strong>AB</strong> +0 <strong>MV</strong> 30′ (10′) /
+        150′ (50′) swimming <strong>SV</strong> D12 W13 P14 B15 S16
+        <strong>ML</strong> 7 <strong>XP</strong>
+        13</p><ul><li><p><strong>Attack routines:</strong> If unarmed, a
+        gullygug warrior can attack with their bite and 2 claws each
+        round.</p></li><li><p><strong>Surprise:</strong> Chameleon-like skin.
+        Other sides are surprised on a roll of
+        1–3.</p></li><li><p><strong>Hopping attack:</strong> Jump up to 30′
+        forwards and gain +1 to attack. If wielding an impaling weapon (e.g.
+        spear), this inflicts double damage on a successful hit.</p></li></ul>
+    sort: 900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: ngl2EZNeb4aAR7ki
+    name: Wandering Monsters
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>@UUID[RollTable.nQIFz1MHvXQWQnvj]{Wandering Monsters}</p><p>Roll [[/r
+        1d6]] at the start of each turn, as characters explore the dungeon. If
+        the roll comes up 1, roll [[/r 1d6]] again for an event on the list
+        below. Half are encounters with wandering monsters, and half are
+        atmospheric effects.</p><ol><li><p>[[/r 1d6+1]]
+        @UUID[Actor.90ySZnq31EUDRQQn]{gullygug warriors}
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-warrior]{p7}</strong></em>)
+        with clubs (1d4 damage) searching for threats to their baths (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}).</p></li><li><p>[[/r
+        1d4]] @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeletons}
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#ape-skeletons]{p7}</strong></em>)
+        mindlessly patrolling.</p></li><li><p>Hideous squelching and slurping
+        sounds: the @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid}
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.nEWfHzkP7BIsOTSH]{p14}</strong></em>)
+        from Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.nEWfHzkP7BIsOTSH]{15}
+        appears!</p></li><li><p>Ghostly ape screeches echo from an unknown
+        source.</p></li><li><p>Errant plumes of steam vent from cracks in the
+        walls.</p></li><li><p>An ill wind extinguishes torches and slams doors
+        shut.</p></li></ol>
+    sort: 1000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: vbAN2LqDaoFY8ffW
+    name: Area Descriptions
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: ''
+    sort: 1100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: CeSqaliLhLTgjJuO
+    name: 1. Giant Ape Head
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>An enormous (12′ tall), mud-spackled stone ape head
+        wearing a spiral-shaped mitre is carved into the side of a rocky
+        outcropping in the clay-rich forest floor. A trail of mud leads into the
+        head’s open, fanged mouth and down stone stairs that descend into the
+        earth. To the north-west, the earth slopes downward into a soupy mire,
+        buzzing with flies (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.b2todTHWJvglyxZZ]{2}).</p></blockquote>
+    sort: 1200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: b2todTHWJvglyxZZ
+    name: 2. Murky Sump
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A stagnant pool of murky, slime-covered water obscured by
+        reeds and tall grasses and surrounded by <strong>mud</strong> and
+        buzzing with flies. The pool connects to a dark, partially submerged
+        <strong>tunnel</strong>.</p></blockquote><p><strong>Mud:</strong> Dotted
+        with human-sized, frog-like footprints which move towards the
+        water.</p><p><strong>Tunnel:</strong> Flooded with 2′ of slopping dirty
+        water, gradually sloping upwards towards Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}.</p>
+    sort: 1300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: PLahk8N26M35XqiM
+    name: 3. Mural
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Hot, humid air, fragranced with an earthen funk, lingers
+        in the room; condensation drips down the mud-splattered walls. A trail
+        of mud leads from the western door (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.9GBXn1XfyTmsnOFK]{4})
+        to the stairway up to the surface (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CeSqaliLhLTgjJuO]{1}).
+        On the northern wall is a 6′-tall bas-relief <strong>mural</strong>,
+        framed by grey, egg-shaped <strong>stones</strong> embedded in the wall.
+        Mud splotches cover the mural, fully obscuring its
+        image.</p></blockquote><p><strong>Mural:</strong> One turn spent
+        scrubbing mud off of the mural reveals an image of a procession of apes
+        descending into a pool of mud, then crossing through a mystical gateway
+        framed by octopus-like tentacles.</p><p><strong>Stones:</strong> 6″
+        high. 10 of them are set into the wall around the
+        <strong>mural</strong>. They can be easily pried out with a knife or
+        similar tool. If cracked open, each stone reveals a shimmering
+        @UUID[Item.6n6UcJEoqYJrMzrt]{uncut agate} (10 × 10gp).</p><p><img
+        src="systems/ose/assets/quickstart/art/referees-11-1.webp"></p>
+    sort: 1400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 9GBXn1XfyTmsnOFK
+    name: 4. Hatched Eggs
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A shallow, rectangular <strong>pool</strong> filled with
+        mud dominates the room, ringed by a 10′-wide walkway. Enormous, cracked,
+        yellow-green <strong>eggshells</strong> lie strewn about the floor. Mud
+        covers every surface, caked onto walls and ceiling as if a great mud
+        eruption took place here.</p></blockquote><p><strong>Secret
+        door:</strong> Mud covering the western wall obscures a secret sliding
+        door to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.rbYsSL4mOivNIJv1]{10}.</p><p><strong>Pool:</strong>
+        3′ deep. Temperature setting in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> Boiling mud
+        deals [[/r 1d6]] damage per round from
+        contact.</p></li><li><p><strong>Cold:</strong> Solid and
+        inert.</p></li></ul><p><strong>Eggshells:</strong> Careful observation
+        reveals that these are the shards of two 4′-long eggs. The
+        @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoids} hatched here.</p><div
+        class="ose-notice"><h3>@UUID[Item.NjZLhpAB1gVT3FRU]{Wand of
+        Illusion}</h3><p>A slim length of brass with an opalescent crystal at
+        its head.</p><p><strong>Illusions:</strong> By expending a charge, a
+        visual illusion of the character’s choosing manifests in a 20′ cube
+        within a range of 240′. The illusion is a static scene, either changing
+        the appearance of the affected area or creating the appearance of
+        something new. The scene disappears if
+        touched.</p><p><strong>Concentration:</strong> Is required to maintain
+        the illusion. The wielder of the wand may move at up to half normal
+        movement rate while concentrating. Concentration is broken if the
+        wielder attacks, casts a spell, or is successfully attacked (damaged,
+        targeted by a malicious spell, etc.).</p></div>
+    sort: 1500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: kUZLe7Ge98OAT8oz
+    name: 5. Muddy Skeletons
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>An animated, mud-covered
+        <strong>@UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeleton}</strong> shambles
+        around a 10′-wide, dirt-encrusted walkway surrounding a rectangular
+        <strong>pool</strong> filled with roiling mud. In the pool’s centre
+        stands a mud-splotched, life-size ape <strong>statue</strong>, holding a
+        rod to its breast; gold faintly gleams through the splatter on its
+        head.</p></blockquote><p><strong>[1-in-6](chance:1) chance per
+        round:</strong> Of one of the ape skeletons in the <strong>pool</strong>
+        (if hot) emerging and attacking intruders on the
+        walkway.</p><p>@UUID[Actor.SBhsedDcrJ2ss9Dl]{Ape skeleton}: Stats on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#ape-skeletons]{p7}</strong></em>,
+        hp 5. Coated in mud, its knuckles dragging. It slowly moves to attack
+        anyone on the walkway.</p><p><strong>Pool:</strong> 3′ deep. Indistinct
+        humanoid forms (4 @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeletons}, hp 5, 3,
+        3, 2) are visible in the murk. Temperature setting in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> The mud is
+        warm but not scalding. The forms roil and bob, attempting to right
+        themselves. All 4 skeletons attempt to attack anyone who enters the
+        pool.</p></li><li><p><strong>Cold:</strong> The mud is solidified rock,
+        and the skeletons are held frozen in
+        place.</p></li></ul><p><strong>Statue:</strong> Wears a golden,
+        spiral-shaped mitre (50gp). The rod it clutches is a
+        @UUID[Item.NjZLhpAB1gVT3FRU]{wand of illusion} (7 charges).</p>
+    sort: 1600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: mhZOdGDtVHYbx5Y0
+    name: 6. Temperature Control
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A 10′-diameter plinth at the room’s centre holds a
+        6′-tall <strong>statue</strong> of a regal ape depicted in plate mail.
+        Its head is missing, exposing a square iron rod protruding from its
+        neck. The northern door (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.husDH1XOnlr7PDrL]{7})
+        is flanked by two 3′-tall stone <strong>ape heads</strong> with open
+        mouths and gleaming @UUID[Item.DrBFyUkdbqSzVZgf]{silver tongues}. The
+        <strong>western door</strong> (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.AvE6Lh5zTKJK5UrP]{8})
+        bulges slightly.</p></blockquote><img style="width:200px;float:right"
+        src="systems/ose/assets/quickstart/art/referees-12-1.webp"><p><strong>Statue:</strong>
+        Close investigation reveals that the neck rod rotates; this is the
+        temperature control for the temple’s mud pools (see
+        @UUID[.dtpYO5qYUxFyyNd0#magical-mud]{Magical Mud}). See
+        @UUID[.#mud-temperature-control]{Mud Temperature
+        Control}.</p><p><strong>Ape heads:</strong> Removable silver tongues
+        (50gp each) in mouths. Temperature settings (see sidebar) determine
+        conditions:</p><ul><li><p><strong>Hot:</strong> The heads exhale blasts
+        of sweltering heat. Removing a silver tongue inflicts 1d6
+        damage.</p></li><li><p><strong>Cold:</strong> The silver tongues can be
+        removed safely.</p></li></ul><p><strong>Western door:</strong> Blocked
+        on the other side by rubble (see Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.AvE6Lh5zTKJK5UrP]{8}).
+        It requires a barge stuck door check (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>) to force open. The
+        @UUID[Actor.90ySZnq31EUDRQQn]{gullygug} on the other side hears any
+        failed attempts to open the door and croaks that entrance to the baths
+        costs 5gp.</p><div class="ose-notice"><h2>Mud Temperature
+        Control</h2><p>Turning the rod in the statue’s neck requires reattaching
+        its head (found in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.AvE6Lh5zTKJK5UrP]{8}),
+        rolling equal to or under a character’s Strength score on 1d20 (each
+        character can try once), or utilising some kind of tool to gain
+        additional leverage. The control has the following settings; changes
+        occur within 1 turn.</p><p><strong>Fully clockwise (Hot):</strong> The
+        initial setting. Mud pools throughout the dungeon are hot and
+        liquid.</p><p><strong>Fully counter-clockwise (Cold):</strong> Mud pools
+        are cold and solid.</p><ul><li><p><strong>Turning down the
+        heat:</strong> Bathing @UUID[Actor.q2DI6tE5vmv2dUk4]{gullygug patrons}
+        in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}
+        complain about the temperature drop; 1d6 gullygugs from Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.xHBw70c1O02ItmYr]{12}
+        arrive in 1d6 turns to turn the heat back
+        up.</p></li></ul><p><strong>Partially turned:</strong> No
+        change.</p></div>
+    sort: 1700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: husDH1XOnlr7PDrL
+    name: 7. Mud Moat
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A 15′-wide <strong>moat</strong> of mud bisects the room.
+        A set of double doors on the eastern side (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.TpxMBdGcKEUSlScc]{17})
+        is decorated with reliefs of spiralling
+        tentacles.</p></blockquote><p><strong>Moat:</strong> Temperature setting
+        in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> 10′-deep,
+        boiling, liquid mud which inflicts [[/r 1d6]] damage per round on those
+        who attempt to swim it. Characters wearing metal armour or heavily laden
+        with treasure (a large item or 200+ coins) must also roll equal to or
+        under their Strength on [[/r 1d20]] to swim across without
+        sinking.</p></li><li><p><strong>Cold:</strong> Solidified and easily
+        crossed.</p></li><li><p><strong>Jumping across:</strong> Characters
+        without a special jumping ability (e.g. the gullygugs’ hopping attack
+        ability) cannot vault the moat.</p></li></ul>
+    sort: 1800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: AvE6Lh5zTKJK5UrP
+    name: 8. Lookout
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A thick slathering of mud coats this damp cave. Four
+        pillars, each carved to resemble an armoured ape wrapped in tentacles,
+        stand equally spaced throughout the room. 2 bright red, hound-sized
+        frogs (<strong>@UUID[Actor.B8gUdW6HX9Vllc4B]{giant poisonous
+        frogs}</strong>) leap excitedly while a frog-like humanoid
+        (<strong>Bulba</strong>) tosses chunks of meat and cracks a whip to keep
+        the frogs at bay. Wide, lidded <strong>baskets</strong> sit against a
+        wall. Several heavy chunks of <strong>broken statuary</strong> block the
+        eastern door (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}).</p></blockquote><p>@UUID[Actor.B8gUdW6HX9Vllc4B]{Giant
+        poisonous frogs}: Stats below, hp 5, 4. Obey
+        <strong>Bulba</strong>.</p><p><strong>Bulba:</strong>
+        @UUID[Actor.90ySZnq31EUDRQQn]{Gullygug warrior}, stats on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-warrior]{p7}</strong></em>,
+        hp 3, wielding a whip ([[/r 1d2]] damage). Posted here as a lookout. She
+        pushes away the statuary for cooperative customers. She blows her
+        whistle to sic the <strong>frogs</strong> on intruders. If overpowered,
+        she runs to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.xHBw70c1O02ItmYr]{12}
+        for backup.</p><p><strong>Baskets:</strong> Contain
+        @UUID[Item.LTTf7uI3SzU6UmXe]{giant frog food} (giant flies, rotting
+        meat) and a vial of @UUID[Item.zZV5SVxU6nS1IOF7]{giant poisonous frog
+        poison antidote} (one dose).</p><p><strong>Broken statuary:</strong>
+        Among the rubble is a @UUID[Item.pH8DeCHAMJOx4jQH]{life-size stone ape
+        head} with a serene expression and a square-shaped indentation in the
+        base of its neck. Fits onto the statue in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}.</p><div
+        class="ose-notice"><h2>Giant Poisonous Frog</h2><p>Brightly coloured
+        giant frogs (3′ long). Lurk in warm pools or damp
+        caverns.</p><p><strong>AC</strong> 12 <strong>HD</strong> 1 (4hp)
+        <strong>Att</strong> Bite (1d4 + poison) <strong>AB</strong> +0
+        <strong>MV</strong> 90′ (30′) <strong>SV</strong> D12 W13 P14 B15 S16
+        <strong>ML</strong> 9 <strong>XP</strong>
+        16</p><ul><li><p><strong>Sticky tongue:</strong> Attack up to 15′ away.
+        On a hit, prey (up to dwarf size) is dragged to the mouth and
+        bitten.</p></li><li><p><strong>Poison: </strong>Save versus poison with
+        a +4 bonus or die in 1d6 turns.</p></li></ul></div>
+    sort: 1900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: wEouAkHVnsW3ghNH
+    name: 9. Baths
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Steam rises from a grand, rectangular mud
+        <strong>pool</strong>, decorated by strings of fragrant herbs suspended
+        from the ceiling. 2 frog-people
+        (<strong>@UUID[Actor.90ySZnq31EUDRQQn]{gullygug attendants}</strong>)
+        wait on 5 corpulent fellow frog-people
+        (<strong>@UUID[Actor.q2DI6tE5vmv2dUk4]{gullygug patrons}</strong>). Hide
+        pouches and wooden sandals are strewn over a wooden
+        <strong>bench</strong>. A bamboo pole bars the southern door (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.rbYsSL4mOivNIJv1]{10}).</p></blockquote><p><strong>Pool:</strong>
+        Temperature setting in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> The
+        <strong>gullygug patrons</strong> lounge in the mud, sighing contentedly
+        and snacking on vinegared chunks of meat from silver trays provided by
+        the attendants. <strong>Attendants</strong> pour acrid, perfumed oils
+        into the pool.</p></li><li><p><strong>Cold:</strong> The
+        <strong>gullygug patrons</strong> stand at the poolside and loudly
+        grumble to the <strong>attendants</strong> about the cold, hardened mud.
+        A reaction roll (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>) determines if the gullygugs
+        attempt to conscript the PCs to resolve their complaints or immediately
+        blame PCs. In the latter case, the <strong>patrons</strong> fetch the
+        guards from Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.xHBw70c1O02ItmYr]{12}.</p></li></ul><p>@UUID[Actor.90ySZnq31EUDRQQn]{Gullygug
+        attendants}: hp 7, 3, carrying clubs (1d4 damage). Their first priority
+        is keeping the bathing dignitaries happy. They attempt to shoo away
+        meddling PCs but attack if their warnings go
+        unheeded.</p><p>@UUID[Actor.q2DI6tE5vmv2dUk4]{Gullygug patrons}: Stats
+        on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-patron]{p7}</strong></em>,
+        hp 1, 2, 3, 3, 5. Unarmed, non-combatant dignitaries who croak orders at
+        the long-suffering <strong>attendants</strong>. These gullygugs revel in
+        petty cruelties and enjoy eating sentient flesh. They avoid combat at
+        all costs and flee to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.b2todTHWJvglyxZZ]{2}
+        if threatened.</p><p><strong>Bench:</strong> Holds the personal effects
+        of the bathers: 3 animal hide purses (19gp, 42gp, 21gp + a
+        @UUID[Item.wJaJrYly2tYgBuZe]{dried lizard snack}).</p>
+    sort: 2000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: rbYsSL4mOivNIJv1
+    name: 10. Captive Gnome
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Flies buzz within a hot, enclosed chamber. Bas-reliefs on
+        the walls depict tentacles strangling human kings. A gnome
+        (<strong>@UUID[Actor.n058WmCqLyw7pFI0]{Bubbo}</strong>) with a long,
+        bulbous nose, clad only in short pants and a pointy red hat, morosely
+        sits on the floor beside a fragrant chamber
+        pot.</p></blockquote><p><strong>Secret door: Bubbo</strong> is unaware
+        of a secret sliding door to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.9GBXn1XfyTmsnOFK]{4}.</p><p>@UUID[Actor.n058WmCqLyw7pFI0]{Bubbo}:
+        hp 6. An acolyte of the gnome priestess Gribbl who travelled here with 2
+        fellow pilgrims to find worthy offerings to their mistress before being
+        captured by gullygugs. Bubbo wishes for a weapon so that he might “offer
+        vile gullygug souls to the wood gods” and exact vengeance for them
+        having eaten his gnomish companions. He gladly joins PCs if rescued, but
+        is treacherous (see @UUID[.eUUk6ZOKAfhXzZDo]{Epilogue}). He keeps his
+        pet frog Shadowmare hidden under his hat.</p><p><strong>Northern
+        door:</strong> The door to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}
+        is barred on the other side by a thin bamboo pole. It can be forced open
+        by one or more characters with a combined Strength of 20 or
+        greater.</p><div class="ose-notice"><h2>Bubbo the Gnome</h2><p>A short
+        (3′ tall) gnome with earth-coloured skin, a long, bulbous nose, and
+        scraggly, root-like hair. Wears a pointy red felt hat and has a long
+        braided beard.</p><p><strong>AC</strong> 10 <strong>HD</strong> 1 (6hp)
+        <strong>Att</strong> None (unless given a weapon) <strong>AB</strong> +0
+        <strong>MV</strong> 60′ (20′) <strong>SV</strong> D8 W9 P10 B14 S11
+        <strong>ML</strong> 8 <strong>XP</strong> 10</p></div>
+    sort: 2100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: fhXZX0W1FKpzIALv
+    name: 11. Storage
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Supplies heaped in semi-orderly piles atop mats of dried
+        reptile skin: <strong>clothing</strong>, fragrant herbs, a
+        <strong>@UUID[Item.qpRNLql4p0y2UgsF]{teak cube}</strong>, and kettles of
+        fist-sized flies soaking in vinegar. The north wall is covered in a
+        bas-relief <strong>mural</strong> framed by egg-shaped
+        <strong>stones</strong>. A short passage to the north-east slopes down,
+        ending at an <strong>arch</strong> of muddy stones etched with strange
+        glyphs, surrounding a section of spotless blank
+        stone.</p></blockquote><p><strong>Clothing:</strong> Gnome-sized tunics
+        and red pointy hats, taken from @UUID[Actor.n058WmCqLyw7pFI0]{Bubbo} and
+        his companions (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.rbYsSL4mOivNIJv1]{10}).</p><p><strong>Teak
+        cube:</strong> Polished, golden brown wood. Inscribed on its side is a
+        riddle: “Float downstream, past countless sheep / Sometimes by day,
+        sometimes in sleep.” (Answer: “Dream”). The cube is a
+        <em>@UUID[Item.qpRNLql4p0y2UgsF]{folding boat}</em>. If a character
+        touches it and says “dream”, it
+        transforms.</p><p><strong>Mural:</strong> Depicts apes bathing in mud
+        before ascending into a surreal spirit
+        world.</p><p><strong>Stones:</strong> 10 of them are set into the wall
+        around the <strong>mural</strong>. Two are cracked; something glitters
+        inside. The stones can be easily pried out with a knife or similar tool.
+        When cracked open, each stone reveals a shimmering
+        @UUID[Item.6n6UcJEoqYJrMzrt]{uncut agate} (10 ×
+        10gp).</p><p><strong>Arch:</strong> A mud door (see
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.dtpYO5qYUxFyyNd0#mud-doors]{p7}</strong></em>)
+        to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.yZNdYO8VIN5Knoez]{13}.</p><div
+        class="ose-notice"><h3>@UUID[Item.qpRNLql4p0y2UgsF]{Folding
+        Boat}</h3><p>A normal-seeming wooden box (about 1′ cube) which magically
+        unfolds into a boat when the correct command word is
+        spoken.</p><p><strong>Boat:</strong> The command word causes the box to
+        unfold into a small river boat (10′ long), with oars, a sail, and an
+        anchor. The boat can hold up to 4 human-sized characters and up to 5,000
+        coins of cargo. It has a movement rate of 150′ (50′) rowed and 240′
+        (80′) sailed.</p><p><strong>Folding down:</strong> The boat folds back
+        down into a box when the command word is uttered again.</p></div>
+    sort: 2200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: xHBw70c1O02ItmYr
+    name: 12. Gullygug Boss
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A warm natural cavern laden with clouds of eye-watering
+        vapours. 4 frog-like humanoids (<strong>gullygug leader and
+        guards</strong>) crouch around a burning brazier, huffing its sour
+        emanations. 5 more (<strong>sleeping gullygugs</strong>) doze in
+        crowded, shallow <strong>mud pools</strong>. A <strong>wicker
+        chest</strong> and a pile of 12 clubs stacked in a woven basket sit in a
+        corner.</p></blockquote><p><strong>Gullygug leader and guards:</strong>
+        @UUID[Actor.90ySZnq31EUDRQQn]{Gullygug warriors}, stats on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-warrior]{p7}</strong></em>.
+        Leader hp 8, +1 to damage rolls. Guards hp 8, 7, 5. The leader is the
+        tallest, named Korro the Resplendent, an entrepreneur striving to ascend
+        the gullygug social hierarchy by doting on visiting dignitaries (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}).
+        The unctuous spa boss sees outsiders as an opportunity to source fresh
+        sentient meat for his insatiable clientele. Roasted cat-sized house
+        flies are impaled on the haft of his faintly glowing spear
+        (<em>@UUID[Item.tQpMbcMdsMM6nC2j]{Bugbane}</em>).</p><p><strong>Sleeping
+        gullygugs:</strong> Gullygug warriors, stats on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#gullygug-warrior]{p7}</strong></em>,
+        hp 4, 4, 3, 2, 1. Resting in their private <strong>mud
+        pools</strong>.</p><p><strong>Mud pools:</strong> Temperature setting in
+        Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> The
+        <strong>sleeping gullygugs</strong> snore
+        soundly.</p></li><li><p><strong>Cold:</strong> The <strong>sleeping
+        gullygugs</strong> loll restlessly beside the solidified
+        pools.</p></li></ul><p><strong>Wicker chest:</strong> Contains
+        515gp.</p><div
+        class="ose-notice"><h3>@UUID[Item.tQpMbcMdsMM6nC2j]{Bugbane}</h3><p>A
+        spear with a spade-shaped head that glows with a faint green light.
+        Abstract forms that resemble compound insect eyes and petal-like wings
+        are carved into the dark wood of its haft.</p><p><strong>Bonus:</strong>
+        +1 to attack and damage rolls.</p><p><strong>Against insects:</strong>
+        Deals an additional 1d6 fire damage.</p></div>
+    sort: 2300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: yZNdYO8VIN5Knoez
+    name: 13. Dripstone Cave
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Dripping sheets of flowstone hang down from the ceiling
+        of this cave. Water droplets plink down into a dark
+        <strong>pool</strong> that fills the cave floor. Set into the western
+        wall, opening directly onto the surface of the pool, is an
+        <strong>arch</strong> of stones etched with strange glyphs, surrounding
+        a section of pristine blank
+        stone.</p></blockquote><p><strong>Pool:</strong> 10′ deep. Washes off
+        mud. This prevents the @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid} (and any
+        characters who enter) from passing through the <strong>arch</strong>
+        into Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.fhXZX0W1FKpzIALv]{11}.</p><p><strong>Arch:</strong>
+        A @UUID[.dtpYO5qYUxFyyNd0#mud-doors]{mud door} to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.fhXZX0W1FKpzIALv]{11}.</p>
+    sort: 2400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: lTW5ZH4plHpMjY0C
+    name: 14. Incubation Chamber
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A natural cavern flooded with <strong>mud</strong>. 6
+        giant (4′ tall), speckled, yellow-green <strong>eggs</strong> sit
+        half-submerged in the muck. Stones arranged in a spiral-shaped path form
+        a <strong>walkway</strong>.</p></blockquote><p><strong>Mud:</strong>
+        Temperature setting in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> 6′-deep
+        boiling mud that inflicts [[/r 1d6]] damage per round on creatures
+        submerged in it. The mud bubbles around the
+        <strong>eggs</strong>.</p></li><li><p><strong>Cold:</strong> Floor is
+        solidified rock, easily traversed. The <strong>eggs</strong> are
+        embedded.</p></li></ul><p><strong>Eggs:</strong> If the
+        <strong>mud</strong> remains at boiling temperature, the eggs will
+        incubate and eventually hatch into
+        @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoids} (see
+        @UUID[.eUUk6ZOKAfhXzZDo]{Epilogue}). They can easily be smashed with a
+        weapon, releasing a green, muddy sludge.</p><p><strong>Walkway:</strong>
+        Characters can easily jump between stones.</p>
+    sort: 2500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: nEWfHzkP7BIsOTSH
+    name: 15. Lorggoid’s Lair
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A carved chamber with walls consumed by orange and brown
+        flowstone, spindly stalactites, and lumpy stalagmites. The north side is
+        occupied by a wide, gurgling mud <strong>pool</strong> littered with
+        bones. At its centre sits a quivering mass of coagulated mud, sticks,
+        and other detritus (the
+        <strong>@UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid}</strong>), making a
+        rhythmic squelching sound. Bits of metal gleam inside the
+        mass.</p></blockquote><p><strong>Pool:</strong> Temperature setting in
+        Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> The
+        <strong>lorggoid</strong> wallows in the muck, immune to the heat.
+        Entering the boiling muck inflicts [[/r 1d6]] damage per
+        round.</p></li><li><p><strong>Cold:</strong> The
+        <strong>lorggoid</strong> is immobilised in the solidified mud. If
+        approached, it spits acid at characters and breaks itself free in [[/r
+        1d4]] rounds.</p></li></ul><p><strong>Lorggoid:</strong> Resting in its
+        muddy nest, half-submerged in the mud. Undulating, breathing. It attacks
+        if approached. 257gp is stuck to its body.</p><div
+        class="ose-notice"><h3>@UUID[Actor.XEGHsQLZIN3C6Fha]{Lorggoid}</h3><p>Giant
+        (15′ long), amphibious, mud-covered cephalopod-like monsters with
+        elongated bodies covered in wiry brown fur. Four 10′-long barbed
+        tentacles stretch from the head, surrounding a snapping beak full of
+        sharp teeth.</p><p><strong>AC</strong> 14 <strong>HD</strong> 5 (22hp)
+        <strong>Att</strong> [Beak (1d8) + 4 × tentacle (1d4)] or acid spit
+        (3d6) <strong>AB</strong> +4 <strong>MV</strong> 120′ (40′)
+        <strong>SV</strong> D12 W13 P14 B15 S16 <strong>ML</strong> 9
+        <strong>XP</strong> 300</p><ul><li><p><strong>Attack routines:</strong>
+        Each round, a lorggoid can attack either with its beak and 4 tentacles,
+        or with its acid spit.</p></li><li><p><strong>Immunities:</strong>
+        Unharmed by poison, fire, and heat (including magical fire and boiling
+        mud).</p></li><li><p><strong>Acid spit:</strong> 3 times per day. Range
+        30′. Victim may <strong>save versus breath</strong> for half
+        damage.</p></li><li><p><strong>Attacking the tentacles:</strong> AC 16,
+        6hp each. If reduced to 0hp, a tentacle can no longer attack. If all
+        tentacles are killed, the lorggoid dies.</p></li></ul></div><img
+        src="systems/ose/assets/quickstart/art/referees-16-1.webp">
+    sort: 2600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: fzDB8l3RcDfsN5RP
+    name: 16. Sacred Pools
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A vaulted hall redolent of wet earth. 8 rectangular
+        <strong>mud baths</strong> are set into the floor. Beside each bath is a
+        statue of a squatting ape, each striking a distinct pose (see the
+        <em><strong>@UUID[.#mud-bath-effects]{Mud Bath Effects}</strong></em>
+        table).</p></blockquote><p><strong>Mud baths:</strong> All are full of
+        rich, dark mud except pool F, which contains clear liquid. Each mud bath
+        possesses a different magical effect, hinted at by the statues. See the
+        <em><strong>Mud Bath Effects</strong></em> table. Temperature setting in
+        Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}
+        determines conditions:</p><ul><li><p><strong>Hot:</strong> The baths are
+        pleasantly warm. Characters who bathe in them for at least 1 turn are
+        affected by their magic.</p></li><li><p><strong>Cold:</strong> All pools
+        are inert and filled with solid mud except pool F.</p></li></ul><h3>Mud
+        Bath Effects</h3><table><thead><tr><th><p><strong>Pool Statue
+        Pose</strong></p></th><th><p><strong>Effect of Bathing (For At Least 1
+        Turn)</strong></p></th></tr></thead><tbody><tr><td><p><strong>A</strong>
+        Hands held flat together, praying</p></td><td><p>Heal [[/r 1d6+1]] hit
+        points (effective once per day per
+        character).</p></td></tr><tr><td><p><strong>B</strong> Arms crossed,
+        rubbing shoulders</p></td><td><p>Grow thick, ape-like body
+        hair.</p></td></tr><tr><td><p><strong>C</strong> Eyes closed, hands
+        behind head</p></td><td><p>Fall into a magical slumber for [[/r 1d6]]
+        turns.</p></td></tr><tr><td><p><strong>D</strong> Flexing
+        biceps</p></td><td><p>+1 bonus to melee attacks and damage for 1
+        hour.</p></td></tr><tr><td><p><strong>E</strong> Hands covering
+        eyes</p></td><td><p>Turn invisible for 1 turn. Effect ends if the
+        character attacks or casts a
+        spell.</p></td></tr><tr><td><p><strong>F</strong> Scratching top of
+        head</p></td><td><p>None, just normal
+        water.</p></td></tr><tr><td><p><strong>G</strong> Resting chin on
+        fist</p></td><td><p>[Save versus spells](save:spell) or age 10
+        years.</p></td></tr><tr><td><p><strong>H</strong> Pinching
+        nose</p></td><td><p>Suffer 1 damage per round. Dissolves
+        metal.</p></td></tr></tbody></table>
+    sort: 2700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: TpxMBdGcKEUSlScc
+    name: 17. Ape Priest Crypt
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Shattered bits of pottery and yellowed, dusty
+        <strong>bones</strong> litter the floor. The walls are decorated with
+        continuous spiral patterns meticulously painted in red ochre. 3 earthen
+        <strong>sarcophagi</strong> stand upright in burial niches in the north
+        wall.</p></blockquote><p><strong>Bones:</strong> Remains of humans and
+        apes, jumbled together.</p><p><strong>Sarcophagi:</strong> Made of baked
+        mud, sculpted in the form of apes with stoic faces and spiral-shaped
+        mitres, their arms crossed over their
+        chests.</p><ul><li><p><strong>Opening:</strong> If any are disturbed,
+        the ape <strong>bones</strong> on the floor begin to rattle and
+        magically reform themselves into 8 @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape
+        skeletons} (stats on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.CVOpDFtvemu18rOt#ape-skeletons]{p7}</strong></em>,
+        hp 8, 8, 7, 6, 4, 3, 2, 1).</p></li><li><p><strong>Contents:</strong>
+        Inside each sarcophagus is a mummified ape (wearing decaying robes and a
+        spiral-shaped clay holy symbol) along with a
+        treasure.</p></li></ul><p><strong>Western:</strong> a
+        @UUID[Item.WPNU89LdoqGUBMAN]{clay tablet} inscribed with a healing
+        prayer (see sidebar). <strong>Central:</strong> 4 shimmering
+        @UUID[Item.jWEMnEexSI0or8nS]{purple geodes} (20gp each).
+        <strong>Eastern:</strong> a @UUID[Item.i14sy6BZxrCGh3gF]{brass circlet}
+        (25gp) and a @UUID[Item.OBMTjQ9n2jsxckkw]{dusty clay jar} of viscous
+        black fluid ([save vs death](save:death) or die if ingested).</p><div
+        class="ose-notice"><h3>@UUID[Item.WPNU89LdoqGUBMAN]{Clay
+        Tablet}</h3><p>A fired clay tablet inscribed with a prayer of healing
+        written in primitive Common. If a divine spell caster (e.g. cleric)
+        reads the script aloud, the tablet’s magic heals [[/r 1d6+1]] hit points
+        to the character or another creature they touch. Once the tablet’s magic
+        has been used, the tablet crumbles to dust.</p></div>
+    sort: 2800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: XshgjH5zrtea5kz3
+    name: 18. Idol of Lorgg
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>A domed chamber (15′-high ceiling) with
+        <strong>carvings</strong> etched into the walls. A 10′-tall stone
+        <strong>statue</strong> squats on an <strong>inscribed platform</strong>
+        against the eastern wall: a snarling ape with gleaming, green gemstone
+        eyes and eight twisting tentacles sprouting from its shoulders in place
+        of arms.</p></blockquote><p><strong>Carvings:</strong> Depict apes
+        supplicating before the tentacled ape creature, who is gifting them with
+        eight giant eggs. Another scene shows the ape priests directing
+        octopus-like monsters towards fleeing, terrified
+        humans.</p><p><strong>Statue:</strong> Its eyes are pristinely cut
+        @UUID[Item.OcWxIP4sGG97G2Ue]{chrysolites} (500gp each). Tiny cracks
+        spiderweb across its surface, dribbling with
+        mud.</p><ul><li><p><strong>Removing the eyes:</strong> Characters must
+        clamber up the statue to reach them. The effect of removing an eye
+        depends on the mud temperature setting in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}:</p></li><li><p><strong>Hot:</strong>
+        A gout of boiling mud sprays from the empty socket onto all characters
+        standing before the statue, inflicting [[/r 1d6]] damage ([save versus
+        breath](save:breath) for half
+        damage).</p></li><li><p><strong>Cold:</strong> Reveals solidified mud
+        behind the eye.</p></li></ul><p><strong>Inscribed platform:</strong> The
+        inscription reads: “LORGG, MASTER OF THE MUD-SPRINGS”.</p><img
+        src="systems/ose/assets/quickstart/art/referees-18-1.webp">
+    sort: 2900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: HPQtam8Chs3eEceF
+    name: 19. Ancient Vestry
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>Crumbling stone benches stand scattered around the room.
+        Faded, mould-covered <strong>robes</strong> hang on hooks along the
+        eastern wall. An <strong>arch</strong> of stones etched with strange
+        glyphs is set into the south wall, surrounding a section of clean blank
+        stone.</p></blockquote><p><strong>Robes:</strong> Mouldy, earth-coloured
+        priest vestments trimmed with spiral patterns. Disintegrate when
+        touched.</p><p><strong>Arch:</strong> A
+        @UUID[.dtpYO5qYUxFyyNd0#mud-doors]{mud door} to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.lkJOQhoKVOcL79s2]{20}.</p>
+    sort: 3000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: lkJOQhoKVOcL79s2
+    name: 20. Secret Vault
+    type: text
+    title:
+      show: true
+      level: 3
+    text:
+      format: 1
+      content: >-
+        <blockquote><p>4 pillars carved with images of wrapping tentacles
+        surround a raised dais at the centre of the room, which holds a broad
+        stone <strong>chest</strong> and 4 egg-shaped earthenware
+        <strong>jars</strong>. A giant relief of an ape’s face on the rear wall
+        glares down at the dais.</p></blockquote><p><strong>Chest:</strong>
+        Contains 835gp, 1,550sp, 107cp, a gold and jade necklace (400gp), and
+        the @UUID[Item.c7p6pflRWs5mwCJK]{Mud Sword of
+        Lorgg}.</p><p><strong>Jars:</strong> Sealed with strong adhesive, they
+        must be smashed open (noise triggers a
+        @UUID[.ngl2EZNeb4aAR7ki]{wandering monster check} or placed inside a hot
+        mud pool, which causes the jars to melt. Contents of
+        each:</p><ol><li><p>5 @UUID[Item.n0ZMZd9PQ0SDqAdL]{chunks of amber}
+        (100gp each),</p></li><li><p>A @UUID[Actor.JfAwQdS07gNEyNgB]{nescient
+        centipede},</p></li><li><p>100gp,</p></li><li><p>A
+        @UUID[Item.LF0muBW1Atym7g19]{silver monkey statuette}
+        (50gp).</p></li></ol><div
+        class="ose-notice"><h3>@UUID[Item.c7p6pflRWs5mwCJK]{Mud Sword of
+        Lorgg}</h3><p>A magical sword with a gilded hilt in the shape of a
+        curled tentacle and a slender, curved blade of green
+        metal.</p><p><strong>Bonus:</strong> +1 to attack and damage
+        rolls.</p><p><strong>Killed victims:</strong> Are transformed into
+        baked-mud statues.</p></div><p></p><div
+        class="ose-notice"><h3>@UUID[Actor.JfAwQdS07gNEyNgB]{Nescient
+        Centipede}</h3><p>2′-long centipede with orange freckles splattered
+        across its iridescent purple exoskeleton.</p><p><strong>AC</strong> 10
+        <strong>HD</strong> ½ (2hp) <strong>Att</strong> Bite (poison)
+        <strong>AB</strong> +0 <strong>MV</strong> 60′ (20′) <strong>SV</strong>
+        D12 W13 P14 B15 S16 <strong>ML</strong> 7 <strong>XP</strong>
+        6</p><ul><li><p><strong>Poison:</strong> Causes victims to suffer total
+        amnesia for 1d3 turns (<strong>save versus poison</strong> to resist).
+        Affected victims are unable to cast spells and have a 3-in-6 chance (per
+        turn or round) of milling around doing nothing.</p></li></ul></div>
+    sort: 3100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: eUUk6ZOKAfhXzZDo
+    name: Epilogue
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img src="systems/ose/assets/quickstart/art/referees-19-1.webp"><p>If
+        the remaining @UUID[Actor.XEGHsQLZIN3C6Fha]{lorggoid} eggs in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.lTW5ZH4plHpMjY0C]{14}
+        are left intact inside the boiling mud, they will eventually hatch,
+        unleashing six more of the monsters onto the surrounding settlements. If
+        the players rescue @UUID[Actor.n058WmCqLyw7pFI0]{Bubbo} from his prison
+        (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.rbYsSL4mOivNIJv1]{10}),
+        the gnome may request that the party escort him back to his home
+        elsewhere in Fnorm Forest. He secretly belongs to an evil cult and
+        wishes to lure in outsiders to be sacrificed to their deity (see the
+        official <em><strong>Old-School Essentials</strong></em> adventure <a
+        href="https://foundryvtt.com/packages/ose-theholeintheoak"
+        target="_blank">The Hole in the Oak</a>).</p>
+    sort: 3200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: Q4a5IMK5sC7NLyRy
+    name: 'Part 3: Referee Advice'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: ''
+    sort: 3300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 0giJiwDx8Y2DQG3j
+    name: The Referee’s Role
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Facilitator of Fun and Adventure</h2><p>Lead the group through the
+        game session.</p><p><strong>Be the host:</strong> Introduce players to
+        each other and foster a relaxed, friendly, and welcoming
+        atmosphere.</p><p><strong>Keep focus:</strong> While players are at the
+        table, try to keep the focus on the game.</p><p><strong>Sharing the
+        spotlight:</strong> Make sure all players get a chance to participate.
+        If you notice a player fading into the background, you might ask them
+        what their character is doing at that moment or what their thoughts on a
+        puzzle are.</p><p><strong>Excitement and mystery:</strong> Not every
+        moment of a game session will be packed with nail-biting action, but try
+        to keep the focus on fun, mystery, and
+        adventure.</p><p><strong>Pacing:</strong> Keep an eye on the game’s
+        pacing. If things are dragging, you can move things along by asking
+        players to swiftly come to a decision, by picking up the pace of your
+        narration, or by suddenly having something happen (a monster arrives, a
+        strange sound is heard, etc.).</p><p><strong>Shenanigans:</strong>
+        Harebrained schemes and reckless plans are a big part of the fun of
+        role-playing games. If players devise an entertaining plan, be generous
+        in ruling on its chance of success, while maintaining a sense of
+        realism.</p><p><strong>Take breaks:</strong> Offer players a chance to
+        take a short break every hour or so, as needed. Also feel free to call a
+        break if you need five minutes to contemplate what happens
+        next!</p><h2>Narrator and Guide</h2><p>Be the players’ eyes and ears in
+        the imagined game world.</p><p><strong>All senses:</strong> Make sure to
+        describe sounds, smells, and temperature changes characters perceive,
+        not just what they see.</p><p><strong>Senses only:</strong> Avoid
+        telling players how they feel. This is for them to decide, based on your
+        description of the situation they find themselves
+        in.</p><p><strong>Immediacy:</strong> Focus your descriptions on the
+        most immediate features in the players’ locality—for example, monsters,
+        terrain features, large objects. Mention less immediate features
+        afterwards.</p><p><strong>Describing the unknown:</strong> Do not name
+        monsters, treasures, magic items, etc. Instead, describe how they look,
+        sound, and smell. This fosters a sense of immersion and
+        mystery.</p><p><strong>Describing explored areas:</strong> When players
+        pass through previously explored areas, give a quick recap of the space,
+        without going into great detail.</p><p><strong>Hints:</strong> Be
+        generous in explaining what players perceive, giving hints to things
+        they might want to investigate further. Characters moving at dungeon
+        exploration speed are exploring slowly and carefully and will not miss
+        obvious features.</p><p><strong>Calling out danger:</strong> When
+        characters meet powerful monsters, convey the danger to players. For
+        example, you might emphasise a monster’s huge claws and fangs, or simply
+        tell players that it looks way beyond their capabilities to defeat. It
+        isn’t fun for characters to be killed without any warning or chance to
+        react.</p><h2>Master of the Game World</h2><p>Present the adventure and
+        the game world to players in a consistent and believable
+        way.</p><p><strong>Know the adventure:</strong> Be well prepared for
+        game sessions, carefully reading the material in this
+        <em>Quick-Start</em>. With a clear mental picture of the adventure
+        location, you will be able to easily describe what players encounter and
+        imagine how events progress.</p><p><strong>Be prepared to
+        improvise:</strong> Despite your preparation, it is impossible to
+        predict every possible player action. Players will come up with ideas
+        you have not even considered. Remain flexible and roll with any
+        unexpected turns the adventure might take. This is where the fun and
+        creativity of a role-playing game come to the
+        fore.</p><p><strong>Controlling monsters:</strong> As players determine
+        their characters’ schemes, combat actions, and approach to social
+        situations, you must decide how NPCs and monsters act. Remember that
+        monsters are not idle when players leave the dungeon. If some days pass,
+        they may regroup, reorganise, or make plans to thwart adventurers upon
+        their return.</p><p><strong>Tracking time:</strong> As players make
+        their way through the adventure, make notes on how much time passes. You
+        might use a calendar to track the passage of days, weeks, and seasons as
+        characters explore the dungeon and have further adventures in the
+        region. (See @UUID[.e56GpK5HdkWAdpbB]{Calendar}.)</p><p><strong>Tracking
+        changes:</strong> As the game progresses, players will change the world.
+        They will kill monsters, make friendships, spring or disable traps, and
+        find treasure. Make notes on what changes so that you can present a
+        consistent world.</p><h2>Neutral Arbiter of Rules</h2><p>Decide when and
+        how to apply the rules of the game.</p><p><strong>Neutrality:</strong>
+        Remain neutral in all things—neither on the side of the players nor
+        against them. The game is not a competition, with the players attempting
+        to defeat the referee, or vice versa.</p><p><strong>Fairness:</strong>
+        Apply the rules of the game (and any rulings you make) equally to player
+        characters, monsters, and NPCs.</p><p><strong>Rolling dice in the
+        open:</strong> One way to maintain a fair and neutral attitude is to
+        roll dice in the open, where players can see the result. A few kinds of
+        dice rolls should be rolled secretly (e.g. searching for secret doors),
+        but monster attack rolls, damage rolls, saving throws, and similar can
+        be rolled openly.</p><p><strong>Judicious randomness:</strong> Use
+        judgement when rolling for random events and wandering monsters. While
+        these can add an element of fun and unpredictability to the game,
+        overuse of randomness can also spoil an adventure by derailing
+        it.</p><p><strong>Know the rules:</strong> Learn the rules of the game
+        (see the <em>Player’s Quick-Start</em>), but don’t worry about getting
+        everything perfect. It is often better to make a quick judgement call
+        and keep the game moving, rather than halting the flow of play to dive
+        into the rule book.</p><p><strong>Know when to bend the rules:</strong>
+        Once you get more experienced running the game, you will get a feeling
+        for when to follow the rules as written and when to make situational
+        modifications. Many groups end up with their own unique way of playing,
+        tailored to their particular tastes.</p>
+    sort: 3400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 0m9NoXdGU5rYAU9J
+    name: Making Rulings
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>An essential part of your role as referee is making common-sense
+        judgements about situations not covered by the game’s rules. When this
+        occurs, imagine what’s happening, decide whether a dice roll should be
+        required, then determine which type of roll. In addition to the general
+        advice below, see @UUID[.uuc6G9y1OSCpmhYO]{Hazards and Challenges}, for
+        specific advice on ruling some common adventuring situations.</p><h2>Is
+        a Roll Warranted?</h2><p>In general, a roll should not be required for a
+        character to succeed at a task where they have appropriate tools, have
+        no time pressure, and face no inherent risk. If not all these conditions
+        are true, consider the following points when determining whether to call
+        for a roll.</p><p><strong>Description:</strong> Does the player’s
+        description of how they intend to approach the situation sound feasible?
+        Encourage player ingenuity by allowing clever plans to succeed without a
+        roll, or at least to grant a bonus to required
+        rolls.</p><p><strong>Skill:</strong> Does the character have any
+        required skills? Characters with a specific background or class may be
+        more suited than others (for example, a dwarf might recognise a dwarf
+        hero of legend depicted in a mural). Note that all characters have basic
+        skills of dungeon exploration (e.g. using ropes, lighting fires,
+        mapping, etc.).</p><p><strong>Ability scores:</strong> Does the
+        character have a high enough score in a related ability? See
+        @UUID[.#using-ability-scores]{Using Ability
+        Scores}.</p><p><strong>Tools:</strong> Does the character have any tools
+        required for the task?</p><p><strong>Time:</strong> Is there any time
+        pressure?</p><p><strong>Danger:</strong> Is there any inherent danger in
+        failure?</p><h2>What Type of Roll to Use?</h2><p>After judging that a
+        situation warrants a roll, decide what kind of roll is appropriate. Note
+        that some situations could conceivably be handled by more than one kind
+        of roll. Use whichever feels best.</p><h3>Saving Throw ([[/r
+        1d20]])</h3><p>Recommended for high-risk hazards that adventurers
+        naturally get better at avoiding as they advance in
+        level.</p><p><strong>Example:</strong> <em>An orc warrior topples a
+        cauldron of boiling water onto @UUID[Actor.r586xGb5YcbgGqCa]{Varus} the
+        cleric. The referee rules that the player must make a saving throw
+        versus breath attack to leap out of the way and avoid
+        damage.</em></p><h2>Choosing a Saving Throw Category</h2><p>Published
+        materials inform the referee which save category to use in each
+        situation, but when making an impromptu ruling you must decide which to
+        use. For dangers whose names may not immediately match one of the 5
+        named categories, choose the most similar:</p><ul><li><p><strong>Death /
+        poison:</strong> Effects that instantly kill or inflict ongoing physical
+        malignities (e.g. disease).</p></li><li><p><strong>Wands:</strong>
+        Rapidly moving, directional effects that can be dodged (e.g. energy
+        rays).</p></li><li><p><strong>Paralysis / petrification:</strong>
+        Effects that hinder or prevent movement (e.g. falling rocks that may
+        crush or pin characters).</p></li><li><p><strong>Breath
+        attacks:</strong> Lethal effects that fill a wide area (e.g.
+        explosions).</p></li><li><p><strong>Spells:</strong> Potent, directly
+        targeted effects (e.g. charms).</p></li></ul><h3>Ability Check ([[/r
+        1d20]])</h3><p>Recommended in high-pressure situations where raw ability
+        is the only factor and the character’s class and level play no role.
+        (e.g. a 3rd-level fighter with Strength 13 and a 1st-level magic-user
+        with Strength 13 have equal chance of success.) See
+        @UUID[.#using-ability-scores]{Using Ability
+        Scores}.</p><p><strong>Example:</strong>
+        <em>@UUID[Actor.SD7uo3EFB01LFQnN]{Korag} the fighter and
+        @UUID[Actor.LB5bMKdBVt11bt7C]{Janari} the magic-user wish to leap across
+        a 10′-wide chasm. The referee rules that the players must roll under or
+        equal to their Strength on [[/r 1d20]], with Korag’s Strength penalised
+        by [[/r 1d20-2]]{–2} due to wearing heavy armour.</em></p><h3>Attack
+        Roll ([[/r 1d20]])</h3><p>Usually only used in combat, but can also be
+        useful for combat-adjacent situations like trying to hit an inanimate
+        object while under pressure, etc.</p><p><strong>Example:</strong>
+        <em>@UUID[Actor.RI5Mu87axoCcC70Z]{Zorra} the thief wants to knock a
+        magical crown from its plinth with an arrow, before an enemy magic-user
+        can reach it. The referee judges the crown has AC 15 and asks the player
+        to make a missile attack roll.</em></p><h3>Chance Roll ([[/r 1d6]] or
+        [[/r 1d100]])</h3><p>Recommended in situations where no other type of
+        roll feels applicable or where luck supersedes anything intrinsic to the
+        character. Judge the chance of success as a chance-in-6 or
+        percentage.</p><p><strong>Example:</strong> <em>Fleeing a group of
+        skeletons, the party decides to leap into a raging river to escape. The
+        referee rules that lightly armoured characters have a
+        [2-in-6](chance:2)chance of being swept under, while those wearing heavy
+        armour have a [4-in-6](chance:4) chance.</em></p><h2>Telling Players the
+        Odds</h2><p>When a roll is required, tell the player their chance of
+        success and ask if they wish to proceed. Knowing the likelihood of
+        success or failure, a player may alter their approach or come up with
+        alternative plans to tip the odds in their favour.</p><h2>Using Ability
+        Scores</h2><p>Characters’ ability scores can be a useful means of
+        determining success in a task. They can be used in several ways, as
+        follows.</p><p><strong>Minimum score:</strong> A character with equal to
+        or above a certain score succeeds. For example, deciphering a faded
+        inscription might require an Intelligence of 13 or
+        higher.</p><p><strong>Score total:</strong> For tasks that multiple
+        characters can assist with, a summed score above a certain threshold
+        succeeds. For example, pushing aside a boulder blocking a doorway might
+        require a total combined Strength of 40 or more.</p><p><strong>Ability
+        check:</strong> For tasks with an element of risk or urgency, rolling
+        under or equal to a certain score on [[/r 1d20]] succeeds. For example,
+        balancing on a narrow beam might require a roll under or equal to
+        Dexterity. For easier or harder tasks, the ability score being tested
+        can be modified for the purpose of the check: up to –4 for a difficult
+        task or up to +4 for an easy task.</p><h2>The Six Ability
+        Scores</h2><p>Characters’ ability scores cover these broad areas of
+        competence:</p><ul><li><p><strong>Strength:</strong> Brawn, muscle
+        power, physical might.</p></li><li><p><strong>Intelligence:</strong>
+        Learning, memory, reasoning.</p></li><li><p><strong>Wisdom:</strong>
+        Insight, common sense,
+        intuition.</p></li><li><p><strong>Dexterity:</strong> Agility, reflexes,
+        speed, balance.</p></li><li><p><strong>Constitution:</strong> Health,
+        stamina, endurance.</p></li><li><p><strong>Charisma:</strong> Leadership
+        potential, personal magnetism, physical appearance.</p></li></ul>
+    sort: 3500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: F95TtdB58d36E8uz
+    name: Exploring Dungeons
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img
+        src="systems/ose/assets/quickstart/art/referees-24-1.webp"><p>Delving
+        into dungeons is the most common form of adventure. While the player
+        characters explore the dungeon, follow the procedure under
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em> each
+        turn.</p><h2>Tracking Party Movement</h2><p>Part of the referee’s job is
+        tracking the party’s progress through the dungeon. You will learn when
+        to be precise, when to abstract, and how to determine the positioning of
+        individual characters as they explore.</p><p><strong>Marching
+        order:</strong> Prior to entering a dungeon or at the start of a
+        session, ask the players in what order their characters will walk while
+        exploring. Knowing the marching order will allow you to make better
+        judgement calls about the characters’
+        positioning.</p><p><strong>Corridors and large rooms:</strong> In
+        corridors and larger rooms (e.g. greater than 30′ square), roughly track
+        the party’s position on your dungeon map using the slowest character’s
+        exploration movement rate.</p><p><strong>Small rooms:</strong> In
+        smaller rooms (e.g. 30′ square or less), don’t worry about tracking
+        exact positioning and movement
+        rates.</p><p><strong>Positioning:</strong> While exploring a room,
+        characters may not be neatly organised into a marching order. In
+        situations where you must account for the characters’ positions (e.g.
+        when a trap is triggered), consider what actions each character took
+        most recently. For example, if a character was previously examining a
+        statue, you might decide that they are still standing near the statue
+        when the trap goes off.</p><h2>Players Mapping</h2><p>Dungeon maps are
+        an integral part of the game for both the referee and the players. You
+        will need to describe the dimensions of map areas so that players can
+        accurately draw the layout of the
+        dungeon.</p><p><strong>Measurements:</strong> Dungeon areas are usually
+        measured using a grid, where each square equals 5 or 10
+        feet.</p><p><strong>Consistency:</strong> Consistently describing the
+        dimensions of dungeon areas in the same way (e.g. always stating a
+        room’s width first, then length) can make it easier for players to draw
+        their maps.</p><p><strong>Irregular shapes:</strong> For areas with
+        irregular shapes, such as natural caverns, consider describing them to
+        players by breaking them down into smaller sections, sketching the area
+        on a whiteboard, or drawing directly onto the players’
+        map.</p><p><strong>Accuracy:</strong> The players’ map need not be a 1:1
+        recreation of the referee map. It can be as simple or vague as the
+        players wish, as long as they can understand it.</p><p><strong>Other
+        methods:</strong> If your players do not enjoy mapping, consider drawing
+        out a dungeon map beforehand and revealing areas as the players
+        explore.</p><h2>Tracking Turns</h2><p>While players explore a dungeon,
+        you will need to keep track of the passage of time. Simply keeping a
+        tally on a notepad is sufficient. Inform players as turns pass. Some
+        character actions do not have an explicit time requirement, so judgement
+        is required to decide how much time should pass.</p><p><strong>Shorter
+        actions:</strong> Some actions may take less time than 1 turn to
+        complete. Using common sense, you may rule that a shorter action is
+        quick enough that no meaningful amount of time passes, or simply round
+        it up to 1 turn. Multiple shorter actions might add up to a single turn.
+        Remember that turns are an approximation—you needn’t be too obsessive
+        about precisely timing such actions.</p><p><strong>Loitering:</strong>
+        If characters spend a considerable amount of time debating or messing
+        around in a single dungeon area, consider progressing time by 1
+        turn.</p><p><strong>Tracking:</strong> Simply keep a tally on notepaper
+        of how many turns have passed. Tell players as turns
+        pass.</p><h2>Encumbrance</h2><p>The usual purpose of adventuring is to
+        find treasure. Part of the challenge for players is figuring out how to
+        bring that treasure back to town. Common-sense rulings are required to
+        judge how much a character can realistically carry. Consider the
+        following factors.</p><p><strong>Small items:</strong> Don’t worry about
+        tracking the weight of smaller items, within
+        reason.</p><p><strong>Maximum load:</strong> The maximum load any
+        character can carry is 1,600 coins.</p><p><strong>Space:</strong> Think
+        about how much available space a character has to carry things. Do they
+        have a backpack or any empty sacks? Do they have a beast of burden? Do
+        they have any free hands?</p><p><strong>Heavy items:</strong>
+        Particularly large or heavy items (e.g. a solid-gold statue or a full
+        treasure chest) might require multiple characters to
+        carry.</p><h2>Wandering Monsters</h2><p>Dungeons are not static
+        locations with monsters simply sitting around waiting for adventurers to
+        arrive. They are living locales, with denizens moving between
+        areas—exploring, patrolling, and going about their day-to-day business.
+        This unpredictability of the dungeon environment is handled in the game
+        by regular rolls for wandering monsters (also called random
+        encounters).</p><p><strong>Checking for wandering monsters:</strong> The
+        frequency of wandering monster checks and the chance of an encounter
+        occurring depend on the dungeon area. Some areas are highly trafficked
+        with wandering monsters, while others are quieter.</p><p><strong>Repeat
+        encounters:</strong> When rolling on a table of random encounters (such
+        as the table on
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.ngl2EZNeb4aAR7ki]{p8}</strong></em>),
+        feel free to re-roll, modify, or replace encounters that come up
+        multiple times.</p><p><strong>Standing guard:</strong> If a character
+        stands guard or listens for approaching monsters, you might make a hear
+        noise roll for them to see if they hear approaching wandering
+        monsters.</p><p><strong>Wandering monsters as time pressure:</strong>
+        The risk of unexpected encounters with wandering monsters is an
+        important aspect of the game. Potentially dangerous encounters can
+        happen at any moment, so players must use time wisely.</p>
+    sort: 3600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: uuc6G9y1OSCpmhYO
+    name: Hazards and Challenges
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <h2>Climbing and Falling</h2><p>When a character wishes to climb
+        something, consider the difficulty of the climb, the character’s skill,
+        whether they have any climbing equipment, and whether there is any
+        threat or time pressure. Based on these factors, judge whether there is
+        any risk involved and, if so, the chance of the character
+        falling.</p><p><strong>Easy climbs:</strong> e.g. ladders, ropes, trees.
+        Generally risk-free, except when characters are under
+        pressure.</p><p><strong>Difficult climbs:</strong> e.g. rugged cliffs
+        with plenty of handholds. Only risk-free with climbing equipment and no
+        pressure.</p><p><strong>Perilous climbs:</strong> e.g. walls, sheer
+        cliffs. Without climbing equipment, only thieves can attempt to climb
+        vertical or very steep surfaces with minimal handholds. A thief’s chance
+        of success is listed on the character sheet.</p><p><strong>Climbing
+        equipment:</strong> A rope and grappling hook can be attached to provide
+        a secure means of climbing. Iron spikes can be hammered into a surface
+        to create handholds.</p><p><strong>Chance of falling:</strong> When a
+        character attempts a risky climb, consider using their Dexterity to
+        determine success
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.0m9NoXdGU5rYAU9J#using-ability-scores]{p21}</strong></em>)—e.g.
+        a roll-under check with a penalty based on the difficulty. As thieves
+        have special training in climbing sheer surfaces, you might allow them
+        to make easier climbs without a roll.</p><p><strong>Falling:</strong> If
+        a character falls while climbing, they usually fall at the halfway
+        point, suffering 1d6 damage per 10′ fallen.</p><h2>Darkness, Light, and
+        Vision</h2><p>Adventuring parties will usually bring a light source with
+        them on underground expeditions.</p><p><strong>Light
+        positioning:</strong> Make sure you know which characters are carrying a
+        light source (and remember they must have a hand free to carry it). This
+        can be important when considering how well various characters can
+        see.</p><p><strong>Light radius:</strong> Typical light sources enable
+        normal vision within a 30′ radius. Beyond this region, characters can
+        only see shadowy forms in the darkness.</p><p><strong>Fuel:</strong> A
+        torch burns out after 6 turns, and a flask of oil in a lantern after 24
+        turns. The risk of light sources running out is an important aspect of
+        tension in the game, so be sure to keep track of the duration of light
+        sources as they dwindle. (See
+        @UUID[.F95TtdB58d36E8uz#tracking-turns]{Tracking
+        Turns}.)</p><p><strong>Lights in the dark:</strong> Lights are visible
+        at a great distance in darkness. Monsters may use this to their
+        advantage, attacking PCs with missile weapons from beyond the radius of
+        their light source.</p><p><strong>Surprise:</strong> Parties carrying a
+        light in a dark environment usually cannot surprise others (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>), because the light gives their
+        presence away.</p><p><strong>Combat:</strong> In pitch darkness,
+        characters cannot attack. In semi-darkness, consider applying a penalty
+        to attack rolls.</p><p><strong>Infravision:</strong> Dwarves, elves, and
+        all monsters in the <em>Mud Shrines of Lorgg</em> adventure have
+        infravision allowing them to see up to 60′ in the dark (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>). Infravision can be
+        useful in dungeon exploration, but is not as acute as normal vision.
+        Only broad shapes can be seen with infravision; details cannot be
+        perceived.</p><h2>Listening</h2><p>A common adventuring tactic is for
+        characters to press their ear up to a closed door to listen for any
+        sounds on the other side. Use common sense to judge what they might
+        hear.</p><p><strong>Check the area description:</strong> Read over the
+        description for the area players are attempting to listen into. Think
+        about what inside the room might be making sound.</p><p><strong>Quiet
+        sounds:</strong> e.g. whispering, walking, require a hear noise roll
+        (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>).</p><p><strong>Loud
+        sounds:</strong> e.g. shouting, screaming, are immediately obvious and
+        do not require a roll in order to be heard.</p><p><strong>Background
+        noise:</strong> Noisy environments might interfere with attempts to
+        listen at a door, drowning out subtle sounds.</p><h2>Searching for
+        Secret Doors &amp; Traps</h2><p>Dungeons often contain secret doors or
+        traps that require meticulous searching to discover.</p><p><strong>Check
+        the area description:</strong> Read over the description for the area
+        being explored to see if any hidden features are present. Even if there
+        are none, you should still allow characters to attempt to search,
+        tracking time as they do so.</p><p><strong>Searching:</strong> Hidden
+        features can be located either by a search roll for a 10′ × 10′ area
+        (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>) or without a roll by
+        performing the correct action. For example, looking under a rug would
+        reveal a hidden trapdoor without a roll, or pouring water over a floor
+        might reveal a hidden pit.</p><p><strong>Bypassing traps:</strong> Allow
+        characters to bypass or disable traps by various creative methods. For
+        example, characters might bridge a pit with planks, jump over a pressure
+        plate, or smash a lock to destroy a poison needle trap.</p><h2>Secret
+        Rolls</h2><p>Secretly make all rolls for listening and searching on the
+        player’s behalf, as characters do not know if the roll failed or if
+        there is nothing to be heard / found.</p><p><strong>Treasure
+        traps:</strong> Only thieves have the expertise to find and remove small
+        traps placed on items to prevent tampering or theft. The chance of
+        success is listed on the character sheet—see the <em>Player’s
+        Quick-Start</em>.</p><h2>Swimming</h2><p>All characters know how to
+        swim. When a character enters a body of water, consider the amount of
+        weight they are carrying (primarily their armour) and the depth,
+        roughness, and flow speed of the water. Based on these factors, judge
+        whether there is any risk involved.</p><p><strong>Movement
+        rate:</strong> Characters can swim at half their normal movement rate.
+        In flowing water, this is modified by the speed of the
+        current.</p><p><strong>Encumbrance:</strong> Swimming in metal armour or
+        laden with treasure (a large item or 200+ coins) is inherently risky,
+        requiring great effort simply to stay afloat.</p><p><strong>Rough
+        waters:</strong> Characters traversing rapids, waterfalls, or choppy
+        seas risk being swept underwater.</p><p><strong>Chance of
+        sinking:</strong> When a character swims in risky conditions, consider
+        requiring a Strength ability check
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.0m9NoXdGU5rYAU9J#ability-check-(1d20)]{p21}</strong></em>)
+        to avoid sinking—with frequency and penalty based on the
+        danger.</p><p><strong>Drowning:</strong> Judge how long a character can
+        hold their breath before drowning, based on the circumstances. For
+        example, a character forcefully swept underwater might only survive 5 or
+        6 rounds (about 50–60 seconds), while preparing with a deep breath might
+        double this duration.</p>
+    sort: 3700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: RBxE0ngMq8zPSoZ3
+    name: Stealth
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Both adventurers and monsters may use stealth against one another,
+        whether by hiding or sneaking up.</p><h2>Surprise</h2><p>The surprise
+        roll (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>) is the basic mechanic for
+        determining whether one side gets the drop on another. Normally, a side
+        is surprised on a roll of [1–2](chance:2) on [[/r 1d6]]. You must judge
+        when a surprise roll is applicable and when the chance of surprise is
+        increased or decreased. Consider the following
+        factors.</p><p><strong>Vigilance:</strong> Creatures actively standing
+        guard, not performing any other action, may have a reduced chance of
+        surprise. For example, you might decide that an elite orc warrior
+        alertly standing guard is only surprised on a roll of
+        [1](chance:1).</p><p><strong>Distractions:</strong> Creatures engrossed
+        in an activity (e.g. feeding, heated debate) or distracted by a noise
+        elsewhere may have an increased chance of surprise. For example, you
+        might decide that orcs boisterously playing cards are surprised on a
+        roll of [1–3](chance:1/3).</p><p><strong>Noise:</strong> A noisy
+        environment may increase the chance of surprise, as the sounds of
+        another party approaching are masked. For example, you might decide that
+        a guard patrolling beside a raging waterfall is surprised on a roll of
+        [1–3](chance:3).</p><p><strong>Combat:</strong> Creatures actively
+        engaged in a battle are likely to have an increased chance of surprise,
+        both due to being distracted and due to the noise of
+        combat.</p><h2>Secret Rolls</h2><p>Secretly make all rolls for hiding
+        and moving silently on the player’s behalf, as characters do not
+        immediately know if the attempt was successful. If such a roll fails,
+        you know that the character has been noticed. Determine enemies’ actions
+        accordingly.</p><h2>Hiding</h2><p>A common tactic is to hide behind
+        cover in order to evade detection or to surprise foes. When a character
+        wishes to hide, consider the chance of them being spotted by any passing
+        monsters, based on the extent of cover available.</p><p><strong>Complete
+        cover:</strong> A character fully concealed from view (e.g. behind a
+        wall, inside a closet) has no chance of being
+        spotted.</p><p><strong>Partial cover:</strong> Judge the chance of the
+        character being spotted based on the density of cover: for example, a
+        [1-in-6](chance:1) chance behind a long curtain or a [3-in-6](chance:3)
+        chance behind a statue.</p><p><strong>Hiding in shadows:</strong> Only
+        thieves and halflings have the skill to hide in shadows, when no other
+        cover is available. The chance of success is listed on the character
+        sheet—see the <em>Player’s
+        Quick-Start</em>.</p><p><strong>Searching:</strong> The above assumes
+        monsters casually wandering past the hiding place. If a monster is
+        actively searching, it is only a matter of time before the hiding place
+        is uncovered.</p><p><strong>Ambushes:</strong> When characters or
+        monsters leap out from hiding to attack, you might decide to increase
+        the chance of them surprising the other side (e.g. a surprise roll of
+        [1–3](chance:3), rather than the normal
+        [1–2](chance:2)).</p><h2>Sneaking</h2><p>Characters moving at their
+        exploration movement rate are attempting to move around quietly. If
+        their presence is not otherwise obvious (e.g. due to light sources or
+        noisy actions), the surprise roll covers the chance of sneaking up on
+        foes unnoticed.</p><h3>Thieves Moving Silently</h3><p>Thieves have
+        special training allowing them to attempt to move not merely quietly but
+        absolutely silently. The chance of success is listed on the character
+        sheet—see the <em>Player’s Quick-Start</em>.</p><p><strong>Effects of
+        moving silently:</strong> In circumstances where sound is the only
+        deciding factor, a character moving silently automatically gains
+        surprise. For example, an unnoticed thief emerging from hiding would
+        automatically surprise a nearby guard on a successful move silently
+        roll.</p><p><strong>Failing to move silently:</strong> A thief who fails
+        their roll to move silently is still moving quietly, thus the normal
+        surprise rules apply.</p><h3>Background Noise</h3><p><strong>Silent
+        environments:</strong> You might decide that in certain situations
+        stealth is only possible with absolute silence—normal exploration
+        movement is insufficient. For example, if a vigilant guard is standing
+        quietly listening for intruders in a silent environment, a thief’s roll
+        to move silently may be required.</p><p><strong>Noisy
+        environments:</strong> Similarly, you might decide that in certain
+        situations, stealth is easier than normal due to noise or other
+        distractions (e.g. combat). In such situations, thieves can sneak
+        unnoticed without a roll and the chance of surprise for other characters
+        might be increased. See @UUID[.#surprise]{Surprise}.</p><img
+        src="systems/ose/assets/quickstart/art/referees-29-1.webp" width="200"
+        style="float:right"><h2>Back-Stabbing</h2><p>Thieves’ back-stab ability
+        grants them a +4 bonus to attack rolls and double damage when attacking
+        an unaware opponent from behind. You must judge whether opponents are
+        aware of the thief or not. The following common circumstances indicate
+        lack of awareness.</p><p><strong>Surprise:</strong> A surprised enemy is
+        considered unaware for one round.</p><p><strong>Hiding:</strong> An
+        enemy who does not notice a hiding thief is considered unaware. See
+        @UUID[.#hiding]{Hiding}.</p><p><strong>Sneaking:</strong> An enemy whom
+        a thief successfully sneaks up on is considered unaware. See
+        @UUID[.#sneaking]{Sneaking}. This may or may not require a move silently
+        roll, depending on the circumstances. In the middle of noisy combat, a
+        move silently roll is not required, due to the background
+        noise.</p><h3>Non-Thieves</h3><p>Other characters do not have the
+        training to perform a back-stab manoeuvre. However, you may wish to
+        grant a smaller +2 attack roll bonus to attacks from behind (with no
+        increased damage).</p>
+    sort: 3800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: gCorHh4E5HVR158i
+    name: Social Interaction
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <img src="systems/ose/assets/quickstart/art/referees-30-1.webp"
+        style="float:right" width="200"><p>Discussion, negotiation,
+        intimidation, and deceit can be as important as swinging a sword or
+        casting a spell. The imagined world is richer when non-player characters
+        (NPCs) and monsters alike have believable personalities and
+        motivations.</p><h2>Languages</h2><p>Consider the language used for
+        communication. If two parties have no shared language, communication may
+        be difficult. When a character is communicating with creatures in a
+        language other characters do not understand, the referee may conduct the
+        conversation in private with the player. They can then choose to relay
+        what was discussed to the other players.</p><h2>Social
+        Transactions</h2><p>Every social interaction is essentially
+        transactional. When portraying NPCs and monsters, ask yourself: what do
+        they want and what can they offer? A simple innkeeper might offer
+        rumours in exchange for kindness. A wicked king might offer safe passage
+        in exchange for undertaking a dangerous quest. An orc with broken morale
+        might offer knowledge of a secret door in exchange for a promise to
+        spare their life.</p><h2>What Do NPCs Know?</h2><p>Descriptions of NPCs
+        and monsters in an adventure may include notes on specific knowledge
+        they have. However, players are likely to ask all sorts of questions
+        that aren’t covered by these notes. In such cases, consider the NPC’s or
+        monster’s situation, living arrangements, intelligence, and role within
+        any relevant organisations and make a judgement call on what they might
+        feasibly know. Feel free to improvise!</p><h2>Reaction Rolls</h2><p>The
+        reaction roll (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>) is a powerful tool for determining
+        an NPC’s or monster’s opinion of player characters.</p><p><strong>When
+        to roll:</strong> If the adventure text describes an NPC’s or monster’s
+        behaviour, use that as a baseline. Otherwise, a reaction roll can be
+        used to determine it.</p><p><strong>Initial mien:</strong> An initial
+        reaction roll when players first encounter an NPC or monster can be used
+        to determine the difficulty of social navigation—are they hostile,
+        indifferent, or friendly?</p><p><strong>Additional reaction
+        rolls:</strong> If it’s unclear how an NPC or monster might react to a
+        situation presented by the players, make an additional reaction roll and
+        interpret the results based on the
+        circumstance.</p><p><strong>Interpreting reaction rolls:</strong> Use
+        common sense and your knowledge of the NPC or monster when interpreting
+        reaction rolls. An unfavourable reaction roll with an innkeeper is
+        unlikely to result in them attacking, while a favourable reaction roll
+        with a brutish ogre is unlikely to result in gifts and warm
+        embraces.</p><h2>Handling Persuasion</h2><p>A core aspect of social
+        interaction is one side trying to persuade another. For example, players
+        might try to persuade an NPC to help them, or a monster might try to
+        persuade adventurers that its 10 minions are just around the
+        corner.</p><p><strong>Players persuading:</strong> When a player tries
+        to persuade a monster or NPC, ask the player what approach they’re
+        using. Consider the effectiveness of their proposal and make a ruling.
+        See below for guidance on handling common types of persuasion. In cases
+        of uncertainty, a reaction roll or the character’s Charisma score can be
+        used as a deciding factor.</p><p><strong>Monsters persuading:</strong>
+        When a monster or NPC tries to persuade players, the players are free to
+        decide whether to accept the deal. In cases where someone is trying to
+        deceive the players, try to give a hint that not all is as it seems,
+        especially to characters with high Intelligence or Wisdom
+        scores.</p><h3>Common Types of Persuasion</h3><p>The guidelines below
+        provide advice for handling some of the most common types of persuasion
+        that arise during adventures.</p><p><strong>Bargaining:</strong> A
+        reaction roll might be used to determine how likely an NPC or monster is
+        to accept a bargain. An NPC will rarely accept an unfavourable offer,
+        regardless of their attitude.</p><p><strong>Deception:</strong> An NPC’s
+        Wisdom or Intelligence score can be used as a guide to their gullibility
+        or ignorance. (For characters without a listed ability score, assign a
+        suitable score or roll on [[/r 3d6]].) NPCs will generally be wary of
+        offers too good to be true. Also consider an NPC’s character or
+        profession: a thief is likely skilled at deception; a jeweller is likely
+        adept at spotting forgeries.</p><p><strong>Intimidation:</strong> In
+        this case, an NPC’s health and safety are being bargained. Consider the
+        relative strength of the two parties, environmental factors, character
+        class, and proximity to “backup”. Optionally, a morale check might be
+        used (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.OGauw3gCktoeDbgv]{Combat}
+        in the <em>Player’s Quick-Start</em>) to determine an NPC’s
+        susceptibility to intimidation.</p><h2>Retainers</h2><p>Retainers are
+        NPCs hired to accompany characters on adventures. Players might
+        encounter potential retainers during an adventure (e.g.
+        @UUID[Actor.n058WmCqLyw7pFI0]{Bubbo} the gnome in dungeon Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.rbYsSL4mOivNIJv1]{10})
+        or in town between delves. Remember that retainers are not “extra
+        characters” for players to manipulate—they are referee-controlled
+        characters with their own desires, fears, and
+        motivations.</p><p><strong>Townsfolk:</strong> These are NPCs hired for
+        a specific job (e.g. torch bearers, porters) who are not expected to
+        participate in combat. Player characters compensate hired townsfolk with
+        an agreed daily rate (typically 1gp per
+        day).</p><p><strong>Adventurers:</strong> NPCs with an adventurer
+        character class (e.g. fighters, magic-users) may be hired to accompany
+        characters on adventures, including full participation in combat. Along
+        with a daily wage (typically at least 1gp per day), hired adventurers
+        expect to receive an equal portion of accrued
+        treasure.</p><p><strong>Loyalty:</strong> Retainers will not agree to
+        obviously harmful actions and may object to unnecessary danger. They may
+        leave a PC’s employ if injured or mistreated—judge the chance of this
+        based on the circumstances (for example, a [1-in-6](chance:1) chance per
+        instance of mistreatment).</p>
+    sort: 3900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: fTP4ZFgcyvWEkXqz
+    name: Combat
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>When running a combat encounter, familiarise yourself with the
+        environment in which the battle takes place and the fighting
+        capabilities of the monsters, and use that knowledge to narrate the
+        action of combat.</p><p><strong>Traits:</strong> Read over the monsters’
+        stat blocks. Are there any special abilities they would use? Would they
+        face characters head on, or try to ambush them? Do they prefer brawling
+        in melee, or attacking from a safe
+        distance?</p><p><strong>Location:</strong> Consider the combat arena. A
+        fight in an open field could play out very differently than a battle on
+        a rickety bridge over a rushing river.</p><p><strong>Strategy:</strong>
+        Consider the intelligence of the monsters. For example, unintelligent
+        creatures may blindly attack whoever is closest, while intelligent
+        creatures may know to target a magic-user to disrupt their
+        spells.</p><h2>Positioning</h2><p>Over the course of any combat
+        encounter, you will need to track the positions of the combatants. Some
+        actions are only possible in certain
+        positions.</p><p><strong>Restating:</strong> At the start of each combat
+        round, quickly restate where each combatant is located and any other
+        important features to keep the image fresh in the players’
+        minds.</p><p><strong>Maps:</strong> It can sometimes be useful to draw a
+        quick sketch of a combat arena, using dice or marks to indicate the
+        placement of each combatant.</p><p><strong>Spacing:</strong> Consider
+        the dimensions of the combat area. For example, in a 10′-wide hallway,
+        only two or three characters could attack side by
+        side.</p><p><strong>Attacks from 2nd rank:</strong> You may rule that
+        characters with long weapons (e.g. spears, pole arms) can attack from
+        behind allies in melee. Likewise, you may rule that characters can make
+        missile attacks over the heads of shorter allies.</p><h2>Describing
+        Attacks</h2><p>An integral part of running a combat encounter is
+        narrating the characters’ attacks to elevate combat from a series of
+        [[/r 1d20]]{d20} rolls to an exciting battle. Consider the following
+        factors.</p><p><strong>What is an attack roll?:</strong> The combat
+        rules are abstract. During a 10-second combat round, combatants make a
+        series of multiple feints, dodges, and parries. An attack roll
+        represents the chance that one of these manoeuvres breaks through the
+        opponent’s defences to land a damaging blow.</p><p><strong>Roll damage
+        then describe:</strong> Describe the effects of an attack after making
+        the damage roll. It can be disappointing to describe a dramatic,
+        devastating attack only for it to inflict minimal damage after the dice
+        are rolled.</p><p><strong>Use the environment:</strong> If the area in
+        which the characters are fighting has any notable features (e.g.
+        furniture, statuary, pits, elevation) consider including them in your
+        descriptions. A good hit could slice through a tapestry, knock over a
+        pedestal, or send an opponent smashing through a
+        table.</p><p><strong>Don’t overdo it:</strong> Don’t feel like you need
+        to give every attack an elaborate description. Sometimes it’s enough to
+        say, “The orc swings his sword, you take 4 damage.” Too much could end
+        up slowing down the game.</p><h2>Extra Attack Effects (Optional
+        Rule)</h2><img
+        src="systems/ose/assets/quickstart/art/referees-33-1.webp"
+        style="float:right" width="200"><p>To heighten the chaos and excitement
+        of combat, you might decide that on a natural attack roll of 1 or 20, an
+        extra effect is achieved. A natural 20 could mean the attacker managed
+        to knock over their opponent, or inversely, a roll of 1 could mean they
+        dropped their weapon. The effects can vary each time, as long as the
+        rule is consistently applied.</p><h2>Ad Hoc Combat Manoeuvres</h2><p>In
+        some situations, a player may wish to attempt a combat action that isn’t
+        covered by the rules, like swinging on a chandelier or pushing an enemy
+        into a pit. You will need to make a ruling in the moment, judging
+        whether such an action can be attempted, and if so, how effective it
+        might be (see @UUID[.0m9NoXdGU5rYAU9J]{Making Rulings}). Below are
+        guidelines for handling some of these specialised combat
+        actions.</p><p><strong>Forced movement:</strong> When a character wants
+        to forcibly move an enemy (e.g. pushing, tripping), consider applying a
+        –4 penalty to the attack roll. Instead of suffering damage on a
+        successful attack, the defender must [save versus
+        paralysis](save:paralysis) or be moved.</p><p><strong>Attacking specific
+        body parts:</strong> The standard attack roll factors in combatants
+        attempting to strike vital areas, so attackers need not state which body
+        parts they are targeting. In cases where an enemy has a specific weak
+        point or special body part a character could target (e.g. tentacles that
+        grab characters), you might decide to assign a separate Armour Class and
+        hit point pool for that location. If reduced to 0hp, the body part is
+        disabled.</p><p><strong>Positional advantages:</strong> When a character
+        has a positional advantage in combat (e.g. attacking a prone enemy,
+        leaping from higher ground), consider applying a +2 bonus to the attack
+        roll.</p><h2>Morale</h2><p>Not all monsters will mindlessly fight to the
+        death. Consider the intelligence level and motivations of the monsters
+        to judge when to make a morale check (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.OGauw3gCktoeDbgv]{Combat}
+        in the <em>Player’s Quick-Start</em>).</p><p><strong>General
+        advice:</strong> In cases where you aren’t sure when monsters might
+        surrender or flee, make a morale check after the monsters suffer their
+        first loss in battle, and again when half of their number have been
+        incapacitated.</p><p><strong>Unintelligent creatures:</strong> e.g.
+        mundane animals, are usually motivated by survival instincts. Typically
+        they should check morale as soon as they start losing a
+        fight.</p><p><strong>Intelligent creatures:</strong> May have more
+        complicated motivations for fighting. Fanatical cultists may be willing
+        to fight to the death for their cause, while bandits seeking easy money
+        would likely flee if seriously endangered in
+        combat.</p><p><strong>Leaders:</strong> If a group of monsters has a
+        clear leader, consider making a morale check if the leader is
+        incapacitated.</p><p><strong>Modifiers:</strong> In special situations
+        when one side has a clear advantage or disadvantage, consider applying a
+        bonus or penalty to a monster’s morale score. Anywhere from –2 to +2 is
+        recommended.</p>
+    sort: 4000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: IZNoOCPvlT2LWtzn
+    name: Example of Play
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><em>Mica and her friends are playing The Mud Shrines of Lorgg. Mica
+        is the referee. Matt is playing @UUID[Actor.RI5Mu87axoCcC70Z]{Zorra} the
+        thief. Jordan is playing @UUID[Actor.r586xGb5YcbgGqCa]{Varus} the
+        cleric. Avery is playing @UUID[Actor.kAOpEbsMLInZzQCA]{Dragonfly} the
+        elf. The players are in Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.kUZLe7Ge98OAT8oz]{5},
+        where they were in combat with the mud-covered
+        @UUID[Actor.SBhsedDcrJ2ss9Dl]{ape skeletons}. Varus has just used his
+        Turn Undead ability to repel the monsters, causing them to flee in
+        terror to the south (to Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.PLahk8N26M35XqiM]{3}).
+        This example shows how Mica uses the game’s procedures and adjudicates
+        player actions to determine what happens next.</em></p><h2>The Next
+        Turn</h2><p>Following the combat, a turn has passed. Mica records this
+        on her notepad, checking that the party’s light source (Zorra’s lantern)
+        is not running out. The next dungeon exploration turn begins (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.spbWVAiEjoCzLhvb]{Exploring
+        Dungeons} in the <em>Player’s Quick-Start</em>). Mica rolls for
+        wandering monsters; she rolls a 1 on a d6, indicating that a random
+        encounter has occurred. She consults the
+        @UUID[RollTable.nQIFz1MHvXQWQnvj]{Wandering Monsters} table
+        (<em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.ngl2EZNeb4aAR7ki]{p8}</strong></em>)
+        and rolls another 1: “1d6+1 @UUID[Actor.90ySZnq31EUDRQQn]{gullygug
+        warriors} with clubs searching for threats to their baths (Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wEouAkHVnsW3ghNH]{9}).”
+        She rolls to determine how many gullygug warriors are approaching: 5.
+        Mica now follows the encounter sequence (see
+        @UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}
+        in the <em>Player’s Quick-Start</em>). First, she checks for surprise
+        for both parties by rolling a [[/r 1d6]]{d6}: rolling a 1 for the
+        gullygugs and a 5 for the PCs. The gullygugs are surprised but the PCs
+        aren’t. Next, Mica determines the gullygugs’ starting position by
+        rolling [[/r 2d6*10]]{2d6 × 10}′; she rolls a 7 indicating that the
+        gullygugs start 70′ away. She thinks about these results and decides
+        that the gullygugs are audibly approaching the PCs from an adjacent
+        chamber, Area
+        @UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.mhZOdGDtVHYbx5Y0]{6}.</p><h2>The
+        Encounter</h2><p><strong>Mica (Referee):</strong> Okay, so the strange
+        mud creatures just went running towards the south leaving behind a thick
+        trail of muddy footprints. All is quiet for a moment. Then suddenly, you
+        all hear sounds from the north: slappy, wet footfalls, and a kind of
+        low-volume amphibian chattering—like a frog if a frog could talk. You
+        hear something fiddling with the door at the end of the passage to the
+        north. What do you do?</p><p><strong>Avery (Dragonfly):</strong> Uh-oh.
+        How many creatures do we hear?</p><p><strong>Mica (Referee):</strong>
+        You probably can’t tell exactly. More than two.</p><p><strong>Matt
+        (Zorra):</strong> Should we set up an ambush?</p><p><strong>Jordan
+        (Varus):</strong> What if the creatures are nice? Maybe we should try to
+        talk to them!</p><p><strong>Matt (Zorra):</strong> In a dungeon? No way.
+        I bet these are going to be more scary mud things.</p><p><strong>Jordan
+        (Varus):</strong> I don’t know! Anything’s possible.</p><p><strong>Avery
+        (Dragonfly):</strong> I don’t think we should try to ambush them. We
+        don’t even know what’s coming! It could be really
+        scary.</p><p><strong>Mica (Referee):</strong> I’ll point out that you
+        don’t actually have time to have this conversation. The door is starting
+        to open. What do you do?</p><p><strong>Avery (Dragonfly):</strong> Let’s
+        just hide in the mud!</p><p><strong>Jordan (Varus):</strong>
+        Yeah!</p><p><strong>Matt (Zorra):</strong> What? Gross! Fine, let’s hide
+        in the mud.</p><p><strong>Mica (Referee):</strong> Okay, well let’s
+        see—there’s not a specific game rule for hiding in a mud pool (ha), but
+        I’d say you’d have a good 4-in-6 chance of avoiding detection. But
+        you’ll need to scramble into position really quickly, which makes the
+        plan more difficult. Plus Varus and Dragonfly are both wearing heavy
+        metal armour—they’re not exactly very nimble. On the other hand, the mud
+        is soft enough that you can sink into it easily. On balance, I’ll say
+        this plan has a 3-in-6 chance of succeeding. Jordan, do you want to roll
+        a d6?</p><p><strong>Jordan agrees and rolls a 5:</strong> a
+        failure.</p><p><strong>Jordan (Varus):</strong> No! We messed
+        up!</p><p><strong>Matt (Zorra):</strong> Hey what about me? I have thief
+        skills, not like these other clods. Can I hide in the shadows
+        instead?</p><p><strong>Mica (Referee):</strong> That’s fair. Matt, once
+        you see the mud-hiding plan isn’t going to work, you can try to dive
+        into the shadows in the corner of the room. Your Hide in Shadows is only
+        10%, so it’s going to be tough. <em>Thief skills are often rolled by the
+        referee so that the outcomes are not immediately obvious. Mica rolls a
+        d100 and miraculously gets an 08—a success. She decides it’s more
+        interesting to let Matt know that he succeeded.</em></p><p><strong>Mica
+        (Referee):</strong> Okay, wow. Yeah Zorra you actually manage to quickly
+        get in position in a dark corner. You’re hidden.</p><p><strong>Matt
+        (Zorra):</strong> Yes! Thief power! <em>Mica needs to determine the
+        gullygugs’ reaction to the PCs as they enter the room. She knows that
+        they’re “searching for threats to their baths”, but doesn’t think they’d
+        immediately classify two muddy people as a threat. Deciding to use a
+        reaction roll, she rolls 2d6 and consults the</em>
+        <em>@UUID[RollTable.vDbZ47Pmq3WK6rEh]{Monster Reaction Roll}</em>
+        <em>table (see</em>
+        <em>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.x4qC3czOEpUtizPr]{Encounters}</em>
+        <em>in the Player’s Quick-Start). She rolls an 11 indicating that
+        gullygugs are “indifferent and may negotiate”.</em></p><p><strong>Mica
+        (Referee):</strong> Alright so the other two of you are kind of
+        awkwardly half sunken into the warm mud pool. It’s a big mess. Suddenly
+        you see these 5 green, warty frog people coming down the hall from the
+        north. They stop and notice you, about 30′ away, and they start pointing
+        and giggling a bit. They’re holding clubs but they don’t seem overtly
+        hostile, more like amused at you rolling around in the
+        mud.</p><p><strong>Jordan (Varus):</strong>
+        Humiliating.</p><p><strong>Avery (Dragonfly):</strong> These frogs don’t
+        seem so bad. Maybe I’ll try to negotiate. I stand up and wipe some mud
+        off my face. “Greetings esteemed frogs, we mean you no
+        harm”.</p><p><strong>Mica (Referee):</strong> The frog people look at
+        each other a bit confused. One of them steps forward and speaks with
+        this low, croaking voice: “Are you looking for the baths? This is not
+        the baths. We can escort you there… for a fee of course… 5gp per person.
+        Ribbit!”</p><p><strong>Matt (Zorra):</strong> Baths? There’s a bathhouse
+        in this dungeon? I don’t want to pay these frogs
+        though.</p><p><strong>Jordan (Varus):</strong> Me
+        neither.</p><p><strong>Avery (Dragonfly):</strong> I do a little bow.
+        “Such generosity, great frogs! We must decline however. We aren’t
+        looking for the baths”.</p><p><strong>Mica (Referee):</strong> The frogs
+        furrow their brows. “Trespassers then?” They tighten their grips on
+        their weapons a bit.</p><p><strong>Jordan (Varus):</strong> Never mind.
+        Tell them we’re looking for the baths!</p><p><strong>Matt
+        (Zorra):</strong> No way! Let’s just kill these guys! I’m still hidden
+        in the shadows, right? I want to sneak behind them to get ready for a
+        back-stab.</p><p><strong>Avery (Dragonfly):</strong> Wow I don’t know
+        what to do.</p><p><strong>Jordan (Varus):</strong> Just pay
+        them!</p><p><strong>Mica (Referee):</strong> The frog people start to
+        inch closer. You have to decide quickly or they may attack. What do you
+        do?</p>
+    sort: 4100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: euQCwJ3ynFQvg86W
+    name: 'Part 4: The Plains of Gnaron'
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p>The <em>Quick-Start</em> adventure is located in a land called the
+        Plains of Gnaron. Read on for more details on this region and further
+        adventures you can run there.</p>
+    sort: 4200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: yfRI2LQ1FmGoFPw2
+    name: History
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>The Undermoon Empire</h2><p>Many centuries ago, Gnaron was ruled by
+        the Undermoon Empire, a subterranean culture of tyrannical elven
+        necromancers who subjugated all other peoples of Gnaron. Eventually, the
+        dwarves of Minitol rebelled, sparking a centuries-long war that ending
+        in the decimation of the Undermoon Empire. The remaining elven peoples
+        were fractured: dissenters retreated to isolated treetop villages in the
+        Forest of Gong, while Undermoon loyalists retreated deeper
+        underground.</p><h2>Beast Cults and the Prismic
+        Imperium</h2><p>Following the fall of the Undermoon Empire, Gnaron was
+        annexed by the Prismic Imperium—a human empire founded in the city of
+        Sracka, far off to the west. This time also saw the rise of a profusion
+        of evil beast cults, worshipping twisted animal deities and striving for
+        the corruption and collapse of civilisation.</p><h2>The Viridian
+        League</h2><p>The beast cults prospered until the foundation of the
+        Viridian League—a secret order of hunters and rangers—who pushed back
+        against the cults and eventually stamped them out. Ruins of beast cult
+        temples still litter Gnaron.</p><h2>Present Day</h2><p>Centuries have
+        passed, the Prismic Imperium is in decline, and much of the influence it
+        once held in the Plains of Gnaron is lost. The settlements peppered
+        across the plains are pinpricks of civilisation in a chaotic,
+        monster-infested wilderness. Many former dynasties have come and gone,
+        leaving behind only ruins and forgotten treasures.</p>
+    sort: 4300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: vOihgajEZ86tc3nd
+    name: Gazetteer
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><img src="systems/ose/assets/quickstart/art/plains-of-gnaron.webp"
+        alt="The Plains of
+        Gnaron"></p><h2>Settlements</h2><p><strong>Elyeth:</strong> An ancient
+        town of crumbling towers and libraries, ruled by the Confederate Yagk
+        and his order of truth-saying court
+        wizards.</p><p><strong>Feremhaal:</strong> A dwarven city famous for its
+        architecture and statuary. Its crown jewel is the giant statue of the
+        goddess Kaast, carved into the
+        mountainside.</p><p><strong>Grame:</strong> An austere human town of
+        rugged hunters and mountain folk eking out a living from the land. Grame
+        is the last safe stopping point on the journey north through the
+        accursed Cliffs of Madness.</p><p><strong>Heg:</strong> An isolated town
+        dominated by the cult of Vardilli, “the Spinning God”, worshipped with
+        glee and abandon.</p><p><strong>Micmar:</strong> A port city of bustling
+        markets, outlandish wares, and faces from a thousand nations. Home to
+        numerous squabbling merchant houses and their opulent
+        palaces.</p><p><strong>Minitol:</strong> A dwarven fortress city hewn
+        into the mountains of the far north. Its people are famed for their
+        harsh and convoluted legal code—“the Rules of Excavation”—by which they
+        live. Transgressors are condemned to penal servitude in the
+        mines.</p><p><strong>Reek:</strong> A squalid town of ill repute on the
+        borders of the Red Marsh, haven of gamblers, thieves, adventurers, and
+        brigands.</p><p><strong>Zingra:</strong> A walled town famed for its
+        many shrines and temples, including the Seven Singing Shrines—a ring of
+        standing stones on a plateau at the town centre. The people and places
+        of Zingra are described in detail in the <em>Rise of the Undermoon</em>
+        adventure module (see@UUID[.snJAjdEcnygG3HHz]{Further Adventures}
+        ).</p><h2>Places</h2><p><strong>The Cliffs of Madness:</strong> A
+        deadly, zigzagging mountain pass of sheer cliffs which cleaves the
+        northern mountain ranges in half. The Cliffs are ravaged by rock slides
+        and howling storms—rumoured to be the work of the wicked Giant King and
+        his minions living in the mountain peaks.</p><p><strong>The Crawback
+        Hills:</strong> A range of barren, ragged hills, said to be inhabited by
+        undead. Rumours tell that strange fires burn in the hills at
+        night.</p><p><strong>The Dwarrowpeaks:</strong> Towering snowcapped
+        peaks teeming with ice-dwelling monsters. Tales among the dwarves of
+        Minitol speak of a lost city of fabulous treasures and living machines
+        somewhere deep in the Dwarrowpeaks.</p><p><strong>Fnorm Forest:</strong>
+        A tangled expanse of forest rife with weird magic and strewn with ruined
+        temples dedicated to beast gods in ancient times.</p><p><strong>The
+        Forest of Gong:</strong> A vast, shadowed wood home to magical beasts
+        and wild elves. The forest is fiercely protected by its elven
+        inhabitants, earning it the epithet “the Forbidden
+        Forest”.</p><p><strong>The Forthills:</strong> A highland of grassy
+        hills and downs warded by a clan of dwarven shepherds. All who set foot
+        on the hills come under the legal purview of Minitol.</p><p><strong>The
+        Glaarm Mountains:</strong> Weathered mountains honeycombed with ancient
+        mines and ancestral dwarven fortifications.</p><p><strong>Lake
+        Sendak:</strong> A dark, mist-covered lake with a broad, ruin-dotted
+        isle—Kfranda’s Meet—at its centre. It is said that on moonlit nights,
+        the ruined keep can be seen restored in phantasmal glory, and that the
+        ghosts of long-dead soldiers roam abroad.</p><p><strong>The Moonhold
+        Hills:</strong> Lofty, windswept hills dotted with ancient elven ruins
+        from the age of the Undermoon Empire.</p><p><strong>The Orichalc
+        Sea:</strong> Calm, clear waters that bring warm summers and rainy
+        winters. Further east, the sea is festooned with a multitude of island
+        nations and vibrant trade ports.</p><p><strong>The Rainbow
+        Wastes:</strong> A blasted wasteland wracked by magical energies. Dotted
+        with giant clusters of prismatic crystal and haunted by extra-planar
+        creatures and magical monstrosities.</p><p><strong>The Realm of Rotting
+        Temples:</strong> Uninhabited ancient domain of the Slyssthra (evil
+        serpent people), now sunk into swamps and ruin following a divine
+        cataclysm.</p><p><strong>The Red Marsh:</strong> A coastal wetland named
+        for its vivid red grass. The Red Marsh is home to tribes of lizardfolk
+        and gullygugs who make burrows in its murky
+        fens.</p><p><strong>Slimepits of Jaarg:</strong> A landscape of craggy
+        yellow stone flooded with steaming pools of corrosive slime. Home to
+        gelatinous creatures and giant fungi. Its namesake is the seven-headed
+        snail god Jaarg, who is said to dwell within the pits.</p><img
+        src="systems/ose/assets/quickstart/art/referees-38-1.webp"><p>Plains of
+        Gnaron Regional Map</p><img
+        src="systems/ose/assets/quickstart/art/referees-39-1.webp">
+    sort: 4400000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: mlgRd6tI7CPenRLC
+    name: Denizens
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><strong>Dragons:</strong> A proud, ancient race of gigantic,
+        carnivorous, winged reptiles. A particularly vicious red dragon known as
+        Pyrophlox the Incinerator terrorised Zingra until he was slain twenty
+        years ago.</p><p><strong>Dwarves:</strong> Hail from either Minitol or
+        Feremhaal. The dwarves of Minitol are severe and militant, preferring to
+        remain in their mountain fastness, while those of Feremhaal are learned
+        and serene, welcoming trade and cultural exchange with other
+        peoples.</p><p><strong>Elves:</strong> A reclusive and secretive people
+        who once dominated the Plains of Gnaron. In the present day, elves dwell
+        in isolated communities in the Forest of Gong, seldom trusted by other
+        people due to the sinister reputation of the Undermoon
+        Empire.</p><p><strong>Gnomes:</strong> A curious, diminutive people who
+        dwell in underground villages beneath Fnorm Forest, obscured by tricksy
+        traps and illusions. They are cousins of the dwarves and are on friendly
+        terms with them.</p><p><strong>Gullygugs:</strong> Tribal, frog-like
+        humanoids who dwell in the Red Marsh and other damp, dark places in the
+        surrounding wilderness.</p><p><strong>Halflings:</strong> A meek and
+        homely folk who generally remain in their small villages scattered
+        across the hilly plains. Halflings who leave their home village (or even
+        worse, become adventurers) are seen as oddities by others of their
+        kindred.</p><p><strong>Humans:</strong> Humans from all over the
+        Imperium, with all the variety that we know, can be found in Gnaron, but
+        those native to the region are olive-skinned with dark
+        hair.</p><p><strong>Lizardfolk:</strong> Semi-intelligent, aquatic,
+        lizard-headed humanoids who dwell in the Red Marsh and around the rivers
+        and coastlines of Gnaron. Worship reptilian gods of murky swamps and
+        dank caves.</p><p><strong>Orcs:</strong> Sworn enemies of
+        humankind—carnivorous, pig-like beast-men created centuries ago as the
+        servitors of an evil sorcerer. Following their creator’s defeat, orcs
+        formed into small raiding warbands that now roam the wilds of
+        Gnaron.</p><p><strong>Phaunts:</strong> Woolly, horse-sized pachyderms
+        with long trunks, curving tusks, and stubby fingers. Beloved pack
+        animals of the folk of Zingra.</p><p><strong>Undead:</strong> Unnatural
+        creatures formed from the remains of the dead. Mindless undead (e.g.
+        skeletons, zombies) are created by evil magic, while intelligent undead
+        (e.g. ghouls, wights) are formed when a soul lingers on after death.</p>
+    sort: 4500000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 75WV8VzfU3TH6yCS
+    name: Factions
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><strong>The Prismic Imperium:</strong> Distantly rules Gnaron from
+        the far-off capital city Sracka. Imperial soldiers, recognised by their
+        prism-topped helms, maintain law and order. The Order of Prismists,
+        wizardly masters of light and illusion, advises the
+        Emperor.</p><p><strong>The Viridian League:</strong> An order of hunters
+        and rangers who patrol the wilderness, historical foes of the beast
+        cults that plagued Gnaron. Their insignia is a stag’s head with ivy
+        woven into the antlers.</p><p><strong>The Orichalc Alliance:</strong> A
+        mercantile coalition of coastal towns and cities formed to control trade
+        along the Orichalc Sea. Its capital is Micmar.</p><p><strong>The
+        Thieves’ Guild:</strong> A secret organisation of criminal gangs.
+        Governments and businesses pay to keep the Guild’s activities pointed at
+        their enemies. On paper, the Guild does not exist, but it is known to
+        the criminal underworld by its symbol: three horizontal lines.</p>
+    sort: 4600000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: lpgcw6Ixq0C8wymC
+    name: Religion
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The people of Gnaron are determinedly polytheistic. Common folk
+        propitiate a multitude of deities, depending on their needs, and every
+        town and village has its own idiosyncratic cults. Some of the most
+        significant deities in the Fnorm Forest region are discussed
+        here.</p><p><strong>Assedh, the Rich God:</strong> God of gold and
+        precious metals, patron deity of bankers, miners, and treasure-seekers.
+        Assedh favours individuals with the strength and cunning to claim the
+        hidden treasures of the earth. Worship of Assedh is common among dwarves
+        and adventurers.</p><p><strong>Austerus, the Shining One:</strong> Deity
+        of redemption and holy light, formerly the fiendish deity of searing
+        radiance. A recently formed religion that strives to convert the
+        Imperium to the worship of their god over all others. Cults of Austerus
+        seek to construct a gold-clad pyramid-temple in every settlement in the
+        known world.</p><p><strong>Beast gods:</strong> Cults of Kezek the
+        Lizard God, Lorgg the Ape God, and many other deities of Chaos
+        proliferated in the depths of Fnorm Forest in ancient times. They were
+        vanquished by the Viridian League centuries ago, but recent rumours
+        speak of a mysterious resurgence of Kezek’s cult among the lizardfolk of
+        the forest.</p><p><strong>The Black Alderman, the Smiling God:</strong>
+        Grimacing god of skulls, dentistry, and organ dirges. Cults of the Black
+        Alderman seek out the skulls of rare monsters and influential figures to
+        preserve in their temples. A large temple to the Black Alderman is found
+        in Zingra, allied with the phauntherds who ward the
+        town.</p><p><strong>Klath-Karnath, the Lady of Troubles:</strong>
+        Goddess of insane danger, perils, and risk. Cults of Klath-Karnath seek
+        to strengthen themselves by facing adversity. Their goddess goads them
+        to seek out the most dangerous dungeons and strip them of their
+        treasures. Worship of Klath-Karnath is common among
+        adventurers.</p><p><strong>Lyssith, the Fleshless:</strong> Goddess of
+        anatomy and funerary rites. Revered by the ancient Undermoon elves. A
+        temple dedicated to Lyssith features in the <em>Rise of the
+        Undermoon</em> adventure module (see
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wmiTnSiEQMmSVXoj#further-adventures]{p42}</strong></em>).</p><p><strong>Moumb,
+        the Hidden Lord:</strong> God of the weird deeps of the Underworld,
+        where the logic of the surface world recedes. Cults of Moumb seek to
+        found subterranean temples and unearth the secrets of the Underworld.
+        Worship of Moumb is common among adventurers.</p><p><strong>Ooyxblix,
+        the Faceless One:</strong> Demon deity of slimes, oozes, and
+        dissolution. Though the Faceless One is seldom worshipped by mortal
+        folk, a cult dedicated to Ooyxblix once established its lair in Fnorm
+        Forest. The ruins of this site are detailed in <em>The Incandescent
+        Grottoes</em> adventure module (see
+        <em><strong>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.wmiTnSiEQMmSVXoj#further-adventures]{p42}</strong></em>).</p><p><strong>Yespheria,
+        the Quintessent:</strong> Goddess of serenity and perfect spheres. A
+        once-widespread mystery cult, now only prevalent in the town of Elyeth,
+        where orb-meditation gardens are commonplace.</p><div
+        class="ose-notice"><h2>Further Information</h2><p>Some of the deities
+        and religions mentioned here are discussed in more detail in various
+        official <em><strong>Old-School Essentials</strong></em> supplements,
+        along with unique new spells accessible to their clerics.</p><p><a
+        href="https://foundryvtt.com/packages/ose-carcasscrawler4">Carcass
+        Crawler issue #4</a>: Details Austerus, the Black Alderman,
+        Klath-Karnath, and Moumb.</p><p><a
+        href="https://foundryvtt.com/packages/ose-carcasscrawler6">Carcass
+        Crawler issue #6</a>: Details Assedh, along with two additional dwarven
+        deities: Barg and Ghredga.</p><p><strong>Demonic Grimoire:</strong>
+        Details Ooyxblix, along with 7 other demon lords, dozens of demonic
+        minions, rules for bargaining with demons, and much more.</p></div>
+    sort: 4700000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: GVoNLY2X7BZFzIGA
+    name: Common Names
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Use these lists to quickly inspire names of characters players meet
+        in Gnaron. [[/r
+        1d8]]</p><p><strong>@UUID[RollTable.6UZrqVzINZiuzbkS]{Dwarves}:
+        1.</strong> Bagrum, <strong>2.</strong> Dorulf, <strong>3.</strong>
+        Farga, <strong>4.</strong> Ingish, <strong>5.</strong> Lokk,
+        <strong>6.</strong> Magnar, <strong>7.</strong> Torbek,
+        <strong>8.</strong>
+        Zarbaz.</p><p><strong>@UUID[RollTable.7eB0nrrh792PjstL]{Elves}:
+        1.</strong> Alanar, <strong>2.</strong> Celadon, <strong>3.</strong>
+        Eltar, <strong>4.</strong> Glyndor, <strong>5.</strong> Illyrion,
+        <strong>6.</strong> Minaro, <strong>7.</strong> Tharador,
+        <strong>8.</strong>
+        Uriel.</p><p><strong>@UUID[RollTable.uRqjaCUOEQn3mS5u]{Gnomes}:
+        1.</strong> Blimbold, <strong>2.</strong> Flimwizzle,
+        <strong>3.</strong> Fob, <strong>4.</strong> Grumbl, <strong>5.</strong>
+        Hergl, <strong>6.</strong> Mordrigg, <strong>7.</strong> Trogmir,
+        <strong>8.</strong>
+        Shagrolf.</p><p><strong>@UUID[RollTable.EmEhlfJ1VtaIZy0E]{Halflings}:
+        1.</strong> Bartle, <strong>2.</strong> Brandy, <strong>3.</strong>
+        Fizzo, <strong>4.</strong> Gobber, <strong>5.</strong> Jingo,
+        <strong>6.</strong> Nelwin, <strong>7.</strong> Quink,
+        <strong>8.</strong>
+        Twilly.</p><p><strong>@UUID[RollTable.4UpsVmo1IeaXmEP8]{Humans}:
+        1.</strong> Arkon, <strong>2.</strong> Baradus, <strong>3.</strong>
+        Ceres, <strong>4.</strong> Drogan, <strong>5.</strong> Fiora,
+        <strong>6.</strong> Jano, <strong>7.</strong> Udara, <strong>8.</strong>
+        Zarion.</p><p><strong>@UUID[RollTable.P887WCaEFHCAn5IV]{Orcs}:
+        1.</strong> Brommz, <strong>2.</strong> Gadrak, <strong>3.</strong>
+        Krargz, <strong>4.</strong> Lobor, <strong>5.</strong> Oglurk,
+        <strong>6.</strong> Snerg, <strong>7.</strong> Thnarr,
+        <strong>8.</strong> Vraga.</p>
+    sort: 4800000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: d6OaXDm2BlRoBMCG
+    name: Notable Individuals
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p><strong>The Immortal Emperor:</strong> Ruler of the Prismic Imperium,
+        the Emperor is said to be centuries old, wield godlike magic, and dwell
+        within a flying crystal palace floating above the capital city of
+        Sracka. (In truth, the Emperor has died, and the Order of Prismists has
+        created an illusory duplicate to secretly take his
+        place.)</p><p><strong>Maxanimus, the Wizard of Zingra:</strong> A
+        powerful wizard who lives in an ancient elven tower in the town of
+        Zingra. Known among adventurers as an eccentric and a source of odd
+        quests, Maxanimus studies magical artefacts, specifically those of the
+        Undermoon elves, and is known to take on apprentices who can aid him in
+        his research.</p><p><strong>Mizgrad, Governor of Zingra:</strong> The
+        mightiest warrior in the land is the imperial governor of Zingra, the
+        legendary dragon slayer who single-handedly slew the red dragon
+        Pyrophlox the Incinerator twenty years ago. (In truth, Mizgrad is a
+        coward and a fraud, having taken credit for the dragon’s death at the
+        hands of his deceased companions.)</p><p><strong>Nolly:</strong> A
+        possibly mythical master thief. Folktales of Nolly’s exploits are passed
+        around seedy inns and taverns, and graffiti mentioning the name can be
+        found in many previously plundered dungeons.</p><p><strong>The
+        Prophetess:</strong> The masked leader and founder of the cult of
+        Austerus gaining power within the imperial capital. Other cults refute
+        her legitimacy, but rumours say she has the power to perform great
+        miracles, such as resurrecting the dead and even converting monsters of
+        Chaos to Austerus’ light.</p><p><strong>The Razor:</strong> A legendary
+        assassin, invoked by leaving a razor blade driven into a fence post
+        overnight. Actually just the latest in a long succession of assassins to
+        wear the mantle. Seeks to pass on the name after completing one last
+        job: killing the orc warlord Fann Kangor.</p><p><strong>Yulanda, the
+        Sage of Elyeth:</strong> A wise woman of supernaturally advanced years
+        who dwells among the library-towers of Elyeth. She is said to be a
+        living repository of lost knowledge which she only shares with those she
+        believes will truly understand its weight.</p><p><strong>Zevrus Bandari,
+        Syndarch of Micmar:</strong> The wealthiest individual in the Plains of
+        Gnaron, leader of Micmar’s ruling merchant lords. Much of his wealth is
+        kept within his palace, a labyrinthine mansion guarded by magical traps
+        and clockwork soldiers.</p>
+    sort: 4900000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: vCcUIp9GgKdxbRgY
+    name: Encounters
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>The full <strong><em>OSE</em></strong> game provides procedures for
+        travel through the wilds. Use the wilderness encounter tables in the
+        <em>Referee’s Book</em> to determine what monsters players encounter as
+        they travel.</p>
+    sort: 5000000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: 2SoEBJ8m7r1v9HmO
+    name: Weather
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Gnaron has a diverse climate that comprises multiple distinct biomes
+        based on elevation and proximity to the ocean. Much of Gnaron, including
+        Zingra and its immediate surroundings, maintains a warm temperate
+        climate with temperatures rarely dropping below freezing. Roll on the
+        weather table every [[/r 1d3]] days.</p><p><strong>*:</strong> Armoured
+        characters travelling during thunderstorms have a [1-in-20](chance:1/20)
+        chance of being struck by lightning ([save versus death](save:death) or
+        die).</p><p><strong>**:</strong> Movement rate is
+        halved.</p><h3>@UUID[RollTable.vpWT5paFTYTeNIdN]{Summer
+        Weather}</h3><table><thead><tr><th><p><strong>[[/r
+        2d6]]</strong></p></th><th><p><strong>Conditions</strong></p></th></tr></thead><tbody><tr><td><p><strong>2</strong></p></td><td><p>Thunderstorms:
+        Chance of lightning and flash floods.
+        *</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Overcast,
+        occasional light
+        rain.</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Warm,
+        breezy, some
+        clouds.</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Hot
+        direct sun with little
+        relief.</p></td></tr><tr><td><p><strong>12</strong></p></td><td><p>Heat
+        wave. Sweltering temperatures with no relief.
+        **</p></td></tr></tbody></table><h3>@UUID[RollTable.Gao8gDByiMWxCqoK]{Autumn
+        Weather}</h3><table><thead><tr><th><p><strong>[[/r
+        2d6]]</strong></p></th><th><p><strong>Conditions</strong></p></th></tr></thead><tbody><tr><td><p><strong>2</strong></p></td><td><p>Sudden,
+        prolonged deluge. Chance of flash floods.
+        **</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Persistent
+        fog, reduced visibility, prolific
+        dampness.</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Overcast,
+        grey skies,
+        mild.</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Bright
+        sun, mild, with glimpses of summer
+        heat.</p></td></tr><tr><td><p><strong>12</strong></p></td><td><p>Early
+        cold snap. Prolonged frigid temperatures without
+        warning.</p></td></tr></tbody></table><h3>@UUID[RollTable.rAWkgMTbG4P2TVO1]{Winter
+        Weather}</h3><table><thead><tr><th><p><strong>[[/r
+        2d6]]</strong></p></th><th><p><strong>Conditions</strong></p></th></tr></thead><tbody><tr><td><p><strong>2</strong></p></td><td><p>Heavy
+        snowfall, freezing temperatures, icy terrain.
+        **</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Light
+        snowfall or cold
+        rain.</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Sunny,
+        mild
+        temperatures.</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Grey
+        skies, chill, biting
+        wind.</p></td></tr><tr><td><p><strong>12</strong></p></td><td><p>Freezing
+        temperatures, icy terrain.
+        **</p></td></tr></tbody></table><h3>@UUID[RollTable.jOj5zlR9SYDfsvz7]{Spring
+        Weather}</h3><table><thead><tr><th><p><strong>[[/r
+        2d6]]</strong></p></th><th><p><strong>Conditions</strong></p></th></tr></thead><tbody><tr><td><p><strong>2</strong></p></td><td><p>Thunderstorms:
+        Chance of lightning and flash floods.
+        *</p></td></tr><tr><td><p><strong>3–5</strong></p></td><td><p>Persistent
+        fog, low visibility, prolific
+        dampness.</p></td></tr><tr><td><p><strong>6–8</strong></p></td><td><p>Mild
+        weather, overcast skies, occasional
+        rain.</p></td></tr><tr><td><p><strong>9–11</strong></p></td><td><p>Sunny,
+        mild
+        temperatures.</p></td></tr><tr><td><p><strong>12</strong></p></td><td><p>Wind
+        storm: chance of falling trees and debris.</p></td></tr></tbody></table>
+    sort: 5100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: e56GpK5HdkWAdpbB
+    name: Calendar
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>To make the referee’s life easy, the traditional Gnaron calendar is
+        based on the real-world Gregorian calendar. It has the same number of
+        months, days per month, and weekdays. When tracking the progression of
+        days and weeks in your campaign, feel free to either use the following
+        Gnaron day and month names or simply use the real-world
+        names.</p><p><strong>Days of the
+        week:</strong></p><ol><li><p>Lorndus,</p></li><li><p>Twindus,</p></li><li><p>Whardus,</p></li><li><p>Torndus,</p></li><li><p>Faaldus,</p></li><li><p>Zaraadus,</p></li><li><p>Undus.</p></li></ol><p><strong>Months:</strong></p><ol><li><p>Janvra,</p></li><li><p>Fevrus,</p></li><li><p>Marik,</p></li><li><p>Aabro,</p></li><li><p>Maal,</p></li><li><p>Jundus,</p></li><li><p>Jullesh,</p></li><li><p>Augra,</p></li><li><p>Septin,</p></li><li><p>Octra,</p></li><li><p>Novrus,</p></li><li><p>Dectra.</p></li></ol>
+    sort: 5200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+  - _id: snJAjdEcnygG3HHz
+    name: Further Adventures
+    type: text
+    title:
+      show: true
+      level: 2
+    text:
+      format: 1
+      content: >-
+        <p>Looking for more adventures to continue your
+        <em><strong>OSE</strong></em> campaign and explore the Plains of Gnaron?
+        Check out these official adventures from Necrotic Gnome.</p><h2>Around
+        Fnorm Forest</h2><p>The Mud Shrines of Lorgg are situated in Fnorm
+        Forest, in the southern Plains of Gnaron region. Several other
+        adventures can be placed in Fnorm Forest and the nearby towns of Zingra
+        and Elyeth.</p><h3 style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-theholeintheoak">The Hole in
+        the Oak</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-theholeintheoak"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-44-1.webp"></a><p>1st–3rd
+        level. Root-riddled passages beneath an old oak tree in Fnorm Forest.
+        Connects with <em>The Incandescent Grottoes</em> to form a large,
+        3-level dungeon.</p><h3 style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-theincandescentgrottoes">The
+        Incandescent Grottoes</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-theincandescentgrottoes"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-44-2.webp"></a><p>1st–3rd
+        level. Scintillating caverns and underground watercourses beneath Fnorm
+        Forest. Connects with <em>The Hole in the Oak</em> to form a large,
+        3-level dungeon.</p><h3 style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-adventure-anthology1">Adventure
+        Anthology 1</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-adventure-anthology1"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-44-5.webp"></a><p>A set
+        of four short adventures, two of which—<em>The Jeweler’s Sanctum</em>
+        and <em>Curse of the Maggot God</em>—can be placed in the town of
+        Elyeth, at the north-east of Fnorm Forest. Both adventures are suitable
+        for characters of 1st–3rd level.</p><h3 style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-adventure-anthology2">Adventure
+        Anthology 2</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-adventure-anthology2"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-44-4.webp"></a><p>A
+        second set of four short adventures. <em>Barrow of the Bone
+        Blaggards</em> can be placed in Fnorm Forest, and <em>Shrine of the
+        Oozing Serpent</em> slightly further afield in the Red Marsh around the
+        River Mar. Both adventures are suitable for characters of 1st–3rd
+        level.</p><h3 style="clear:both"><strong>Rise of the
+        Undermoon</strong></h3><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-44-3.webp"><p>1st–3rd
+        level. A short campaign set in the town of Zingra and the ancient elven
+        ruins atop the Moonhold Hills.</p><h2 style="clear:both">Further
+        Afield</h2><p>As characters reach 3rd level and higher, they are ready
+        to venture out of the Fnorm Forest region and into the wider Plains of
+        Gnaron. Give players clues leading to any of the following adventures,
+        located in more far-flung areas.</p><h3 style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-1-milk">Quick
+        Delve #1—Milk</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-1-milk"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-45-2.webp"></a><p>2nd–4th
+        level. The milk-dripping caverns of a magical chocolate manufactory can
+        be located in the foothills of the Glaarm Mountains.</p><h3
+        style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-theisleoftheplangentmage">The
+        Isle of the Plangent Mage</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-theisleoftheplangentmage"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-45-4.webp"></a><p>3rd–5th
+        level. This investigation in the aquatic lair of the wizard Cetus the
+        Plangent can be located off the marshy coast south of Micmar.</p><h3
+        style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-4-shadows-and-flesh">Quick
+        Delve #4—Shadows and Flesh</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-4-shadows-and-flesh"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-45-1.webp"></a><p>2nd–3rd
+        level. The ruined tower of the wizard Rakius can be placed on the coast
+        north of Micmar, overlooking the Orichalc Sea.</p><h3
+        style="clear:both"><strong><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-2-the-grotesques-grotto">Quick
+        Delve #2—The Grotesques’ Grotto</a></strong></h3><a
+        href="https://foundryvtt.com/packages/ose-quick-delve-2-the-grotesques-grotto"><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-45-3.webp"></a><p>2nd–4th
+        level. The Viridian League sends agents to scout a lost temple in the
+        Cliffs of Madness, unearthed by a recent earthquake.</p><h3
+        style="clear:both"><strong>Beneath the Radiant Dome</strong></h3><img
+        style="width:100px;float:right;margin-left:0.5em"
+        src="systems/ose/assets/quickstart/art/referees-45-5.webp"><p>4th–6th
+        level. A long-lost, abandoned magical research facility warped by
+        ancient magic gone awry. The site could be placed high in the
+        Dwarrowpeaks.</p><p style="clear:both">Check out these adventures plus
+        the full range of <em><strong>Old-School Essentials</strong></em>
+        products at <a href="https://ose-rpg.com/">ose-rpg.com</a></p>
+    sort: 5300000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+folder: 6IJnYrnCubruaDiu
+sort: 200000
+categories: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null

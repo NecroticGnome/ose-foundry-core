@@ -1,0 +1,40 @@
+<section class="tab {{#if tab.active}}active{{/if}}" data-group="{{tab.group}}" data-tab="{{tab.id}}">
+  {{#each sections}}
+  <details class="content-section" data-section="{{key}}" {{#unless collapsed}}open{{/unless}}>
+  <summary><h2>{{label}}</h2></summary>
+  {{#if hint}}<p class="hint">{{hint}}</p><br>{{/if}}
+  <ol class="content-list">
+    {{#each entries}}
+    <li class="content-entry">
+      <img class="cover" src="{{img}}" alt="" />
+      <div class="details">
+        <header>
+          {{#if quickStart}}
+          <h3>{{name}}</h3>
+          {{else}}
+          <h3><a href="https://foundryvtt.com/packages/{{id}}" target="_blank" rel="noopener">{{name}}</a></h3>
+          {{/if}}
+          <div class="status">
+            {{#if quickStart}}
+            {{#if @root.gm}}
+            <button type="button" data-action="importQuickStart">
+              <i class="fa-solid fa-file-import"></i> {{localize "ADVENTURE.ImportSubmit"}}
+            </button>
+            {{/if}}
+            {{else if installed}}
+            <label>{{localize "OSE.welcome.Enabled"}}
+              <input type="checkbox" name="modules.{{id}}" {{checked enabled}} {{disabled (not @root.gm)}} />
+            </label>
+            {{else}}
+            <span class="not-installed">{{localize "SETUP.PackageVisUnin"}}</span>
+            {{/if}}
+          </div>
+        </header>
+        <div class="description">{{{description}}}</div>
+      </div>
+    </li>
+    {{/each}}
+  </ol>
+  </details>
+  {{/each}}
+</section>

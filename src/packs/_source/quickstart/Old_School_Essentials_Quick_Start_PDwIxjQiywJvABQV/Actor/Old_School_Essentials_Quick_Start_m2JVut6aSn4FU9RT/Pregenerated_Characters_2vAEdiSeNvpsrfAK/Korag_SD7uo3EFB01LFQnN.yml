@@ -1,0 +1,472 @@
+_id: SD7uo3EFB01LFQnN
+name: Korag
+type: character
+img: systems/ose/assets/quickstart/art/players-16-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Fighter
+    title: Human warrior wielding a mighty two-handed sword
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Human warrior wielding a mighty two-handed sword</em></p><p>You are
+      a warrior from an isolated village in the hinterlands north of Grame. Your
+      settlement was razed by a horde of orcs while you were out hunting, and
+      you have been pursuing them ever since. The trail went cold in the Plains
+      of Gnaron, but you still keep an ear out for rumours of the horde of
+      wolf-taming orcs. You dream of becoming a great captain, leading a merry
+      band of mercenaries to defend the lands of the highest-paying noble.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.IatAEppm7hAyUWxs]{Korag—Fighter}</p>
+    xp:
+      share: 100
+      next: 2000
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 14
+      bonus: 0
+    int:
+      value: 11
+      bonus: 0
+    wis:
+      value: 12
+      bonus: 0
+    dex:
+      value: 11
+      bonus: 0
+    con:
+      value: 9
+      bonus: 0
+    cha:
+      value: 9
+      bonus: 0
+  hp:
+    hd: 1d8
+    value: 6
+    max: 6
+  saves:
+    death:
+      value: 12
+    wand:
+      value: 13
+    paralysis:
+      value: 14
+    breath:
+      value: 15
+    spell:
+      value: 16
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 3
+    sd: 1
+    ft: 1
+    hn: 1
+    ld: 1
+    fg: 1
+  languages:
+    value:
+      - Common
+  spells:
+    '1':
+      max: 0
+    enabled: false
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Korag
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/korag.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: 62eGyFh5xEUho0xS
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>All plus shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: tvXwEkkdGxpCePLp
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: <p>All</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: YHokT3DV0akvGvZi
+    name: Plate mail
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Dented</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 3
+      aac:
+        value: 16
+      type: heavy
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: xAMb9GXPSg6zGwE1
+    name: Two-handed sword
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 2000
+    system:
+      description: <p>Notched for every kill</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d10
+      bonus: 0
+      melee: true
+      missile: false
+      slow: true
+      save: ''
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 08OKKEOdhYAtLOmu
+    name: Shortbow
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>20 arrows</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: false
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 50
+        medium: 100
+        long: 150
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 4LoYn4QgY5toM0xb
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 4000
+    system:
+      description: <p>Oilskin</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: HCNIqcu9XUFltVow
+    name: Rations
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>7 days (jerky, nuts, roasted bone marrow)</p>
+      quantity:
+        value: 7
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: E74oVQniLOZmjfD8
+    name: Waterskin
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>Rainwater</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 8MXYxYTMuLkw4E4n
+    name: Torches
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>8 (burn for 1 hour)</p>
+      quantity:
+        value: 8
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: JfIxh2W60UWZeg0d
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: wVnpaVAgoWrjOYsN
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 9000
+    system:
+      description: ''
+      quantity:
+        value: 10
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

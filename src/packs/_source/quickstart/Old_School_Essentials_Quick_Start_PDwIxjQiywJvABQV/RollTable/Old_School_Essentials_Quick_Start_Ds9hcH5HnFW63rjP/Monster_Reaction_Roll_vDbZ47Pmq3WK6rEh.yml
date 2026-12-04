@@ -1,0 +1,133 @@
+_id: vDbZ47Pmq3WK6rEh
+name: Monster Reaction Roll
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 2d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: DvIW2kVAotVTyy91
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Attacks</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: 3hMgKySE6bFDzYKe
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Hostile, may attack</p>
+    weight: 1
+    range:
+      - 3
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: y2JGATFIZBLhwwMr
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Unsure, confused, cautious</p>
+    weight: 1
+    range:
+      - 6
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: U6beCxaU0RnOqTP3
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Indifferent, may negotiate</p>
+    weight: 1
+    range:
+      - 9
+      - 11
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: qVs3DGI6SnWhyuo7
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Eager, friendly</p>
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

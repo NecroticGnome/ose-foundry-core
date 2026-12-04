@@ -1,0 +1,61 @@
+_id: 5n44H265xTKr7OCj
+name: Quick-Start PDFs
+pages:
+  - _id: w3SAIQBHeY0Pef33
+    name: Player’s Quick-Start
+    type: pdf
+    title:
+      show: false
+      level: 1
+    src: systems/ose/assets/quickstart/ose-players-quick-start.pdf
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: WJz9fsbt7OfmnfYS
+    name: Referee’s Quick-Start
+    type: pdf
+    title:
+      show: false
+      level: 1
+    src: systems/ose/assets/quickstart/ose-referees-quick-start.pdf
+    sort: 200000
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+folder: 6IJnYrnCubruaDiu
+sort: 300000
+categories: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

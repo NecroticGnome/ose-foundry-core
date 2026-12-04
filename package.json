@@ -14,6 +14,8 @@
     "watch": "npm-run-all --parallel watch:*",
     "watch:js": "rollup -c --watch",
     "watch:css": "sass --watch src/ose.scss dist/ose.css --source-map",
+    "packs:pack": "node ./tools/packs.mjs pack",
+    "packs:unpack": "node ./tools/packs.mjs unpack",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -27,6 +29,7 @@
   "license": "",
   "devDependencies": {
     "@biomejs/biome": "2.4.4",
+    "@foundryvtt/foundryvtt-cli": "3.0.5",
     "@league-of-foundry-developers/foundry-vtt-types": "13.346.0-beta.20251209192131",
     "@rollup/plugin-replace": "^6.0.3",
     "@rollup/plugin-typescript": "^12.3.0",

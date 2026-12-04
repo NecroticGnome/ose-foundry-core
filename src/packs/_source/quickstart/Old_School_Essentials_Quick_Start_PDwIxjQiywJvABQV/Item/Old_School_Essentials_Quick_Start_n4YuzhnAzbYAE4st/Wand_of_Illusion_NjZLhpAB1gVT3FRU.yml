@@ -1,0 +1,43 @@
+_id: NjZLhpAB1gVT3FRU
+name: Wand of Illusion
+type: item
+img: icons/weapons/wands/wand-gem-violet.webp
+system:
+  description: >-
+    <p>A slim length of brass with an opalescent crystal at its
+    head.</p><p><strong>Illusions:</strong> By expending a charge, a visual
+    illusion of the character’s choosing manifests in a 20′ cube within a range
+    of 240′. The illusion is a static scene, either changing the appearance of
+    the affected area or creating the appearance of something new. The scene
+    disappears if touched.</p><p><strong>Concentration:</strong> Is required to
+    maintain the illusion. The wielder of the wand may move at up to half normal
+    movement rate while concentrating. Concentration is broken if the wielder
+    attacks, casts a spell, or is successfully attacked (damaged, targeted by a
+    malicious spell, etc.).</p>
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 0
+  containerId: ''
+  treasure: true
+  tags: []
+  equipped: false
+  save: ''
+  pattern: white
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

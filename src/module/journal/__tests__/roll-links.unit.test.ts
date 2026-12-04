@@ -1,0 +1,33 @@
+import { describe, expect, it } from "vitest";
+import { chanceLink, parseRollLinks, rollLink } from "../roll-links";
+
+describe("parseRollLinks", () => {
+  it("reads chance, save and ability links", () =>
+    expect(parseRollLinks("[Hide](chance:2), [1-in-3](chance:1/3), [Save](save:death), [STR](ability:str)")).toEqual([
+      { label: "Hide", kind: "chance", key: "2", die: 6 },
+      { label: "1-in-3", kind: "chance", key: "1", die: 3 },
+      { label: "Save", kind: "save", key: "death", die: 6 },
+      { label: "STR", kind: "ability", key: "str", die: 6 },
+    ]));
+  it("ignores other links and unknown kinds", () =>
+    expect(parseRollLinks("[a](https://x.y) [b](skill:listen) [c](chance:x)")).toEqual([]));
+  it("ignores unknown saves and abilities", () =>
+    expect(parseRollLinks("[a](save:fire) [b](ability:luck)")).toEqual([]));
+  it("reads save aliases as their save", () =>
+    expect(
+      parseRollLinks(
+        "[a](save:poison) [b](save:wands) [c](save:petrify) [d](save:petrification) [e](save:spells) [f](save:rods) [g](save:staves)",
+      ).map((l) => l.key),
+    ).toEqual(["death", "wand", "paralysis", "paralysis", "spell", "spell", "spell"]));
+});
+
+describe("chanceLink", () => {
+  it("writes a d6 chance without the die", () => expect(chanceLink(2, 6)).toBe("[2-in-6](chance:2)"));
+  it("writes other dice", () => expect(chanceLink(1, 3)).toBe("[1-in-3](chance:1/3)"));
+  it("keeps a selected label, minus brackets", () =>
+    expect(chanceLink(2, 6, "[Hear] noise")).toBe("[Hear noise](chance:2)"));
+});
+
+describe("rollLink", () => {
+  it("uses the label", () => expect(rollLink("save", "death", "Save vs. Death")).toBe("[Save vs. Death](save:death)"));
+});

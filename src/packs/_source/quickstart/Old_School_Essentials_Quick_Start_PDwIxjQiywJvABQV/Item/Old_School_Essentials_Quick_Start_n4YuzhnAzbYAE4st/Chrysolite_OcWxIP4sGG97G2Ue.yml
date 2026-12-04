@@ -1,0 +1,33 @@
+_id: OcWxIP4sGG97G2Ue
+name: Chrysolite
+type: item
+img: icons/commodities/gems/gem-cut-table-green.webp
+system:
+  description: '<p>A pristinely cut chrysolite: one of the statue’s eyes.</p>'
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 500
+  containerId: ''
+  treasure: true
+  tags: []
+  equipped: false
+  save: ''
+  pattern: white
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

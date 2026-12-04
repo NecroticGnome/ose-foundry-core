@@ -1,0 +1,6630 @@
+_id: J7NeSU5u9nWSe427
+name: The Mud Shrines of Lorgg - Surface
+navigation: false
+navName: Surface
+folder: FR0bhSsyLmWBZ5JL
+sort: 0
+thumb: systems/ose/assets/quickstart/mud-shrines-of-lorgg-exterior-thumb.webp
+width: 3491
+height: 4937
+padding: 0.1
+grid:
+  type: 1
+  size: 91
+  distance: 10
+  units: ft
+  alpha: 0.15
+  color: '#000000'
+  style: solidLines
+  thickness: 1
+tokenVision: true
+fog:
+  mode: 1
+  colors:
+    explored: null
+    unexplored: null
+environment:
+  darknessLevel: 0
+  globalLight:
+    enabled: true
+    alpha: 0.5
+    bright: false
+    color: null
+    coloration: 1
+    luminosity: 0
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    darkness:
+      min: 0
+      max: 1
+  darknessLock: false
+  cycle: true
+  base:
+    hue: 0
+    intensity: 0
+    luminosity: 0
+    saturation: 0
+    shadows: 0
+  dark:
+    hue: 0.7138888888888889
+    intensity: 0
+    luminosity: -0.25
+    saturation: 0
+    shadows: 0
+notes:
+  - _id: GMi2Ws6PVfO8qXnz
+    entryId: IbNWIIRnug528cWk
+    pageId: CeSqaliLhLTgjJuO
+    x: 2289
+    'y': 3831
+    iconSize: 45
+    text: 1. Giant Ape Head
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: OD0BQXrTrxFNeRHw
+    entryId: IbNWIIRnug528cWk
+    pageId: b2todTHWJvglyxZZ
+    x: 1108
+    'y': 1437
+    iconSize: 45
+    text: 2. Murky Sump
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+tokens: []
+walls:
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 387
+      - 3686
+      - 1081
+      - 3640
+    _id: ZIpiA6E0NfPIok8A
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 1524
+      - 3231
+      - 978
+      - 2878
+    _id: rfXHA3UYdXn2gNt6
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 444
+      - 4357
+      - 990
+      - 4664
+    _id: fj8vy96PfwRTcclj
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 990
+      - 4664
+      - 1456
+      - 4300
+    _id: kZKTMUasCwYrsGJs
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1456
+      - 4300
+      - 1911
+      - 4846
+    _id: CTNonUHw3V7OSvvR
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2446
+      - 5028
+      - 2798
+      - 4823
+    _id: gfOyzHQ2ZBV2fnws
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2798
+      - 4823
+      - 3185
+      - 5403
+    _id: 2oN1qRTZ1fJRWeGl
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3765
+      - 5198
+      - 3413
+      - 4436
+    _id: q9CoigNNhhmRrLI4
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3413
+      - 4436
+      - 3720
+      - 4084
+    _id: VEzM00JOXnnXQaun
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3720
+      - 4084
+      - 3560
+      - 3538
+    _id: 1lk8vpJbJoXTNukw
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3560
+      - 3538
+      - 3742
+      - 3390
+    _id: STV2uzIzzuGnGYMe
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3742
+      - 3390
+      - 3674
+      - 2525
+    _id: UacvRfpOzb31pH9x
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2207
+      - 683
+      - 2332
+      - 1194
+    _id: VTaPWR79uC5xe9Vg
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2332
+      - 1194
+      - 2787
+      - 1320
+    _id: N6ijy4WkHcckX1dL
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2787
+      - 1320
+      - 3049
+      - 1149
+    _id: E3JxEFZYobi5GSZm
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 990
+      - 739
+      - 967
+      - 933
+    _id: nbniGT59admGAGcQ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 967
+      - 933
+      - 626
+      - 1183
+    _id: 091wXFLAnGX22Gqk
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 626
+      - 1183
+      - 455
+      - 1092
+    _id: TtewuOjEeXKTvJXz
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2878
+      - 4436
+      - 2685
+      - 4482
+    _id: tKNOgyI3eVM7015A
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2685
+      - 4482
+      - 2537
+      - 4425
+    _id: vF8NdKPDmulBeAua
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2537
+      - 4425
+      - 2480
+      - 4175
+    _id: bX3GIsZhPXr06he7
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2480
+      - 4175
+      - 2446
+      - 4129
+    _id: C8R26scuhJZN7XG7
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2446
+      - 4129
+      - 2434
+      - 3777
+    _id: PH57iTZiPxUWwEkl
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2434
+      - 3777
+      - 2457
+      - 3754
+    _id: Z3Bp0SySifl88OE0
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2457
+      - 3754
+      - 2309
+      - 3481
+    _id: Oh8jbA74wNaRSLhA
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2309
+      - 3481
+      - 1968
+      - 3310
+    _id: dUR57WCpYFhsNIyn
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1968
+      - 3310
+      - 1945
+      - 3105
+    _id: MI0wchogXSt5zJhH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1945
+      - 3105
+      - 2048
+      - 2935
+    _id: UUSSr88fnbuzBjbz
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2048
+      - 2935
+      - 2048
+      - 3117
+    _id: zgS7aokisZifpjWt
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2048
+      - 3117
+      - 2070
+      - 3185
+    _id: gT70NnyPzumvLkLx
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2070
+      - 3185
+      - 2048
+      - 3242
+    _id: ZNzbzO5SEazd8LvL
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2048
+      - 3242
+      - 2173
+      - 3276
+    _id: AhDp04yhYxpVHV5n
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2173
+      - 3276
+      - 2230
+      - 3367
+    _id: tjPEqBjv0dkYCyxE
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2230
+      - 3367
+      - 2332
+      - 3367
+    _id: qvNQDzyEeBpx9iAB
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2332
+      - 3367
+      - 2389
+      - 3435
+    _id: GKYKfqVvUVclo0ys
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2389
+      - 3435
+      - 2457
+      - 3469
+    _id: 6tH1s6GE6TfHeiEG
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2457
+      - 3469
+      - 2468
+      - 3560
+    _id: SAFu6ytd8iQSxoAn
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2468
+      - 3560
+      - 2537
+      - 3640
+    _id: 19LGlzIqYUnHw2D5
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2537
+      - 3640
+      - 2537
+      - 3720
+    _id: BkVp2nICi39ViJai
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2537
+      - 3720
+      - 2719
+      - 3822
+    _id: 3MjuksBY15OLlHtC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2719
+      - 3822
+      - 2776
+      - 3970
+    _id: 8Qkhlp9dqdvW6rkY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2776
+      - 3970
+      - 2685
+      - 4118
+    _id: uQvcnxHn19ZTtVvO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2685
+      - 4118
+      - 2628
+      - 4129
+    _id: 7vq4drH05oH3KO0T
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2628
+      - 4129
+      - 2571
+      - 4209
+    _id: 69O9NkCqICITfFDk
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2571
+      - 4209
+      - 2594
+      - 4368
+    _id: D1InkKnYNIusMxRS
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2594
+      - 4368
+      - 2673
+      - 4414
+    _id: 3qQYZS3FHjMDmUGC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2673
+      - 4414
+      - 2764
+      - 4357
+    _id: j1joaV3SKVnZgFYI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2764
+      - 4357
+      - 2923
+      - 4379
+    _id: Kf5zUaG0e2R2SEqY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2923
+      - 4379
+      - 2878
+      - 4436
+    _id: 5Gs6G3ZCbeQNHxGe
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1945
+      - 2548
+      - 1661
+      - 2343
+    _id: QbzqiPyFd7osIg7G
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1661
+      - 2343
+      - 1638
+      - 2207
+    _id: BFYAcGFZaGNVjLjQ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1638
+      - 2207
+      - 1524
+      - 2093
+    _id: 46xfbT7KBOMrgRjz
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1524
+      - 2093
+      - 1251
+      - 2025
+    _id: 5ZCbIoD0dfqry4M1
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1251
+      - 2025
+      - 1194
+      - 1888
+    _id: PTHZxBrDoFUG0R2u
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1194
+      - 1888
+      - 1126
+      - 1831
+    _id: OH75uhFlDC15jgg1
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1126
+      - 1831
+      - 1126
+      - 1740
+    _id: pGczTGQCeieoYwUC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1126
+      - 1740
+      - 1149
+      - 1695
+    _id: ZWgtk9Rx3agOiU7Y
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1149
+      - 1695
+      - 1138
+      - 1593
+    _id: B4mRjQGa3r7vczWh
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1138
+      - 1593
+      - 1183
+      - 1558
+    _id: qace55eOLXSx6JFC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1183
+      - 1558
+      - 1229
+      - 1558
+    _id: afVjsgfPCXny2tBL
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1229
+      - 1558
+      - 1251
+      - 1513
+    _id: 1RaGVMYlrhT0OCpD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1251
+      - 1513
+      - 1194
+      - 1456
+    _id: gHqlxeM6oqC9dsj9
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1194
+      - 1456
+      - 1183
+      - 1411
+    _id: bIjfv5rGXgIqpAKO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1183
+      - 1411
+      - 1217
+      - 1320
+    _id: wcn52aSRIuvw62ph
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1217
+      - 1320
+      - 1206
+      - 1251
+    _id: TfR4LaAZ67aV8Lbr
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1206
+      - 1251
+      - 1308
+      - 1194
+    _id: Rng5LUCC6M57FkjI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1308
+      - 1194
+      - 1376
+      - 1126
+    _id: tXhcWnGBW6SNo5Wl
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1376
+      - 1126
+      - 1445
+      - 1149
+    _id: mYY9s4dbr8hjpQpz
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1445
+      - 1149
+      - 1547
+      - 1126
+    _id: G5NhfekZBBCpLPSK
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1547
+      - 1126
+      - 1649
+      - 1115
+    _id: PkpypBKReTtzloyM
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1649
+      - 1115
+      - 1740
+      - 1149
+    _id: MAuFmx79KwHE9yci
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1740
+      - 1149
+      - 1649
+      - 1160
+    _id: RX3w21OmPBuKq0Dt
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1649
+      - 1160
+      - 1593
+      - 1194
+    _id: FYRJhy8vOtkvv2bW
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1593
+      - 1194
+      - 1536
+      - 1194
+    _id: KCvrtcE9s5naCXQI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1536
+      - 1194
+      - 1411
+      - 1217
+    _id: mh68xMoopdy1Gf0n
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1411
+      - 1217
+      - 1354
+      - 1263
+    _id: ED1o5YZr5evcRwcz
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1354
+      - 1263
+      - 1376
+      - 1320
+    _id: BtUUg9J9iIE2jtez
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1376
+      - 1320
+      - 1285
+      - 1411
+    _id: PNsE6jZu6JpIcnyx
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1285
+      - 1411
+      - 1320
+      - 1513
+    _id: 3cchHlMpOvuCp5yM
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1320
+      - 1513
+      - 1285
+      - 1604
+    _id: ZogMZ1vOXlVTZTVu
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1285
+      - 1604
+      - 1217
+      - 1661
+    _id: sZhwj2uoWFIkcdUs
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1217
+      - 1661
+      - 1217
+      - 1706
+    _id: BkHkvQb9hMg59Tfx
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1217
+      - 1706
+      - 1194
+      - 1763
+    _id: TtYBlMiFBCvYryIU
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1194
+      - 1763
+      - 1285
+      - 1820
+    _id: 0a3ootRbZ7rEvYAY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1285
+      - 1820
+      - 1297
+      - 1957
+    _id: 8Y3KnbAAzjp08wLO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1297
+      - 1957
+      - 1388
+      - 2002
+    _id: y1iwHkaPuVhdmh67
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1388
+      - 2002
+      - 1456
+      - 1991
+    _id: kObSWuiPZ7EFFlkg
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1456
+      - 1991
+      - 1536
+      - 2025
+    _id: 6kR3So2Ovh8OqluO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1536
+      - 2025
+      - 1604
+      - 2036
+    _id: TUXnlT8JysG5zxRF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1604
+      - 2036
+      - 1649
+      - 2127
+    _id: vveqtafrVAnRBauw
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1649
+      - 2127
+      - 1695
+      - 2173
+    _id: i7uUVTkguouhTnT4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1695
+      - 2173
+      - 1695
+      - 2230
+    _id: zMy1hMjVTpGN6089
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1695
+      - 2230
+      - 1740
+      - 2321
+    _id: 1xWkWnWQOxE2kzd0
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1740
+      - 2321
+      - 1809
+      - 2355
+    _id: 1HWGWSMkWon3WP8m
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1809
+      - 2355
+      - 1831
+      - 2400
+    _id: QQoepAVHLUbYgTxl
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1831
+      - 2400
+      - 1911
+      - 2446
+    _id: uei7Mz4uxlHSifD3
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1911
+      - 2446
+      - 1945
+      - 2548
+    _id: PQzNcbdNERSfTc8a
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3196
+      - 3629
+      - 3151
+      - 3538
+    _id: RxLEExm7sXDbF83V
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3151
+      - 3538
+      - 3196
+      - 3322
+    _id: fVBPJZv30KFYDtpK
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3196
+      - 3322
+      - 3253
+      - 3242
+    _id: AUOvkeCS18pij8RS
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3253
+      - 3242
+      - 3208
+      - 3185
+    _id: E7mHkUx6VassRFeu
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3208
+      - 3185
+      - 3219
+      - 3140
+    _id: kbnfBYncyVcEIz6H
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3219
+      - 3140
+      - 3174
+      - 3083
+    _id: zZ8z4TRS4qNusYwA
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3174
+      - 3083
+      - 3208
+      - 3003
+    _id: yuqcrt5G7Ok4cVhh
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3208
+      - 3003
+      - 3322
+      - 2844
+    _id: 0tiOftV10pb19sqW
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3322
+      - 2844
+      - 3253
+      - 2798
+    _id: 7YLdJ2SuMFmlWNYW
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3253
+      - 2798
+      - 3287
+      - 2730
+    _id: K9W3hSEPq5py2DrD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3287
+      - 2730
+      - 3208
+      - 2594
+    _id: fRgpdzNCNpkfTG7U
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3208
+      - 2594
+      - 3196
+      - 2491
+    _id: lqDH5FR1g8q7IA2a
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3196
+      - 2491
+      - 3208
+      - 2389
+    _id: 4QPixPptyvuBpvBi
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3208
+      - 2389
+      - 3117
+      - 2582
+    _id: vUJH3pybeTrxd9kV
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3117
+      - 2582
+      - 3140
+      - 2662
+    _id: PavmGdG7UxRVHxVs
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3140
+      - 2662
+      - 3128
+      - 2730
+    _id: MvIxak910GKZ49OV
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3128
+      - 2730
+      - 3185
+      - 2764
+    _id: 1QlTpZgCoK45d1NF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3185
+      - 2764
+      - 3162
+      - 2832
+    _id: Mlrf3Iqc96q2tWgI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3162
+      - 2832
+      - 3174
+      - 2878
+    _id: FnvMzIYmXWIsnvdT
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3174
+      - 2878
+      - 3049
+      - 3037
+    _id: JgM0xFyFksNWG6Px
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3049
+      - 3037
+      - 3049
+      - 3083
+    _id: PHB54OKpmf4w4cbP
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3049
+      - 3083
+      - 3128
+      - 3185
+    _id: iA0ZCyji464S5ip7
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3128
+      - 3185
+      - 3083
+      - 3276
+    _id: qi3sM9Eso4s6cLcZ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3083
+      - 3276
+      - 3083
+      - 3333
+    _id: 59h2f3Cvtml94Dif
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3083
+      - 3333
+      - 3105
+      - 3378
+    _id: uEC1O5BORXUx8a0E
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3105
+      - 3378
+      - 3083
+      - 3469
+    _id: F4dz7xUylOEd0Yip
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3083
+      - 3469
+      - 3117
+      - 3572
+    _id: WMfb9lR7jgTb2hgv
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 20
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3117
+      - 3572
+      - 3196
+      - 3629
+    _id: CSvKHl806Cobo3cw
+  - c:
+      - 978
+      - 2878
+      - 364
+      - 1797
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: xyCyeOFoaNLi4jif
+  - c:
+      - 1081
+      - 3640
+      - 1524
+      - 3231
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: P6w4kLi71JgnK527
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 375
+      - 3515
+      - 1012
+      - 3458
+    _id: Ji6JLqunUx8TcJVq
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1012
+      - 3458
+      - 1320
+      - 3231
+    _id: RFz4XDqYba2otxeI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1320
+      - 3231
+      - 865
+      - 2992
+    _id: rJ92mFtnLNwqYnxB
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 865
+      - 2992
+      - 387
+      - 2218
+    _id: ZpmQcXnIsk574wWX
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 421
+      - 4129
+      - 978
+      - 4414
+    _id: uQXkqU8N8gIbjdsp
+  - c:
+      - 978
+      - 4414
+      - 1411
+      - 4050
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: CUVSv99ROqQct2Qq
+  - c:
+      - 1411
+      - 4050
+      - 1979
+      - 4687
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: qmsVp8V9ZR9glze2
+  - c:
+      - 1979
+      - 4687
+      - 2491
+      - 4857
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: sgjj9IxHXelMVV06
+  - c:
+      - 2491
+      - 4857
+      - 2787
+      - 4652
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: LRU8vgvrBNO9qHNg
+  - c:
+      - 2787
+      - 4652
+      - 3310
+      - 5403
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: HBrfmQW9xWrQffKP
+  - c:
+      - 1911
+      - 4846
+      - 2446
+      - 5028
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 1YiL7cjdhCageFka
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 3640
+      - 5267
+      - 3253
+      - 4425
+    _id: Nbryx4hk5lNyVWro
+  - c:
+      - 3253
+      - 4425
+      - 3583
+      - 4061
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: UwL2DYrHVEsmN8bD
+  - c:
+      - 3583
+      - 4061
+      - 3414
+      - 3477
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: Cy7F382OTbUFTNdy
+  - c:
+      - 3414
+      - 3477
+      - 3596
+      - 3346
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: lfKZQpRgSt4PjxqI
+  - c:
+      - 3596
+      - 3346
+      - 3538
+      - 2446
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: nMfMKjrs5mYJJc9z
+  - c:
+      - 3538
+      - 2446
+      - 3744
+      - 2274
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: FcTCBvY68zaWo63F
+  - c:
+      - 3744
+      - 2274
+      - 3424
+      - 1775
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: j8Sw6GthmKB1A4hs
+  - c:
+      - 3424
+      - 1775
+      - 3674
+      - 1126
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: nl7KZzp0augoVP7S
+  - c:
+      - 3674
+      - 2525
+      - 3902
+      - 2275
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 67EFHIr9qVFxCf0F
+  - c:
+      - 3902
+      - 2275
+      - 3595
+      - 1763
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: dPOvmXG1ZzINOCs4
+  - c:
+      - 3595
+      - 1763
+      - 3799
+      - 1149
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: sakhKGBRw7C2yid1
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 3401
+      - 660
+      - 3185
+      - 944
+    _id: lYSWPPaQEBs6fto0
+  - c:
+      - 3185
+      - 944
+      - 3151
+      - 1297
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: 5I5nN41yIqxdRQzr
+  - c:
+      - 3151
+      - 1297
+      - 2992
+      - 1308
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: nL5HSyxmc0OuVCb8
+  - c:
+      - 2992
+      - 1308
+      - 2798
+      - 1456
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: OTcaRkzypqkQsknI
+  - c:
+      - 2798
+      - 1456
+      - 2218
+      - 1308
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: a1VurxNOodrPo4PE
+  - c:
+      - 2218
+      - 1308
+      - 2116
+      - 705
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: ncCfQnTZ04VC85Pz
+  - c:
+      - 3049
+      - 1149
+      - 3151
+      - 637
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 20
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: zEpjAdb3a5jXMJoW
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    c:
+      - 421
+      - 1206
+      - 678
+      - 1348
+    _id: 9SgERkE9J6QOsYq0
+  - c:
+      - 678
+      - 1348
+      - 906
+      - 1119
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: 17lIq9fsQuMNuspW
+  - c:
+      - 906
+      - 1119
+      - 1012
+      - 1126
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: Jz08C3x0u4JbDKXi
+  - c:
+      - 1012
+      - 1126
+      - 1138
+      - 739
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 0
+    sight: 30
+    sound: 0
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: 30
+      sound: null
+      attenuation: true
+    animation: null
+    flags: {}
+    _id: 2aAl9xKSYC8qgHxY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1706
+      - 3708
+      - 1752
+      - 3765
+    _id: x6sR7Vl8afteMzhS
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1752
+      - 3708
+      - 1706
+      - 3765
+    _id: YxjsK6bhX2sogVOn
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1767
+      - 3819
+      - 1813
+      - 3876
+    _id: jJapFrg7NfuOcxxb
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1813
+      - 3819
+      - 1767
+      - 3876
+    _id: f6u0OEkvw2JVruKU
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1827
+      - 3757
+      - 1873
+      - 3814
+    _id: LnZLV4HaMPQDnSd4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1873
+      - 3757
+      - 1827
+      - 3814
+    _id: QuJJKyRlwG4uCwLY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1871
+      - 3853
+      - 1917
+      - 3910
+    _id: rAjnSOUwIquzGPoq
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1917
+      - 3853
+      - 1871
+      - 3910
+    _id: CxuqkzsQYCl1oR5C
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1814
+      - 3916
+      - 1860
+      - 3973
+    _id: QOf7To4HTDBmIcpu
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1860
+      - 3916
+      - 1814
+      - 3973
+    _id: SfkiSPt4l9PxDHpY
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1888
+      - 3947
+      - 1934
+      - 4004
+    _id: ZODoDx0URbNn5uPA
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1934
+      - 3947
+      - 1888
+      - 4004
+    _id: 9CvnFJc3kbSMZ6BD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2012
+      - 3861
+      - 1966
+      - 3918
+    _id: jycVn7x6eRjUEpCc
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1966
+      - 3861
+      - 2012
+      - 3918
+    _id: 6LWMIqpTOORFIs8p
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1953
+      - 3747
+      - 1907
+      - 3804
+    _id: fy8mY5bP1xIP1ODk
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1907
+      - 3747
+      - 1953
+      - 3804
+    _id: 8aAAsXMxLXPiaeuF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1925
+      - 3659
+      - 1971
+      - 3716
+    _id: sA7CKaFt2yeFyrAj
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1971
+      - 3659
+      - 1925
+      - 3716
+    _id: G5MNnIKni4E0ycjH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2016
+      - 3794
+      - 2062
+      - 3851
+    _id: UOIiDQmEUfvKB3EA
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2062
+      - 3794
+      - 2016
+      - 3851
+    _id: cwnUcCRG5ZrVafQI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2054
+      - 3714
+      - 2100
+      - 3771
+    _id: hHEPD4DBSUA8FG8Y
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2100
+      - 3714
+      - 2054
+      - 3771
+    _id: TENjotKQtQc8rWNC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2072
+      - 3638
+      - 2118
+      - 3695
+    _id: 2w65MIKMhrQ1wvKA
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2118
+      - 3638
+      - 2072
+      - 3695
+    _id: 8pwUJmG0A3HadGws
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2177
+      - 3629
+      - 2223
+      - 3686
+    _id: nuVjOmdygViUyirk
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2223
+      - 3629
+      - 2177
+      - 3686
+    _id: DomdEueAzY8qsXw3
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2090
+      - 3780
+      - 2136
+      - 3837
+    _id: KGUoZQ2JCBiPa1oH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2136
+      - 3780
+      - 2090
+      - 3837
+    _id: 6V1tlRAhPT66AmvI
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2092
+      - 3918
+      - 2138
+      - 3975
+    _id: b11smGu3TTUbpToS
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2138
+      - 3918
+      - 2092
+      - 3975
+    _id: iwsFpJqKCNIwQ2G4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2054
+      - 4048
+      - 2100
+      - 4105
+    _id: 8Puyr2oFTBGc89rU
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2100
+      - 4048
+      - 2054
+      - 4105
+    _id: dWrFDChsbwadDVXb
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1966
+      - 3469
+      - 2012
+      - 3526
+    _id: 8TsNoS3XCEPdD1b4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2012
+      - 3469
+      - 1966
+      - 3526
+    _id: aoksZRa8Ec6hcHjs
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1857
+      - 3364
+      - 1903
+      - 3421
+    _id: H5fdW5XJbaBrTVC5
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1903
+      - 3364
+      - 1857
+      - 3421
+    _id: ugV9WQJDfZZ1hkq8
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1682
+      - 3249
+      - 1636
+      - 3306
+    _id: f3kq4GEjWmje5BPu
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1636
+      - 3249
+      - 1682
+      - 3306
+    _id: G6ZT0MI1sXsG2VgF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1651
+      - 3165
+      - 1697
+      - 3222
+    _id: Y8bB6xjo5QbeQ2gx
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1697
+      - 3165
+      - 1651
+      - 3222
+    _id: nZlPXDzFdAS5AhRK
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1661
+      - 3068
+      - 1707
+      - 3125
+    _id: l2grxE43CXI4LcCc
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1707
+      - 3068
+      - 1661
+      - 3125
+    _id: dvM0wIYpYFtT0a8u
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1670
+      - 3004
+      - 1716
+      - 3061
+    _id: XALWKRw7wRyWKxZ0
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1716
+      - 3004
+      - 1670
+      - 3061
+    _id: 286TL1RjxOV04kmf
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1793
+      - 3091
+      - 1747
+      - 3148
+    _id: eBqOo37ryibiB7tq
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1747
+      - 3091
+      - 1793
+      - 3148
+    _id: 3Wgd1H1TWhkJhPx1
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1845
+      - 3007
+      - 1891
+      - 3064
+    _id: iDLRvVEhr5FQHeDZ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1891
+      - 3007
+      - 1845
+      - 3064
+    _id: wlWBDS1g2j7WHWuj
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1854
+      - 2816
+      - 1900
+      - 2873
+    _id: q070M80WtUT9qPGg
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1900
+      - 2816
+      - 1854
+      - 2873
+    _id: etug48mjX4K9JvvC
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2089
+      - 2777
+      - 2135
+      - 2834
+    _id: OLzA106SunY5OXWH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2135
+      - 2777
+      - 2089
+      - 2834
+    _id: qRqngEC3St7WLpVZ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2100
+      - 2655
+      - 2054
+      - 2712
+    _id: Ju9tCwek52yGJD2t
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2054
+      - 2655
+      - 2100
+      - 2712
+    _id: 53s7GZNYqfrwsbwD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1826
+      - 2587
+      - 1872
+      - 2644
+    _id: YCARvtfmZSR9GdRL
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1872
+      - 2587
+      - 1826
+      - 2644
+    _id: I6iLCvAxPrtThrVE
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1732
+      - 2524
+      - 1778
+      - 2581
+    _id: evQfxJjDpH8INLxL
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1778
+      - 2524
+      - 1732
+      - 2581
+    _id: kM1MldPvT1EwQMYG
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1701
+      - 2531
+      - 1655
+      - 2588
+    _id: gYrnhyzZbhWchapd
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1655
+      - 2531
+      - 1701
+      - 2588
+    _id: 7mDiDoHoAufYMaxk
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1596
+      - 2495
+      - 1642
+      - 2552
+    _id: Kxc1QLZrgf24xoi4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1642
+      - 2495
+      - 1596
+      - 2552
+    _id: vMTszT28RnEEoTun
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1563
+      - 2412
+      - 1609
+      - 2469
+    _id: 1Ij7pZumkWyGxgq7
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1609
+      - 2412
+      - 1563
+      - 2469
+    _id: 2T5M45vuZXCLeizi
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1715
+      - 2443
+      - 1761
+      - 2500
+    _id: OQZHDrEyDDtgQNNH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1761
+      - 2443
+      - 1715
+      - 2500
+    _id: l8pUEARfLB1gOwgi
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1458
+      - 2193
+      - 1412
+      - 2250
+    _id: yriaks7PTVlTgoz1
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1412
+      - 2193
+      - 1458
+      - 2250
+    _id: GupC1QIXn2J8Yp8L
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1363
+      - 2116
+      - 1409
+      - 2173
+    _id: mjfvEeFXAAhBogE0
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1409
+      - 2116
+      - 1363
+      - 2173
+    _id: LSFLVCh1BJflShKM
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1304
+      - 2163
+      - 1350
+      - 2220
+    _id: Z7zW39gd7MOt4N0l
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1350
+      - 2163
+      - 1304
+      - 2220
+    _id: KBcsCLhmwh4TqOfF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1165
+      - 2016
+      - 1119
+      - 2073
+    _id: QR4zraa0dQHFpMAr
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1119
+      - 2016
+      - 1165
+      - 2073
+    _id: AedRsQhDtHkkVgYD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1170
+      - 2078
+      - 1216
+      - 2135
+    _id: kxDfd9ifErxrZx2y
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1216
+      - 2078
+      - 1170
+      - 2135
+    _id: Qvw2jHH1xvURpwaR
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1073
+      - 2109
+      - 1119
+      - 2166
+    _id: cPCTZHe7QXNF1Ujd
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1119
+      - 2109
+      - 1073
+      - 2166
+    _id: JtyUbgkBo0YPDyzK
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1009
+      - 2033
+      - 1055
+      - 2090
+    _id: Qn8GvbVs7eFh39SO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1055
+      - 2033
+      - 1009
+      - 2090
+    _id: BY2THhJte4zmZRmh
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 948
+      - 2054
+      - 994
+      - 2111
+    _id: 4LcUqqajam4tDeW0
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 994
+      - 2054
+      - 948
+      - 2111
+    _id: OmZOa8cI1DKNB5pq
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 855
+      - 1996
+      - 901
+      - 2053
+    _id: NIBP9TCaaZOfhkuZ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 901
+      - 1996
+      - 855
+      - 2053
+    _id: gU2cnwuJtz77fbWc
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 635
+      - 1843
+      - 681
+      - 1900
+    _id: oHBcqvowMFd6d17t
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 681
+      - 1843
+      - 635
+      - 1900
+    _id: yZVJ6Yqa3bE6MTQr
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 872
+      - 1293
+      - 918
+      - 1350
+    _id: MsMsDrMJkBxWxsOB
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 918
+      - 1293
+      - 872
+      - 1350
+    _id: IBPqfjt6pGS1utCv
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 976
+      - 1244
+      - 1022
+      - 1301
+    _id: dSzina8MCXK1NSwh
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1022
+      - 1244
+      - 976
+      - 1301
+    _id: 9T3MV2WVxow1217e
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2186
+      - 1451
+      - 2232
+      - 1508
+    _id: e1Ls0zqU2JBBt5e3
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2232
+      - 1451
+      - 2186
+      - 1508
+    _id: I5j3LI24GUmfaHVO
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2965
+      - 3417
+      - 3011
+      - 3474
+    _id: RlrYpYNgEfTa6ix8
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3011
+      - 3417
+      - 2965
+      - 3474
+    _id: vs9w55RsxpKoZVDV
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2933
+      - 3341
+      - 2979
+      - 3398
+    _id: aXpX6r3G9Q8i9jEd
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2979
+      - 3341
+      - 2933
+      - 3398
+    _id: QbI3YZT4Q2aML4Yg
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3000
+      - 3277
+      - 3046
+      - 3334
+    _id: hzsJ7ZK5KrNR6x8P
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3046
+      - 3277
+      - 3000
+      - 3334
+    _id: lCF1RXtSHAyT25w4
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2988
+      - 3242
+      - 2942
+      - 3299
+    _id: snDkYyMLlHgmfxc7
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2942
+      - 3242
+      - 2988
+      - 3299
+    _id: FYcvfNn31AmP0frK
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3001
+      - 3209
+      - 3047
+      - 3266
+    _id: bA5vQDc84P75bFTn
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3047
+      - 3209
+      - 3001
+      - 3266
+    _id: 435vQr8H6JBMm8tH
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2259
+      - 4343
+      - 2213
+      - 4400
+    _id: vKcPm9kweA64fxtx
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2213
+      - 4343
+      - 2259
+      - 4400
+    _id: 0gn9hDMmZxFiRw4Y
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2325
+      - 4446
+      - 2371
+      - 4503
+    _id: RHIkw24e7qhXRGpJ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2371
+      - 4446
+      - 2325
+      - 4503
+    _id: 4fiTtDjwPsStOt0d
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2386
+      - 4434
+      - 2432
+      - 4491
+    _id: pb6Qxjl5sUeHCxHl
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2432
+      - 4434
+      - 2386
+      - 4491
+    _id: F3TJwktduwWQJSOF
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2370
+      - 4296
+      - 2416
+      - 4353
+    _id: HRikZBNChWgE0Hww
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2416
+      - 4296
+      - 2370
+      - 4353
+    _id: knyIHDDlvn2OG7Zw
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2456
+      - 4401
+      - 2502
+      - 4458
+    _id: eT5I9El9UHTjTawN
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2502
+      - 4401
+      - 2456
+      - 4458
+    _id: jPTxeFSGSiQDVZaa
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2480
+      - 4564
+      - 2526
+      - 4621
+    _id: R7YQrnxsoCvIUZ5Q
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2526
+      - 4564
+      - 2480
+      - 4621
+    _id: mdYswQK5PV5OzSKw
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2590
+      - 4487
+      - 2544
+      - 4544
+    _id: Hoq6tAy0FlZU1rcT
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2544
+      - 4487
+      - 2590
+      - 4544
+    _id: 69tddpvny7s54QF3
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2699
+      - 4242
+      - 2745
+      - 4299
+    _id: pjC3oJY03xTcPOZL
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2745
+      - 4242
+      - 2699
+      - 4299
+    _id: t7T8tKI2sNnb9m9b
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2758
+      - 4252
+      - 2804
+      - 4309
+    _id: MnaykcEzhloleuqD
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2804
+      - 4252
+      - 2758
+      - 4309
+    _id: zf9Gttc9OL1NtDfJ
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3023
+      - 4479
+      - 3069
+      - 4536
+    _id: qpzUVM1R4tRsqLgk
+  - levels:
+      - defaultLevel0000
+    light: 10
+    move: 0
+    sight: 10
+    sound: 10
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3069
+      - 4479
+      - 3023
+      - 4536
+    _id: M7EGeOC55UK582Zm
+lights: []
+drawings:
+  - strokeWidth: 8
+    strokeColor: '#f00000'
+    strokeAlpha: 1
+    bezierFactor: 0
+    fillType: 0
+    fillColor: '#ffffff'
+    fillAlpha: 0.5
+    texture: null
+    fontFamily: ''
+    fontSize: 48
+    textColor: '#f00000'
+    textAlpha: 1
+    elevation: 0
+    levels:
+      - defaultLevel0000
+    interface: true
+    x: 944
+    'y': 2218
+    sort: 0
+    shape:
+      type: p
+      points:
+        - 648.37
+        - 614.2449999999999
+        - -0.0049999999999954525
+        - -0.005000000000109139
+      width: 648
+      height: 614
+      radius: null
+    _id: IDvW6CCM2Y6tRVxO
+    rotation: 0
+    hidden: true
+    locked: true
+    flags: {}
+    name: ''
+    text: Down 30'
+    author: n5OjAJnp1BmPkE7d
+  - strokeWidth: 8
+    strokeColor: '#f00000'
+    strokeAlpha: 1
+    bezierFactor: 0
+    fillType: 0
+    fillColor: '#ffffff'
+    fillAlpha: 0.5
+    texture: null
+    fontFamily: ''
+    fontSize: 48
+    textColor: '#f00000'
+    textAlpha: 1
+    elevation: 0
+    levels:
+      - defaultLevel0000
+    interface: true
+    x: 929.42
+    'y': 2218.9
+    sort: 1
+    shape:
+      type: p
+      points:
+        - -0.0017566606045420485
+        - 56.87828643769717
+        - 22.748243339395458
+        - 0.003286437697170186
+      width: 23
+      height: 57
+      radius: null
+    _id: 6vc1yliigvNhjV0h
+    rotation: 345
+    hidden: true
+    locked: true
+    flags: {}
+    name: ''
+    text: ''
+    author: n5OjAJnp1BmPkE7d
+  - strokeWidth: 8
+    strokeColor: '#f00000'
+    strokeAlpha: 1
+    bezierFactor: 0
+    fillType: 0
+    fillColor: '#ffffff'
+    fillAlpha: 0.5
+    texture: null
+    fontFamily: ''
+    fontSize: 48
+    textColor: '#f00000'
+    textAlpha: 1
+    elevation: 0
+    levels:
+      - defaultLevel0000
+    interface: true
+    x: 959.76
+    'y': 2194.02
+    sort: 1
+    shape:
+      type: p
+      points:
+        - 0.0010936660617062444
+        - 56.87432930900104
+        - 22.751093666061706
+        - -0.0006706909989588894
+      width: 23
+      height: 57
+      radius: null
+    rotation: 255
+    hidden: true
+    locked: true
+    flags: {}
+    name: ''
+    text: ''
+    _id: 8uAoFToERjD5TxaT
+    author: n5OjAJnp1BmPkE7d
+tiles: []
+sounds: []
+regions:
+  - color: '#ccc928'
+    elevation:
+      bottom: 0
+      top: null
+      topInclusive: false
+    levels:
+      - defaultLevel0000
+    restriction:
+      enabled: false
+      type: move
+      priority: 0
+    attachment:
+      token: null
+    visibility: 4
+    highlightMode: shapes
+    displayMeasurements: false
+    hidden: true
+    name: Dark Tunnel
+    _id: rTzO1R81hok8Fa4R
+    shapes:
+      - type: rectangle
+        x: 1183
+        'y': 1456
+        width: 91
+        height: 91
+        gridBased: false
+        hole: false
+        anchorX: 0
+        anchorY: 0
+        rotation: 0
+    behaviors:
+      - name: Enter Tunnel
+        type: teleportToken
+        _id: W8SznezY9mYyj41u
+        system:
+          destinations:
+            - ...BBMQnY8ZEqwTZrdO.Region.fbqfu55Wj87qSi52
+          placement: random
+          snap: true
+          choice: true
+          revealed: false
+          dialog:
+            revealed: null
+            unrevealed: null
+          transition:
+            type: null
+            duration: 1500
+        disabled: false
+        flags: {}
+        _stats:
+          coreVersion: '14.370'
+          systemId: ose
+          systemVersion: 3.5.0
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
+    locked: false
+    ownership:
+      default: 0
+    flags: {}
+    _shapeConstraints: null
+  - color: '#2845cc'
+    elevation:
+      bottom: 0
+      top: null
+      topInclusive: false
+    levels:
+      - defaultLevel0000
+    restriction:
+      enabled: false
+      type: move
+      priority: 0
+    attachment:
+      token: null
+    visibility: 4
+    highlightMode: shapes
+    displayMeasurements: false
+    hidden: true
+    name: Giant Ape Head External
+    _id: imarSH8FaMVGIQS2
+    shapes:
+      - type: rectangle
+        x: 2366
+        'y': 3913
+        width: 91
+        height: 91
+        gridBased: false
+        hole: false
+        anchorX: 0
+        anchorY: 0
+        rotation: 0
+    behaviors:
+      - name: Enter Giant Ape Head
+        type: teleportToken
+        _id: 8pdcE5S5wBvay3xA
+        system:
+          destinations:
+            - ...BBMQnY8ZEqwTZrdO.Region.dn91b6nwHV1IUZ1F
+          placement: random
+          snap: true
+          choice: true
+          revealed: false
+          dialog:
+            revealed: null
+            unrevealed: null
+          transition:
+            type: null
+            duration: 1500
+        disabled: false
+        flags: {}
+        _stats:
+          coreVersion: '14.370'
+          systemId: ose
+          systemVersion: 3.5.0
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
+    locked: false
+    ownership:
+      default: 0
+    flags: {}
+    _shapeConstraints: null
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+shiftX: 21
+shiftY: 20
+levels:
+  - _id: defaultLevel0000
+    name: The Mud Shrines of Lorgg - Surface
+    background:
+      color: '#ffffff'
+      src: systems/ose/assets/quickstart/mud-shrines-of-lorgg-exterior.webp
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    elevation:
+      bottom: 0
+      top: null
+    foreground:
+      src: null
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    fog:
+      src: null
+    textures:
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+    visibility:
+      levels: []
+    sort: 0
+    flags: {}
+initialLevel: defaultLevel0000
+navOrder: 0
+initial:
+  x: null
+  'y': null
+  scale: null
+transition:
+  type: null
+  duration: 1500
+  activeOnly: false
+playlist: null
+playlistSound: null
+journal: null
+journalEntryPage: null
+weather: ''
+active: false
