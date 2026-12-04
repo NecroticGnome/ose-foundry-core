@@ -38,6 +38,25 @@ You may also copy the manifest link below and paste it into the manifest link in
 https://github.com/NecroticGnome/ose-foundry-content/releases/latest/download/module.json
 ```
 
+## Quick-Start Adventure
+
+The system includes the _Old-School Essentials Quick-Start_.
+
+_Return to the roots of fantasy adventure! Glory, wonder, and doom await!_
+
+- 7 ready-to-play characters.
+- A complete dungeon, The Mud Shrines of Lorgg.
+- An introduction to the Plains of Gnaron campaign setting, including a beautiful full-colour regional map.
+- The basic rules for dungeons, encounters, and magic.
+
+Import it from the **Official Content** tab of the **Welcome Screen** (Game Settings sidebar), or from the **Old-School Essentials Quick-Start** Adventure compendium.
+
+<p align="center">
+  <img alt="The Mud Shrines of Lorgg with its keyed areas" src="docs/images/quickstart-dungeon.webp" width="32%" />
+  <img alt="The character sheet tour" src="docs/images/quickstart-tour.webp" width="32%" />
+  <img alt="The Plains of Gnaron gazetteer" src="docs/images/quickstart-gazetteer.webp" width="32%" />
+</p>
+
 ## Your Support
 
 If you use this system and want to show your appreciation, here are a few things you can do.
@@ -69,7 +88,7 @@ If you speak a non-English language, [Join the ose project on Crowdin](https://c
 
 ## Open Game Content Used Under License
 
-See [LICENSE.OGL](/LICENSE.OGL) file.
+See [LICENSE.OGL](/LICENSE.OGL) file. Excludes the Quick-Start content.
 
 ## Trademarks Used Under License
 
@@ -79,7 +98,11 @@ Old-School Essentials is a trademark of Necrotic Gnome. The trademark and Old-Sc
 
 ## Code Used Under License
 
-See [LICENSE.GPL](/LICENSE.GPL) file.
+See [LICENSE.GPL](/LICENSE.GPL) file. Excludes the Quick-Start content.
+
+## Quick-Start Content Used Under License
+
+See [LICENSE.QUICKSTART](/LICENSE.QUICKSTART) file.
 
 ## Artwork Used Under License
 

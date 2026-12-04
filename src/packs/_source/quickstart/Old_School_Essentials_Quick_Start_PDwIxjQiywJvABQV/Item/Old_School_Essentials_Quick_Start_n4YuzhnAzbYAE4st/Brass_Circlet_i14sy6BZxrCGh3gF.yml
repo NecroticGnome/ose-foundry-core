@@ -1,0 +1,33 @@
+_id: i14sy6BZxrCGh3gF
+name: Brass Circlet
+type: item
+img: icons/commodities/treasure/crown-gold-laurel-wreath.webp
+system:
+  description: <p>A brass circlet.</p>
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 25
+  containerId: ''
+  treasure: true
+  tags: []
+  equipped: false
+  save: ''
+  pattern: white
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

@@ -1,0 +1,50 @@
+_id: c7p6pflRWs5mwCJK
+name: Mud Sword of Lorgg
+type: weapon
+img: icons/weapons/swords/scimitar-guard-gold.webp
+system:
+  description: >-
+    <p>A magical sword with a gilded hilt in the shape of a curled tentacle and
+    a slender, curved blade of green metal.</p><p><strong>Bonus:</strong> +1 to
+    attack and damage rolls.</p><p><strong>Killed victims:</strong> Are
+    transformed into baked-mud statues.</p>
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 0
+  containerId: ''
+  treasure: true
+  tags: []
+  equipped: false
+  save: ''
+  pattern: white
+  range:
+    short: 0
+    medium: 0
+    long: 0
+  damage: 1d8
+  bonus: 1
+  slow: false
+  missile: false
+  melee: true
+  counter:
+    value: 1
+    max: 1
+  itemslots: 1
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

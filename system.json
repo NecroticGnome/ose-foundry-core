@@ -33,7 +33,22 @@
   ],
   "esmodules": ["dist/ose.js"],
   "styles": ["dist/ose.css"],
-  "packs": [],
+  "packs": [
+    {
+      "name": "quickstart",
+      "label": "Old-School Essentials Quick-Start",
+      "path": "dist/packs/quickstart",
+      "type": "Adventure",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Old-School Essentials",
+      "sorting": "m",
+      "packs": ["quickstart"]
+    }
+  ],
   "languages": [
     {
       "lang": "en",

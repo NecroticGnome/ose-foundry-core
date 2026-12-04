@@ -1,0 +1,113 @@
+{
+  "Core": {
+    "ose-advancedfantasytome": {
+      "name": "Old-School Essentials: Premium Game",
+      "description": "An advanced game with a rich selection of character options, magic, monsters and treasures.",
+      "img": "covers/ose-advancedfantasytome.webp"
+    },
+    "classicfantasycompendium": {
+      "name": "Classic Fantasy Compendium",
+      "description": "Open Game Content from Old-School Essentials Classic Fantasy SRD.",
+      "img": "covers/classicfantasycompendium.webp"
+    }
+  },
+  "Adventures": {
+    "ose-theholeintheoak": {
+      "name": "The Hole in the Oak for Old-School Essentials",
+      "description": "<p>A hole in an old oak tree leads characters down to a maze of twisting, root-riddled passageways, the chambers of an ancient wizard-complex, and the banks of an underground river where once a reptile cult built their temples.</p><p><strong>A classic expedition into the Mythic Underworld for characters of 1st to 2nd level.</strong></p>",
+      "img": "covers/ose-theholeintheoak.webp"
+    },
+    "ose-theincandescentgrottoes": {
+      "name": "The Incandescent Grottoes for Old-School Essentials",
+      "description": "<p>A bubbling stream cascades into a hole in the earth, leading to a series of underground watercourses and scintillating grottoes. Adventurers who delve within may discover odd mosses and fungi, a ruined temple complex, and the lair of a crystal-eating dream dragon.</p><p><strong>A classic expedition into the Mythic Underworld for characters of 1st to 2nd level.</strong></p>",
+      "img": "covers/ose-theincandescentgrottoes.webp"
+    },
+    "ose-wintersdaughter": {
+      "name": "Winter's Daughter for Old-School Essentials",
+      "description": "<p>The tomb of an ancient hero, lost in the tangled depths of the woods. A ring of standing stones, warded by the sinister Drune cult. A fairy princess who watches with timeless patience from beyond the veil of the mortal. A forgotten treasure that holds the key to her heart.</p><p><strong>A romantic fairy tale dungeon adventure for characters of 1st to 2nd level.</strong></p>",
+      "img": "covers/ose-wintersdaughter.webp"
+    },
+    "ose-hallsofthebloodking": {
+      "name": "Halls of the Blood King for Old-School Essentials",
+      "description": "<p>With the rising of the Blood Moon, the accursed abode of the Blood King returns to this world. The lord of all vampires comes to claim the blood that is owed to him. His halls contain treasures and secrets that would make any ambitious adventurer abandon reason and caution to seek them out. Will you risk your soul for gold and glory in the Halls of the Blood King?</p><p><strong>A fantasy horror adventure for characters of 3rd to 5th level.</strong></p>",
+      "img": "covers/ose-hallsofthebloodking.webp"
+    },
+    "ose-theisleoftheplangentmage": {
+      "name": "The Isle of the Plangent Mage for Old-School Essentials",
+      "description": "<p>An idyllic cove harbours deep secrets. Magic and sound are entwined harmoniously, while dark things lurking in the depths rise to explore new avenues through previously locked portals. Adventurers will be changed as they explore the depths of the Undertower, unlock strange musical puzzles, and reveal the glorious treasures of the Isle of the Plangent Mage.</p><p><strong>A fantasy adventure of sonic wonder for characters of 3rd to 5th level.</strong></p>",
+      "img": "covers/ose-theisleoftheplangentmage.webp"
+    },
+    "ose-holymountainshaker": {
+      "name": "Holy Mountain Shaker for Old-School Essentials",
+      "description": "<p>Thunder and quake have come to the old town. Towers crumble, homes tumble, the quick become the dead. What omen could be more obvious? The Pharaoh Fish under the mountain is displeased. This God must be propitiated. Brave heroes must venture to buy the city's salvation. At the very least, the Town Council needs to appear in control and send some 'expert adventurers' into the depths.</p><p><strong>A fantasy pointcrawl adventure for characters of 5th to 6th level.</strong></p>",
+      "img": "covers/ose-holymountainshaker.webp"
+    },
+    "ose-adventure-anthology1": {
+      "name": "Adventure Anthology I for Old-School Essentials",
+      "description": "<p>Four short adventures for Old-School Essentials, each crafted by a leading old-school writer. PCs’ search for gold and glory will take them from disease-ridden sewers and bejeweled vaults, to sinister temples and to the deep void of space.</p><ul><li><strong>The Jeweler’s Sanctum (level 1–3):</strong> Delve into the abandoned workshop of a jeweler-magician.</li><li><strong>Curse of the Maggot God (level 2–3):</strong> Brave the sewer lair of a maggot-worshiping heretic.</li><li><strong>The Sunbathers (level 3):</strong> Uncover the dark secrets of the accursed temple of Lethe.</li><li><strong>The Comet That Time Forgot (level 9+):</strong> Escape from a doomed comet hurtling through space.</li></ul>",
+      "img": "covers/ose-adventure-anthology1.webp"
+    },
+    "ose-adventure-anthology2": {
+      "name": "Adventure Anthology II for Old-School Essentials",
+      "description": "<p>Four short adventures for Old-School Essentials, each crafted by a leading old-school writer. PCs’ search for gold and glory will take them from musty barrow mounds and gnomish shrines, to sinister cathedrals and accursed stepwells.</p><ul><li><strong>Barrow of the Bone Blaggards (level 1–3):</strong> Unearth the necromantic secrets of a freshly opened barrow mound.</li><li><strong>Shrine of the Oozing Serpent (level 1–3):</strong> Delve into the slime-filled lair of a grease dragon and her amphibious minions.</li><li><strong>Cathedral of the Crimson Death (level 4–6):</strong> Defeat an evil death cult and their plans for necrotic world domination.</li><li><strong>The Ravener’s Ghat (level 6–8):</strong> Explore the accursed ruins of an ancient rakshasa’s temple.</li></ul>",
+      "img": "covers/ose-adventure-anthology2.webp"
+    },
+    "ose-quick-delve-1-milk": {
+      "name": "Old School Essentials Quick Delve #1 - Milk",
+      "description": "<p>Beneath the mountain, a lake of milk hides a delicious secret. Here, merfolk confectioners craft the most exquisite chocolate truffles in existence—until production mysteriously halts. Now, shady merchants peddle cheap imitations, claiming they come from the same source. Can characters uncover the truth and confront the wicked Chocolatier and her sinister sweets?</p><p><strong>A phantasmagoric dungeon crawl for characters of 2nd to 4th level. Designed for 1–2 sessions of play. Perfect for side quests, one-shots, and conventions.</strong></p>",
+      "img": "covers/ose-quick-delve-1-milk.webp"
+    },
+    "ose-quick-delve-2-the-grotesques-grotto": {
+      "name": "Quick Delve #2 - The Grotesques' Grotto",
+      "description": "<p>When an earthquake unseals the long-buried temple of the wild god Iakos, whispers of visions and ancient treasure draw witch hunters and adventurers alike. Four royal witch hunters entered and never returned. Now the way lies open. Dare characters brave the delirium-haunted ruin, discover the witch hunters’ fate, and claim what lies within?</p><p><strong>A Quick Delve adventure designed for 1–2 sessions of play, perfect for side quests, one-shots, and conventions! Suitable for around six characters of 2nd–4th level.</strong></p>",
+      "img": "covers/ose-quick-delve-2-the-grotesques-grotto.webp"
+    },
+    "ose-quick-delve-3-against-the-horselord": {
+      "name": "Old School Essentials Quick Delve #3 - Against The Horselord",
+      "description": "<p>A cruel warlord hoards horses and power at the edge of the wilds. His castle brims with treasure, terror, and twisted secrets. Can players infiltrate the Horselord’s stronghold, overcome its treacherous occupants, and liberate the borderlands from this tyrant’s reign?</p><p><strong>A stronghold infiltration scenario for characters of 5th to 7th level. Designed for 1–2 sessions of play. Perfect for side quests, one-shots, and conventions.</strong></p>",
+      "img": "covers/ose-quick-delve-3-against-the-horselord.webp"
+    },
+    "ose-quick-delve-4-shadows-and-flesh": {
+      "name": "Old School Essentials Quick Delve #4 - Shadows and Flesh",
+      "description": "<p>The shattered remains of the arch-wizard Rakius's tower have long stood silent—until now. Gnoll fugitives seeking refuge have unwittingly unleashed the restless horrors that linger in the ruin. Can players unravel the wizard's forgotten doom and escape his labs with arcane treasures and their souls intact?</p><p><strong>A Quick Delve adventure designed for 1–2 sessions of play, perfect for side quests, one-shots, and conventions. Suitable for around six characters of 2nd–3rd level.</strong></p>",
+      "img": "covers/ose-quick-delve-4-shadows-and-flesh.webp"
+    }
+  },
+  "Supplements": {
+    "ose-rogues-gallery-1": {
+      "name": "Old-School Essentials Rogues Gallery I",
+      "description": "A selection of 21 pre-generated 1st level characters for use in all old-school campaigns. Perfect for one-shots or for quickly introducing new players.",
+      "img": "covers/ose-rogues-gallery-1.webp"
+    },
+    "ose-carcasscrawler1": {
+      "name": "OSE: Carcass Crawler Issue One",
+      "description": "<ul><li><strong>New classes:</strong> Six new character classes. The acolyte, the gargantua (demihuman class), the goblin (demihuman class), the hephaestan (demihuman class), the kineticist, and the mage.</li><li><strong>New races:</strong> Three new character races. The gargantua, the goblin, and the hephaestan.</li><li><strong>Black powder weapons:</strong> Complete rules for introducing renaissance-style black powder firearms into your game.</li><li><strong>Fighter combat talents:</strong> Optional rules to give fighters a little extra mechanical perk.</li><li><strong>d6 thief skills:</strong> An optional alternative system for thief skills.</li><li><strong>Adjudicating thief skills:</strong> Optional guidelines for adjudicating the use of thief skills and attempts by other characters to perform similar tasks.</li></ul>",
+      "img": "covers/ose-carcasscrawler1.webp"
+    },
+    "ose-carcasscrawler2": {
+      "name": "OSE: Carcass Crawler Issue Two",
+      "description": "<ul><li><strong>New classes and races:</strong> Two new elf variants. The phase elf and the wood elf.</li><li><strong>Item-based encumbrance system:</strong> A simple system for tracking characters' loads and movement rates, based on the number of items carried. (No more need to add up coins and weights.)</li><li><strong>Town services:</strong> Guidelines and prices for inns, jewellers, money changers, and traders, including a simple optional rule for haggling.</li><li><strong>Hiring retainers:</strong> Tables and extra guidelines for locating and hiring retainers.</li><li><strong>Quick equipment:</strong> A set of tables for expediting character creation by randomly selecting starting gear.</li><li><strong>Energy weapons:</strong> Complete rules for introducing high-tech energy blades and guns into your game, either as alien relics found in long lost treasure hoards or to accompany the sci-fi inspired classes in Carcass Crawler issue 1 (the hephaestan and kineticist).</li><li><strong>Snake cult monsters:</strong> 8 brand new monsters: creepy undead, guardian constructs, and devious serpents.</li><li><strong>The tomb of Aum-Pharath:</strong> A mini-adventure in the trap-filled ruins of a snake cult temple.</li><li><strong>Adjudicating traps:</strong> Advice and optional guidelines for making traps a fun and engaging part of the game.</li></ul>",
+      "img": "covers/ose-carcasscrawler2.webp"
+    },
+    "ose-carcasscrawler3": {
+      "name": "OSE: Carcass Crawler Issue Three",
+      "description": "<ul><li><strong>New classes:</strong> Five new character classes. The beast master, the dragonborn, the mutoid, the mycelian, and the tiefling.</li><li><strong>New races:</strong> Four new character races. The dragonborn, the mutoid, the mycelian, and the tiefling.</li><li><strong>Expanded adventuring gear:</strong> 40 new adventuring gear items to increase adventuring options and character customisation.</li><li><strong>Expanded armour and weapons:</strong> 7 new weapons and 5 new types of armour, inspired by types available in the 1970s Advanced 1st Edition rules and the 1984 Companion rules.</li><li><strong>Woodland monsters:</strong> 8 brand new monsters that lurk in the deep, shadowed glades and sacred groves of ancient forests beyond civilized lands.</li><li><strong>Monster creation guidelines:</strong> Referee guidelines for creating new monsters for Old-School Essentials games. Keep the game fresh (and players on their toes) by devising your own new horrors and foes.</li></ul>",
+      "img": "covers/ose-carcasscrawler3.webp"
+    },
+    "ose-carcasscrawler4": {
+      "name": "OSE: Carcass Crawler Issue Four",
+      "description": "<ul><li><strong>New classes:</strong> Three new character classes. The arcane bard, the halfling hearthsinger, and the halfling reeve.</li><li><strong>Deities of Law, Neutrality, and Chaos:</strong> Four example religions, including new spells available to adherents.</li><li><strong>Terrors of the dark:</strong> 8 new monsters of the deep places of the earth.</li><li><strong>Grimoires:</strong> A selection of arcane grimoires and new spells.</li><li><strong>Strange brews:</strong> Additional details on brewing, purchasing, sampling, and describing potions.</li><li><strong>Noximander's Cave:</strong> A short adventure set in the lair of a shadowmancer.</li></ul>",
+      "img": "covers/ose-carcasscrawler4.webp"
+    },
+    "ose-carcasscrawler5": {
+      "name": "OSE: Carcass Crawler Issue Five",
+      "description": "<ul><li><strong>New classes and races:</strong> Two new character classes and races. The changeling and the ratling.</li><li><strong>Expanded poisons:</strong> Additional descriptive details around the 9 standard poison types, plus 11 new poison types.</li><li><strong>Weapon materials:</strong> Rules for weapons of enhanced or weaker materials (e.g. silver, bone, bronze).</li><li><strong>Magic swords:</strong> Tables and minor magical quirks to add flavour to the bog-standard <em>sword +1</em>.</li><li><strong>Cantrips:</strong> Minor magicks practiced by apprentice arcane spell casters.</li><li><strong>Level 0 characters:</strong> Rules for rolling up level 0 \"normal human\" characters, either for NPC retainers or for use in funnel adventures. Complete with tables of backgrounds and names.</li><li><strong>Lake and river monsters:</strong> 8 new monsters that lurk in freshwater rivers and lakes.</li><li><strong>Up Chaos River:</strong> A short adventure where PCs must travel up a chaos-infested river to save the local village. Suitable for use as a funnel adventure for a group of level 0 characters.</li></ul>",
+      "img": "covers/ose-carcasscrawler5.webp"
+    },
+    "ose-carcasscrawler6": {
+      "name": "OSE: Carcass Crawler Issue Six",
+      "description": "<ul><li><strong>New classes:</strong> Two new dwarf demihuman classes: the dwarf brewmaster and dwarf runesmith.</li><li><strong>Deities and cults:</strong> New deities commonly worshipped by dwarf adventurers, including unique spells for their clerics: Assedh, the Rich God; Barg, Lord of Crushing Earth; Ghredga, Lady of Sanctuary.</li><li><strong>Taverns and inns:</strong> Detailed establishments to drop right into your games.</li><li><strong>Tavern games:</strong> Simple rules for three common tavern games, along with guidelines for contests of strength, wits, and more.</li><li><strong>Dungeon flora:</strong> 20 weird plants and fungi that thrive in the Mythic Underworld.</li><li><strong>Dungeon mounts:</strong> 4 new monsters that can be trained as subterranean mounts.</li><li><strong>Elemental monsters:</strong> 8 new elemental monsters.</li><li><strong>The Tavern of Elemental Evil:</strong> A mid-level short adventure by Brad Kerr, set in a malfunctioning magical forge complex that lies long-forgotten in a tavern cellar.</li></ul>",
+      "img": "covers/ose-carcasscrawler6.webp"
+    }
+  }
+}

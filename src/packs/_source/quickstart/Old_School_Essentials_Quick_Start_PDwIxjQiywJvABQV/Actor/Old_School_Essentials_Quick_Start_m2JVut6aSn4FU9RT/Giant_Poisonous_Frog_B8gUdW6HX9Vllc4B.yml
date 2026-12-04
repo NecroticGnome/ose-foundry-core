@@ -1,0 +1,204 @@
+_id: B8gUdW6HX9Vllc4B
+name: Giant Poisonous Frog
+type: monster
+img: systems/ose/assets/quickstart/tokens/letter-f.webp
+folder: m2JVut6aSn4FU9RT
+sort: 0
+system:
+  retainer:
+    enabled: false
+    loyalty: 0
+    wage: ''
+  hp:
+    hd: 1d8
+    value: 4
+    max: 4
+  ac:
+    value: 7
+    mod: 0
+  aac:
+    value: 12
+    mod: 0
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  saves:
+    death:
+      value: 12
+    wand:
+      value: 13
+    paralysis:
+      value: 14
+    breath:
+      value: 15
+    spell:
+      value: 16
+  movement:
+    base: 90
+    value: ''
+  initiative:
+    value: 0
+    mod: 0
+  languages:
+    value: []
+  details:
+    biography: >-
+      <p>Brightly coloured giant frogs (3′ long). Lurk in warm pools or damp
+      caverns.</p><p>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.AvE6Lh5zTKJK5UrP]</p>
+    alignment: Neutral
+    xp: '16'
+    specialAbilities: '0'
+    treasure:
+      table: ''
+      type: ''
+    appearing:
+      d: ''
+      w: ''
+    morale: '9'
+    movement: 90′ (30′)
+  attacks: ''
+  config: {}
+prototypeToken:
+  name: Giant Poisonous Frog
+  displayName: 20
+  actorLink: false
+  disposition: -1
+  displayBars: 20
+  bar1:
+    attribute: hp
+  lockRotation: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: WVOk9f1wZjgtlYVc
+    name: Bite
+    type: weapon
+    sort: 400000
+    flags: {}
+    img: icons/skills/melee/swords-parry-block-blue.webp
+    effects: []
+    folder: null
+    system:
+      description: 1d4 + poison
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      save: poison
+      equipped: false
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: green
+      damage: 1d4
+      bonus: 0
+      tags: []
+      slow: false
+      missile: false
+      melee: true
+      counter:
+        value: 1
+        max: 1
+      itemslots: 1
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: vMUnCuV03QZhYHo4
+    name: Sticky tongue
+    type: ability
+    sort: 100000
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>Attack up to 15′ away. On a hit, prey (up to dwarf size) is dragged
+        to the mouth and bitten.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: nXNOnbehob6S1xau
+    name: Poison
+    type: ability
+    sort: 100001
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: <p>Save versus poison with a +4 bonus or die in 1d6 turns.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

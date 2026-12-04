@@ -1,0 +1,10591 @@
+_id: BBMQnY8ZEqwTZrdO
+name: The Mud Shrines of Lorgg - Dungeon
+navigation: false
+navName: Dungeon
+folder: FR0bhSsyLmWBZ5JL
+sort: 100000
+thumb: systems/ose/assets/quickstart/mud-shrines-of-lorgg-dungeon-thumb.webp
+width: 3507
+height: 3506
+padding: 0.1
+grid:
+  type: 1
+  size: 86
+  distance: 10
+  units: ft
+  alpha: 0.15
+  color: '#000000'
+  style: solidLines
+  thickness: 1
+tokenVision: true
+fog:
+  mode: 1
+  colors:
+    explored: null
+    unexplored: null
+environment:
+  darknessLevel: 1
+  globalLight:
+    enabled: false
+    alpha: 0.5
+    bright: false
+    color: null
+    coloration: 1
+    luminosity: 0
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    darkness:
+      min: 0
+      max: 1
+  darknessLock: false
+  cycle: true
+  base:
+    hue: 0
+    intensity: 0
+    luminosity: 0
+    saturation: 0
+    shadows: 0
+  dark:
+    hue: 0.7138888888888889
+    intensity: 0
+    luminosity: -0.25
+    saturation: 0
+    shadows: 0
+notes:
+  - _id: hc2ctftmDEpCIsjz
+    entryId: IbNWIIRnug528cWk
+    pageId: CeSqaliLhLTgjJuO
+    x: 1656
+    'y': 3225
+    iconSize: 43
+    text: 1. Giant Ape Head
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: aND6pWMHilgbG7T6
+    entryId: IbNWIIRnug528cWk
+    pageId: b2todTHWJvglyxZZ
+    x: 645
+    'y': 976
+    iconSize: 43
+    text: 2. Murky Sump
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: czRX6KI9Hgz7luwQ
+    entryId: IbNWIIRnug528cWk
+    pageId: PLahk8N26M35XqiM
+    x: 2193
+    'y': 3139
+    iconSize: 43
+    text: 3. Mural
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: zgr2VOd7j3pvxGwS
+    entryId: IbNWIIRnug528cWk
+    pageId: 9GBXn1XfyTmsnOFK
+    x: 1891
+    'y': 2623
+    iconSize: 43
+    text: 4. Hatched Eggs
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: fZWcpqJwsJxH9HJo
+    entryId: IbNWIIRnug528cWk
+    pageId: kUZLe7Ge98OAT8oz
+    x: 2580
+    'y': 2795
+    iconSize: 43
+    text: 5. Muddy Skeletons
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: 6ktYkMq1I7bKrHq7
+    entryId: IbNWIIRnug528cWk
+    pageId: mhZOdGDtVHYbx5Y0
+    x: 2193
+    'y': 2149
+    iconSize: 43
+    text: 6. Temperature Control
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: AmJEOTdFrxkIfWSF
+    entryId: IbNWIIRnug528cWk
+    pageId: husDH1XOnlr7PDrL
+    x: 2021
+    'y': 1591
+    iconSize: 43
+    text: 7. Mud Moat
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: 59NBY2Ks1Q4I6706
+    entryId: IbNWIIRnug528cWk
+    pageId: AvE6Lh5zTKJK5UrP
+    x: 1763
+    'y': 2021
+    iconSize: 43
+    text: 8. Lookout
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: uvAgCIlYqdS6Jixs
+    entryId: IbNWIIRnug528cWk
+    pageId: wEouAkHVnsW3ghNH
+    x: 1161
+    'y': 2193
+    iconSize: 43
+    text: 9. Baths
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: l9BHWXiWNaK1c0qR
+    entryId: IbNWIIRnug528cWk
+    pageId: rbYsSL4mOivNIJv1
+    x: 1333
+    'y': 2623
+    iconSize: 43
+    text: 10. Captive Gnome
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: vyvis1CYoWCwaJx7
+    entryId: IbNWIIRnug528cWk
+    pageId: fhXZX0W1FKpzIALv
+    x: 1547
+    'y': 1373
+    iconSize: 43
+    text: 11. Storage
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: wSas196oGDPi9CC7
+    entryId: IbNWIIRnug528cWk
+    pageId: xHBw70c1O02ItmYr
+    x: 1118
+    'y': 846
+    iconSize: 43
+    text: 12. Gullygug Boss
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: eybF6RLqp7IBwZZN
+    entryId: IbNWIIRnug528cWk
+    pageId: yZNdYO8VIN5Knoez
+    x: 2064
+    'y': 1033
+    iconSize: 43
+    text: 13. Dripstone Cave
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: HN7eHFcxiVUtSUME
+    entryId: IbNWIIRnug528cWk
+    pageId: lTW5ZH4plHpMjY0C
+    x: 2752
+    'y': 903
+    iconSize: 43
+    text: 14. Incubation Chamber
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: GE2fljoH3RVUyoo7
+    entryId: IbNWIIRnug528cWk
+    pageId: nEWfHzkP7BIsOTSH
+    x: 3225
+    'y': 1419
+    iconSize: 43
+    text: 15. Lorggoid’s Lair
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: dh8xyBTO4Eee5U6d
+    entryId: IbNWIIRnug528cWk
+    pageId: fzDB8l3RcDfsN5RP
+    x: 3396
+    'y': 1806
+    iconSize: 43
+    text: 16. Sacred Pools
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: DRxZSbV7ilAotcN4
+    entryId: IbNWIIRnug528cWk
+    pageId: TpxMBdGcKEUSlScc
+    x: 2967
+    'y': 1978
+    iconSize: 43
+    text: 17. Ape Priest Crypt
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: BYM1Kegn1Nz60N6p
+    entryId: IbNWIIRnug528cWk
+    pageId: XshgjH5zrtea5kz3
+    x: 2837
+    'y': 2193
+    iconSize: 43
+    text: 18. Idol of Lorgg
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: QoaBhIvhLEWMi86R
+    entryId: IbNWIIRnug528cWk
+    pageId: HPQtam8Chs3eEceF
+    x: 3397
+    'y': 2536
+    iconSize: 43
+    text: 19. Ancient Vestry
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+  - _id: wnHSE9YOEkTx5iow
+    entryId: IbNWIIRnug528cWk
+    pageId: lkJOQhoKVOcL79s2
+    x: 3139
+    'y': 2881
+    iconSize: 43
+    text: 20. Secret Vault
+    texture:
+      src: icons/svg/book.svg
+      anchorX: 0.5
+      anchorY: 0.5
+      fit: contain
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0
+    fontSize: 32
+    textAnchor: 1
+    global: false
+    flags: {}
+    elevation: 0
+    levels: []
+    sort: 0
+    locked: false
+    fontFamily: ''
+    textColor: '#ffffff'
+    author: n5OjAJnp1BmPkE7d
+tokens:
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: j6PC6MYbTDbdsG6b
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2494
+    'y': 2666
+    elevation: 0
+    sort: 0
+    delta:
+      system:
+        hp:
+          value: 5
+          max: 5
+      _id: GYCgx9d1trdc16ev
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: GU4W5g1wHnl5r0W0
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2408
+    'y': 2666
+    elevation: 0
+    sort: 1
+    delta:
+      system:
+        hp:
+          value: 5
+          max: 5
+      _id: TU595Uw9Nyvxp5Ct
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: 4us8eSSTmIph4fCX
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2494
+    'y': 2494
+    elevation: 0
+    sort: 2
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      _id: F3RQIXtpZefvUg0S
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: 6cH3lktjwQdBucMZ
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2408
+    'y': 2494
+    elevation: 0
+    sort: 3
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      _id: ENbOZLCqJkcyx37d
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: nCvRmEUCD4XXj3C5
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2494
+    'y': 2580
+    elevation: 0
+    sort: 4
+    delta:
+      system:
+        hp:
+          value: 2
+          max: 2
+      _id: VYHHLnDMePOlrZ5M
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Giant Poisonous Frog
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: cAoTvoI5tOTXtDaA
+    actorId: B8gUdW6HX9Vllc4B
+    hidden: false
+    x: 1634
+    'y': 2064
+    elevation: 0
+    sort: 5
+    delta:
+      system:
+        hp:
+          value: 5
+          max: 5
+      _id: LoTQ1XvqOZcaWIFN
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Giant Poisonous Frog
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: LisDYK91A8aybir8
+    actorId: B8gUdW6HX9Vllc4B
+    hidden: false
+    x: 1720
+    'y': 2064
+    elevation: 0
+    sort: 6
+    delta:
+      system:
+        hp:
+          value: 4
+          max: 4
+      _id: 0jP9S96DmQc6oWWW
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Bulba
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: aGvfBWqAutyz5TAo
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1720
+    'y': 2150
+    elevation: 0
+    sort: 7
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      name: Bulba
+      _id: kRVpDhyLrvKCYBfz
+      type: null
+      img: null
+      items:
+        - _id: UR8Bly3NluFa0GLZ
+          name: Whip
+          type: weapon
+          sort: 400000
+          flags: {}
+          img: icons/skills/melee/strike-chain-whip-blue.webp
+          effects: []
+          folder: null
+          system:
+            description: ''
+            autoTags: []
+            manualTags: []
+            quantity:
+              value: 1
+              max: 0
+            weight: 0
+            cost: 0
+            containerId: ''
+            save: ''
+            equipped: false
+            range:
+              short: 0
+              medium: 0
+              long: 0
+            pattern: green
+            damage: 1d2
+            bonus: 0
+            tags: []
+            slow: false
+            missile: false
+            melee: true
+            counter:
+              value: 1
+              max: 1
+            itemslots: 1
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+          ownership:
+            default: 0
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 45
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Attendant
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: tIo57uO3YFrWHoDq
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1032
+    'y': 2064
+    elevation: 0
+    sort: 8
+    delta:
+      system:
+        hp:
+          value: 7
+          max: 7
+      name: Gullygug Attendant
+      _id: wUCKX7SwFy2DPXhx
+      type: null
+      img: null
+      items:
+        - _id: UR8Bly3NluFa0GLZ
+          name: Club
+          type: weapon
+          sort: 400000
+          flags: {}
+          img: icons/skills/melee/swords-parry-block-blue.webp
+          effects: []
+          folder: null
+          system:
+            description: ''
+            autoTags: []
+            manualTags: []
+            quantity:
+              value: 1
+              max: 0
+            weight: 0
+            cost: 0
+            containerId: ''
+            save: ''
+            equipped: false
+            range:
+              short: 0
+              medium: 0
+              long: 0
+            pattern: green
+            damage: 1d4
+            bonus: 0
+            tags: []
+            slow: false
+            missile: false
+            melee: true
+            counter:
+              value: 1
+              max: 1
+            itemslots: 1
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+          ownership:
+            default: 0
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 90
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Attendant
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: QSCDgvSU6AGg7hS0
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1118
+    'y': 1806
+    elevation: 0
+    sort: 9
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      name: Gullygug Attendant
+      _id: lpuLPJzy6bR8G7K6
+      type: null
+      img: null
+      items:
+        - _id: UR8Bly3NluFa0GLZ
+          name: Club
+          type: weapon
+          sort: 400000
+          flags: {}
+          img: icons/skills/melee/swords-parry-block-blue.webp
+          effects: []
+          folder: null
+          system:
+            description: ''
+            autoTags: []
+            manualTags: []
+            quantity:
+              value: 1
+              max: 0
+            weight: 0
+            cost: 0
+            containerId: ''
+            save: ''
+            equipped: false
+            range:
+              short: 0
+              medium: 0
+              long: 0
+            pattern: green
+            damage: 1d4
+            bonus: 0
+            tags: []
+            slow: false
+            missile: false
+            melee: true
+            counter:
+              value: 1
+              max: 1
+            itemslots: 1
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+          ownership:
+            default: 0
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Patron
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: qTURNObplq6F240Y
+    actorId: q2DI6tE5vmv2dUk4
+    hidden: false
+    x: 1032
+    'y': 1892
+    elevation: 0
+    sort: 10
+    delta:
+      system:
+        hp:
+          value: 1
+          max: 1
+      _id: 7XjJd1nPyisVe5NW
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Patron
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: o9IzH7b2VALXsx5c
+    actorId: q2DI6tE5vmv2dUk4
+    hidden: false
+    x: 860
+    'y': 1978
+    elevation: 0
+    sort: 11
+    delta:
+      system:
+        hp:
+          value: 2
+          max: 2
+      _id: SsgH7nc9GugDw5gC
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 116.565051177078
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Patron
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: UmBKgszeRDl1B4wk
+    actorId: q2DI6tE5vmv2dUk4
+    hidden: false
+    x: 1118
+    'y': 1978
+    elevation: 0
+    sort: 12
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      _id: GfWADWerIaFPomGT
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Patron
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: ctxyOHmQwsJxHDG9
+    actorId: q2DI6tE5vmv2dUk4
+    hidden: false
+    x: 946
+    'y': 1978
+    elevation: 0
+    sort: 13
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      _id: 3CDiGZFkGGe4I5sk
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 135
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Patron
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: J2B1mGgA0T6pLVAF
+    actorId: q2DI6tE5vmv2dUk4
+    hidden: false
+    x: 946
+    'y': 1892
+    elevation: 0
+    sort: 14
+    delta:
+      system:
+        hp:
+          value: 5
+          max: 5
+      _id: eK9hQWS63gjO5yI8
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 123.69006752597977
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Bubbo the Gnome
+    displayName: 20
+    actorLink: false
+    disposition: 0
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-b.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: ijRrQxQOW9yDG55l
+    actorId: n058WmCqLyw7pFI0
+    hidden: false
+    x: 1204
+    'y': 2666
+    elevation: 0
+    sort: 15
+    delta:
+      system:
+        hp:
+          value: 6
+          max: 6
+      _id: 7LgsUt1S8OrMlbrg
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Korro the Resplendent
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: tYpQRhAM7qR3nN3v
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1032
+    'y': 946
+    elevation: 0
+    sort: 16
+    delta:
+      system:
+        hp:
+          value: 8
+          max: 8
+      name: Korro the Resplendent
+      _id: UPfYVm0X1GhIhqDG
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 167.47119229084848
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: lWNWLNF23jT0nNyc
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1120
+    'y': 955
+    elevation: 0
+    sort: 17
+    delta:
+      system:
+        hp:
+          value: 8
+          max: 8
+      name: Gullygug Guard
+      _id: ooMZfWI8YexpxzyG
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 347.4711922908485
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: IuYZwS5pyEzmHlYN
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1032
+    'y': 860
+    elevation: 0
+    sort: 18
+    delta:
+      system:
+        hp:
+          value: 7
+          max: 7
+      name: Gullygug Guard
+      _id: 1KYajb6U3TbIbHib
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: zZtu903BeT5fAZor
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1118
+    'y': 860
+    elevation: 0
+    sort: 19
+    delta:
+      system:
+        hp:
+          value: 5
+          max: 5
+      name: Gullygug Guard
+      _id: R94lSAmd2jN0uApC
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: XEB44w0bwAEYLxw9
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1032
+    'y': 1032
+    elevation: 0
+    sort: 20
+    delta:
+      system:
+        hp:
+          value: 4
+          max: 4
+      name: Sleeping Gullygug
+      _id: sXDBPg2IVCou9QUE
+      type: null
+      img: null
+      items: []
+      effects:
+        - name: Unconscious
+          img: icons/svg/unconscious.svg
+          statuses:
+            - unconscious
+          showIcon: 2
+          _id: 5fKaJwZrOXZOUqU0
+          type: base
+          system:
+            changes: []
+          disabled: false
+          start:
+            time: 0
+            combat: null
+            combatant: null
+            initiative: null
+            round: null
+            turn: null
+          duration:
+            value: null
+            units: seconds
+            expiry: null
+            expired: false
+          description: ''
+          origin: null
+          tint: '#ffffff'
+          transfer: false
+          folder: null
+          sort: 0
+          flags: {}
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: jpfaAeCauUtUYWsb
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1118
+    'y': 1032
+    elevation: 0
+    sort: 21
+    delta:
+      system:
+        hp:
+          value: 4
+          max: 4
+      name: Sleeping Gullygug
+      _id: 0c3KpdW95jKbK0jC
+      type: null
+      img: null
+      items: []
+      effects:
+        - name: Unconscious
+          img: icons/svg/unconscious.svg
+          statuses:
+            - unconscious
+          showIcon: 2
+          _id: 7AtMZrja1Cpv3FzR
+          type: base
+          system:
+            changes: []
+          disabled: false
+          start:
+            time: 0
+            combat: null
+            combatant: null
+            initiative: null
+            round: null
+            turn: null
+          duration:
+            value: null
+            units: seconds
+            expiry: null
+            expired: false
+          description: ''
+          origin: null
+          tint: '#ffffff'
+          transfer: false
+          folder: null
+          sort: 0
+          flags: {}
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: AFk8lDFuYxWOmyza
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 1204
+    'y': 946
+    elevation: 0
+    sort: 22
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      name: Sleeping Gullygug
+      _id: YrxWTJSdzZsPp7WK
+      type: null
+      img: null
+      items: []
+      effects:
+        - name: Unconscious
+          img: icons/svg/unconscious.svg
+          statuses:
+            - unconscious
+          showIcon: 2
+          _id: xsVSW7ZnA9dqfCJo
+          type: base
+          system:
+            changes: []
+          disabled: false
+          start:
+            time: 0
+            combat: null
+            combatant: null
+            initiative: null
+            round: null
+            turn: null
+          duration:
+            value: null
+            units: seconds
+            expiry: null
+            expired: false
+          description: ''
+          origin: null
+          tint: '#ffffff'
+          transfer: false
+          folder: null
+          sort: 0
+          flags: {}
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 336.3706222693432
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: 6tUwSkQ7bg7239Pl
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 946
+    'y': 860
+    elevation: 0
+    sort: 23
+    delta:
+      system:
+        hp:
+          value: 2
+          max: 2
+      name: Sleeping Gullygug
+      _id: PxdFeeobrEZhXlup
+      type: null
+      img: null
+      items: []
+      effects:
+        - name: Unconscious
+          img: icons/svg/unconscious.svg
+          statuses:
+            - unconscious
+          showIcon: 2
+          _id: 8I65HbVlHA2foPs7
+          type: base
+          system:
+            changes: []
+          disabled: false
+          start:
+            time: 0
+            combat: null
+            combatant: null
+            initiative: null
+            round: null
+            turn: null
+          duration:
+            value: null
+            units: seconds
+            expiry: null
+            expired: false
+          description: ''
+          origin: null
+          tint: '#ffffff'
+          transfer: false
+          folder: null
+          sort: 0
+          flags: {}
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Gullygug Guard
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: Zg4nzKZaHMfsXws1
+    actorId: 90ySZnq31EUDRQQn
+    hidden: false
+    x: 946
+    'y': 1032
+    elevation: 0
+    sort: 24
+    delta:
+      system:
+        hp:
+          value: 1
+          max: 1
+      name: Sleeping Gullygug
+      _id: 0vKq5muremZGPJln
+      type: null
+      img: null
+      items: []
+      effects:
+        - name: Unconscious
+          img: icons/svg/unconscious.svg
+          statuses:
+            - unconscious
+          showIcon: 2
+          _id: nlMlYIAwncQasGXp
+          type: base
+          system:
+            changes: []
+          disabled: false
+          start:
+            time: 0
+            combat: null
+            combatant: null
+            initiative: null
+            round: null
+            turn: null
+          duration:
+            value: null
+            units: seconds
+            expiry: null
+            expired: false
+          description: ''
+          origin: null
+          tint: '#ffffff'
+          transfer: false
+          folder: null
+          sort: 0
+          flags: {}
+          _stats:
+            coreVersion: '14.370'
+            systemId: ose
+            systemVersion: 3.5.0
+            createdTime: null
+            modifiedTime: null
+            lastModifiedBy: null
+            compendiumSource: null
+            duplicateSource: null
+            exportSource: null
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Lorggoid
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/lorggoid.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: 2pZvyaR55GodgfUD
+    actorId: XEGHsQLZIN3C6Fha
+    hidden: true
+    x: 3280
+    'y': 1154
+    elevation: 0
+    sort: 25
+    delta:
+      system:
+        hp:
+          value: 22
+          max: 22
+      _id: bglInraHRYJmNohg
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 151.44860812703982
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: prh5EIZCfLS0TQ9t
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2752
+    'y': 1806
+    elevation: 0
+    sort: 26
+    delta:
+      system:
+        hp:
+          value: 8
+          max: 8
+      _id: 7Rn7KljpyyoZ07w1
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: qLLYr7PdYYmutveI
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2838
+    'y': 1806
+    elevation: 0
+    sort: 27
+    delta:
+      system:
+        hp:
+          value: 8
+          max: 8
+      _id: kEAg4wrFY3WD8TRQ
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: SgPKmVGiLNAiI95l
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2838
+    'y': 1634
+    elevation: 0
+    sort: 28
+    delta:
+      system:
+        hp:
+          value: 7
+          max: 7
+      _id: 0Bls7qFmYCgCCGXr
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 198.43494882292202
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: W82hVs26aoQWtNhN
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2924
+    'y': 1634
+    elevation: 0
+    sort: 29
+    delta:
+      system:
+        hp:
+          value: 6
+          max: 6
+      _id: 0URgWtdNfhrVuwcx
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 198.43494882292202
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: wLDf2ho0fL4iLwed
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2752
+    'y': 1720
+    elevation: 0
+    sort: 30
+    delta:
+      system:
+        hp:
+          value: 4
+          max: 4
+      _id: 85ST5I1DpYlvk2CC
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: NLKWz2qVNnAxdEjB
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2838
+    'y': 1720
+    elevation: 0
+    sort: 31
+    delta:
+      system:
+        hp:
+          value: 3
+          max: 3
+      _id: EK6Rc0Z8CIq3bT1w
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: RW2sDJIvltJ3L1ON
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2666
+    'y': 1634
+    elevation: 0
+    sort: 32
+    delta:
+      system:
+        hp:
+          value: 2
+          max: 2
+      _id: CTqZCC6x0RSCZzWi
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 180
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Ape Skeletons
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/ape-skeletons.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: YGUeIn77ljaNBLOu
+    actorId: SBhsedDcrJ2ss9Dl
+    hidden: true
+    x: 2666
+    'y': 1892
+    elevation: 0
+    sort: 33
+    delta:
+      system:
+        hp:
+          value: 1
+          max: 1
+      _id: 68L0i4PIryrFaTcK
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+  - name: Nescient Centipede
+    displayName: 20
+    actorLink: false
+    disposition: -1
+    displayBars: 20
+    bar1:
+      attribute: hp
+    lockRotation: true
+    texture:
+      src: systems/ose/assets/quickstart/tokens/letter-c.Token.webp
+      fit: contain
+      anchorX: 0.5
+      anchorY: 0.5
+      scaleX: 1
+      scaleY: 1
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 1
+    height: 1
+    ring:
+      enabled: true
+      subject:
+        scale: 1
+        texture: null
+      colors:
+        ring: null
+        background: null
+      effects: 1
+    _id: cbLka4wOYfycQjjG
+    actorId: JfAwQdS07gNEyNgB
+    hidden: true
+    x: 3268
+    'y': 3010
+    elevation: 0
+    sort: 34
+    delta:
+      system:
+        hp:
+          value: 2
+          max: 2
+      _id: 4dyMnqMg9uwkORIq
+      name: null
+      type: null
+      img: null
+      items: []
+      effects: []
+      flags: {}
+      ownership: null
+    depth: 1
+    level: defaultLevel0000
+    shape: 4
+    locked: false
+    rotation: 0
+    alpha: 1
+    bar2:
+      attribute: null
+    light:
+      negative: false
+      priority: 0
+      alpha: 0.5
+      angle: 360
+      bright: 0
+      color: null
+      coloration: 1
+      dim: 0
+      attenuation: 0.5
+      luminosity: 0.5
+      saturation: 0
+      contrast: 0
+      shadows: 0
+      animation:
+        type: null
+        speed: 5
+        intensity: 5
+        reverse: false
+      darkness:
+        min: 0
+        max: 1
+    sight:
+      enabled: false
+      range: 0
+      angle: 360
+      visionMode: basic
+      color: null
+      attenuation: 0.1
+      brightness: 0
+      saturation: 0
+      contrast: 0
+    detectionModes: {}
+    occludable:
+      radius: 0
+    turnMarker:
+      mode: 1
+      animation: null
+      src: null
+      disposition: false
+    movementAction: null
+    _movementHistory: []
+    _regions: []
+    flags: {}
+walls:
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3371
+      - 2971
+      - 3360
+      - 3026
+    _id: kSJlPaz3vHY80w4T
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3360
+      - 3026
+      - 3327
+      - 3077
+    _id: xCm1XsdF46eEp4eA
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3225
+      - 3121
+      - 3165
+      - 3110
+    _id: BiNyqnHMI7iEIYYP
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3165
+      - 3110
+      - 3118
+      - 3080
+    _id: WDqK2rcXDd1tYIOh
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3085
+      - 3035
+      - 3071
+      - 2976
+    _id: kXKBQ2sETh8Cj3y0
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3071
+      - 2976
+      - 3081
+      - 2916
+    _id: IFJGagaOJ5bGk3bM
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3081
+      - 2916
+      - 3111
+      - 2868
+    _id: BQj0lXMX9XpvGuQd
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3111
+      - 2868
+      - 3157
+      - 2835
+    _id: OvwdslDEYVrrRIK8
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3157
+      - 2835
+      - 3216
+      - 2821
+    _id: bSrXYCGaLJeEhG3U
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3216
+      - 2821
+      - 3253
+      - 2822
+    _id: QcTKxrnzX4ZbmN38
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3386
+      - 2849
+      - 3352
+      - 2886
+    _id: inG3pGWBrQMfh0ZT
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3352
+      - 2886
+      - 3371
+      - 2971
+    _id: clkj6ARxj9pK9u0e
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3118
+      - 3080
+      - 3085
+      - 3035
+    _id: 3N0PFnipFMYmLSNf
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3280
+      - 3108
+      - 3225
+      - 3121
+    _id: 375wg856NUBiVFBj
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3327
+      - 3077
+      - 3280
+      - 3108
+    _id: 1aSNMd3kLXMG5Elr
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3171
+      - 2397
+      - 3333
+      - 2397
+    _id: VF6p8mxrf6eTj3a5
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3623
+      - 2677
+      - 3451
+      - 2677
+    _id: c9Okyjam0ijev4vz
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3623
+      - 2397
+      - 3623
+      - 2677
+    _id: s7Dq6gziDUyIDlDv
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3171
+      - 2677
+      - 3171
+      - 2591
+    _id: 7kO8EBEJ7uiUuuS5
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3161
+      - 2247
+      - 3161
+      - 1914
+    _id: o77N3mck10EB5yhi
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3634
+      - 2247
+      - 3451
+      - 2247
+    _id: p0WfgzU2Spc1wbS8
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3634
+      - 1709
+      - 3634
+      - 2247
+    _id: hwmHz9HX6IC2O2qw
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3161
+      - 1709
+      - 3333
+      - 1709
+    _id: 0bX9J2VQ1Xlb6QSw
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3075
+      - 1097
+      - 3161
+      - 1097
+    _id: Gw0svXASR0q4oxNw
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3634
+      - 1570
+      - 3462
+      - 1570
+    _id: BNInZDKAkI7BKXvj
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3634
+      - 1107
+      - 3634
+      - 1570
+    _id: YWGweYzzr4hwLbpn
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3075
+      - 1570
+      - 3075
+      - 1097
+    _id: sCUFooLZfbwK9hfu
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2741
+      - 2053
+      - 2827
+      - 2053
+    _id: TqeE1iqSrTJerIKd
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3021
+      - 2053
+      - 3021
+      - 2333
+    _id: t6q3wVe91DsKB2tG
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2741
+      - 2333
+      - 2741
+      - 2053
+    _id: CsTqOa6o2PMeK0jO
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3021
+      - 2333
+      - 2946
+      - 2333
+    _id: MedqpJ6Bogy7pW79
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3021
+      - 1623
+      - 3021
+      - 1785
+    _id: uINOrVRSShtvwJ2a
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3021
+      - 1989
+      - 2935
+      - 1989
+    _id: Dd5pLoipqNqgWLzz
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2656
+      - 1989
+      - 2655
+      - 1828
+    _id: IjnLWeJhCIVbaseR
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1967
+      - 2913
+      - 2419
+      - 2913
+    _id: cbsvQ69GaCli25f9
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 2913
+      - 2419
+      - 3006
+    _id: wDL3ooOjZ1FvxeuH
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 3365
+      - 1967
+      - 3365
+    _id: Q5ncCppWJeTTKr1W
+  - levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1967
+      - 3365
+      - 1967
+      - 3279
+    _id: QSfRWgxVHBp3C5uF
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1548
+      - 3161
+      - 1967
+      - 3161
+    _id: bAtaZL8A0j0o039c
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1548
+      - 3161
+      - 1548
+      - 3279
+    _id: O87TUptZ1AnoYNje
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1548
+      - 3279
+      - 1967
+      - 3279
+    _id: YOZPRVlNiIWbTaAS
+  - c:
+      - 1967
+      - 3161
+      - 1967
+      - 3097
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: zqgAEN6TdQon7Edy
+  - c:
+      - 1967
+      - 3097
+      - 1967
+      - 3005
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: LHWqhwvk2vieHQBZ
+    doorSound: ''
+  - c:
+      - 1967
+      - 3005
+      - 1967
+      - 2913
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: wW72clxIBYnAB1UK
+  - c:
+      - 2419
+      - 3006
+      - 2419
+      - 3097
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: UEmDl7vf4AgknZwh
+    doorSound: ''
+  - c:
+      - 2419
+      - 3097
+      - 2419
+      - 3365
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: fgX36ymQ2hqhbgF9
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 2860
+      - 2602
+      - 3010
+    _id: 58aex8YUh2nTeK6a
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 3010
+      - 2580
+      - 3064
+    _id: L1KBjZWBAGnBjGSa
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2580
+      - 3064
+      - 2537
+      - 3096
+    _id: 2IuLYSyE6ecdUtIR
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2483
+      - 2849
+      - 2483
+      - 2946
+    _id: NnFvcGFoexpP64o9
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2483
+      - 2946
+      - 2462
+      - 2978
+    _id: 6Lq2c0PfnivbRHM7
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2462
+      - 2978
+      - 2419
+      - 2978
+    _id: bOlWjfG7bfwhEnXI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 3107
+      - 2483
+      - 3107
+    _id: 0iVR9g9A24LnjPUd
+  - c:
+      - 2483
+      - 3107
+      - 2537
+      - 3096
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: wUqU045pCJbNJ4Es
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 2860
+      - 2688
+      - 2860
+    _id: zQtJ5l7Lvs8ea9vm
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2688
+      - 2860
+      - 2688
+      - 2387
+    _id: 7MzBiZS5IAGdJlTE
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2688
+      - 2387
+      - 2602
+      - 2387
+    _id: WACjusuz9DyfmiI0
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 2387
+      - 2602
+      - 1957
+    _id: ToXEnRYUoNo3dp6e
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 1957
+      - 2419
+      - 1957
+    _id: mhsXtj1U7uIQZowH
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 1957
+      - 2419
+      - 1871
+    _id: RQfSKoLAYunNmQHY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 1871
+      - 2247
+      - 1871
+    _id: jVKfKByIfBd2qqJ1
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2247
+      - 1871
+      - 2247
+      - 1731
+    _id: LXcPhNwIiKfNKQYf
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2247
+      - 1731
+      - 2344
+      - 1731
+    _id: 4nHilpPFXBfIK7CT
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2344
+      - 1731
+      - 2344
+      - 1570
+    _id: aLhfkD77XLOfIv3L
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2344
+      - 1570
+      - 2473
+      - 1570
+    _id: c6JjZPLewTFIHups
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 1570
+      - 2473
+      - 1731
+    _id: YFybFkfo2mgf1sgj
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 1731
+      - 2494
+      - 1774
+    _id: fZFhtrYrbN7ovMpJ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2494
+      - 1774
+      - 2526
+      - 1817
+    _id: UuV0LDUlpQp6MN9w
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2526
+      - 1817
+      - 2580
+      - 1828
+    _id: 86usOHhor0h7uTQZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2580
+      - 1828
+      - 2655
+      - 1828
+    _id: 6wLpsgzd8NZGYGtW
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2301
+      - 2838
+      - 2419
+      - 2860
+    _id: Ak2xcTYrDkA14rzk
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 2860
+      - 2483
+      - 2849
+    _id: 8xS4YNlWE0LrqVEV
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2301
+      - 2838
+      - 2301
+      - 2397
+    _id: uMmfXgYtgRymIa5O
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2301
+      - 2397
+      - 2473
+      - 2387
+    _id: kNBYWiExuDlSPz9p
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 2387
+      - 2473
+      - 2075
+    _id: NUwC19FqHFjs8gez
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 2075
+      - 2419
+      - 2075
+    _id: VPTgfUrcufw7Ucmd
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 2419
+      - 2075
+      - 2419
+      - 1957
+    _id: aVX8uquzDkUmayGq
+    doorSound: ''
+  - c:
+      - 2655
+      - 1699
+      - 2655
+      - 1623
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: B9w4XOqc0ugekLoZ
+  - c:
+      - 2655
+      - 1828
+      - 2655
+      - 1699
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: tJRPLKcPDcpMbWaf
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 2075
+      - 2419
+      - 2236
+    _id: qzlqggJBfveEzOci
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2419
+      - 2236
+      - 2408
+      - 2247
+    _id: 80CK3eCCRAlGLVZ2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2408
+      - 2247
+      - 2032
+      - 2258
+    _id: qQqnXyyNSayGFx5l
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2032
+      - 2258
+      - 1967
+      - 2225
+    _id: BUO3z3I91yEUtGdX
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1967
+      - 2225
+      - 1972
+      - 2091
+    _id: 7fzUaPpflq1K9ZHC
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 2
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 1972
+      - 2091
+      - 1969
+      - 1961
+    _id: C4ROJb96RT88WLpC
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1969
+      - 1961
+      - 1978
+      - 1860
+    _id: Kac7ZzGynzg5vOYU
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1978
+      - 1860
+      - 2075
+      - 1871
+    _id: 0YlpdwaqUp0AjgiW
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2075
+      - 1871
+      - 2150
+      - 1871
+    _id: Kk9HSuNJTEdnGGjv
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 2150
+      - 1871
+      - 2247
+      - 1871
+    _id: vW8V8s2sM5FyTDql
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1924
+      - 2086
+      - 1972
+      - 2091
+    _id: tng0dvCaTUZgbwFn
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1924
+      - 2086
+      - 1903
+      - 2193
+    _id: Qc3b8tCwzkh2lPUh
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1903
+      - 2193
+      - 1903
+      - 2322
+    _id: qS4KTPID88d5eX8g
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1903
+      - 2322
+      - 1806
+      - 2344
+    _id: YOQwYxdmHnN9AJdp
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1806
+      - 2344
+      - 1537
+      - 2322
+    _id: KfjsIUDjh6nxRvZC
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1537
+      - 2322
+      - 1537
+      - 2161
+    _id: sFIuaqYvxTG91UNY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1537
+      - 2161
+      - 1322
+      - 2161
+    _id: vrNDs2u5r7sVzaiC
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1322
+      - 2161
+      - 1322
+      - 2322
+    _id: Prpab4WEsbgZ1QJn
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1322
+      - 2322
+      - 1215
+      - 2333
+    _id: PcdLZzQGqPDA33eB
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1215
+      - 2333
+      - 1054
+      - 2333
+    _id: hFvbSVaNejgrkQYs
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 2
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 1054
+      - 2333
+      - 935
+      - 2333
+    _id: T2RUxviesXpGX3ZD
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 935
+      - 2333
+      - 753
+      - 2333
+    _id: qv7KLRJWvhnN7BWO
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 753
+      - 2333
+      - 753
+      - 2150
+    _id: Hc1nIaPvBRVy0LVb
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 753
+      - 2150
+      - 742
+      - 2096
+    _id: 8s9PRa2XEm7zSH1M
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 742
+      - 2096
+      - 763
+      - 1742
+    _id: 2pnxX2mUP9TQjP9p
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 763
+      - 1742
+      - 591
+      - 1742
+    _id: zdNmDglPr3s43HVU
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 591
+      - 1742
+      - 591
+      - 860
+    _id: ocBL6iYPmI64hVNq
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 591
+      - 860
+      - 710
+      - 860
+    _id: FkQ54DjFsAF4LTJD
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 710
+      - 860
+      - 720
+      - 1613
+    _id: a0pAfiLxD6mZk1Jq
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 720
+      - 1613
+      - 882
+      - 1613
+    _id: 7dXEojLgYdWRVbsy
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 882
+      - 1613
+      - 882
+      - 1688
+    _id: K4TTQQJ5cva70XMU
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 882
+      - 1688
+      - 903
+      - 1709
+    _id: TWWz6I5lMTivk9wA
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 903
+      - 1709
+      - 1097
+      - 1699
+    _id: 7ua1bxm2x1f1yDZ4
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1097
+      - 1699
+      - 1097
+      - 1441
+    _id: nTbzC8hValC58wTC
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1097
+      - 1441
+      - 1365
+      - 1441
+    _id: KP7VLR5CwI1vHep8
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1365
+      - 1441
+      - 1365
+      - 1290
+    _id: HS97Rxy9QjgJoQmj
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1365
+      - 1290
+      - 1204
+      - 1150
+    _id: KZcw34KwchwbgJ26
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1204
+      - 1150
+      - 914
+      - 1150
+    _id: RIhgfEusl3tBudRA
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 914
+      - 1150
+      - 925
+      - 817
+    _id: 5pmKkp0UYGqviZWX
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 925
+      - 817
+      - 1301
+      - 828
+    _id: TQaBoy8b4gmNliep
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1301
+      - 828
+      - 1322
+      - 860
+    _id: JjutiZa0XfZ9dZdv
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1322
+      - 860
+      - 1312
+      - 1043
+    _id: NX6fSeoT60V56jzs
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1312
+      - 1043
+      - 1322
+      - 1097
+    _id: dul1J4It5JzFsmO1
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1322
+      - 1097
+      - 1430
+      - 1183
+    _id: dvGiZTcrWnZqjaXd
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1430
+      - 1183
+      - 1666
+      - 1172
+    _id: EPPgXQpmCBkkjpVe
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1666
+      - 1172
+      - 1699
+      - 1097
+    _id: RpkPoImxRrbvxrTh
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1699
+      - 1097
+      - 1795
+      - 1011
+    _id: XGzcVBg6d6MYVhms
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1795
+      - 1011
+      - 1849
+      - 1011
+    _id: vuJBMaOT7rRUv5Bx
+  - levels:
+      - defaultLevel0000
+    light: 0
+    move: 20
+    sight: 0
+    sound: 0
+    dir: 0
+    door: 1
+    ds: 2
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 1849
+      - 1011
+      - 1849
+      - 1129
+    _id: DL6Jij7x5gMEGyga
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1849
+      - 1129
+      - 1817
+      - 1140
+    _id: LHwnrgFTCr3NVf7t
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1817
+      - 1140
+      - 1752
+      - 1247
+    _id: qlVc4fAuDWl1t9O7
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1752
+      - 1247
+      - 1752
+      - 1570
+    _id: r02oZlwk2rj081Uh
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1752
+      - 1570
+      - 1236
+      - 1570
+    _id: f0DcVA104eW1PDLH
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1236
+      - 1570
+      - 1236
+      - 1709
+    _id: haxBeaYVdfFJXZex
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1236
+      - 1709
+      - 1312
+      - 1709
+    _id: cTzOrnZRsQWKh0dI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1312
+      - 1709
+      - 1333
+      - 1849
+    _id: c08kel2mZ4RfzoRv
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1333
+      - 1849
+      - 1333
+      - 2043
+    _id: ZBvp0RLOeI6EmHHs
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1333
+      - 2043
+      - 1537
+      - 2043
+    _id: q76vKYh124d4ai6j
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1537
+      - 2043
+      - 1537
+      - 1946
+    _id: gvazruQmN1rjDZkY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1537
+      - 1946
+      - 1969
+      - 1961
+    _id: aRrNOoNs9WckXTZn
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1849
+      - 1011
+      - 1881
+      - 968
+    _id: cgQH0rjg95eVoOVi
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 968
+      - 1881
+      - 892
+    _id: ovCvioDW03GxRIzJ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 892
+      - 1935
+      - 828
+    _id: 6VpU1TMNOZFlT5Hy
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1935
+      - 828
+      - 3010
+      - 839
+    _id: H5y5fGebHxAYRRkx
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3010
+      - 839
+      - 3010
+      - 935
+    _id: q7SInIBuwkk2PjI7
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3010
+      - 935
+      - 3279
+      - 935
+    _id: IRqtYeIHQYPEPJrt
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3279
+      - 935
+      - 3333
+      - 1107
+    _id: jujpnIiCScpICaCX
+  - c:
+      - 3333
+      - 1107
+      - 3634
+      - 1107
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: bfUBxC7Mxipdyy14
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1849
+      - 1129
+      - 1881
+      - 1140
+    _id: RwCVXvOey8BdeWNW
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 1140
+      - 1881
+      - 1215
+    _id: 7nc48Mt7jG30ItfL
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 1215
+      - 2268
+      - 1215
+    _id: iJSpGxmqAxkX147Q
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2268
+      - 1215
+      - 2268
+      - 968
+    _id: RmSV8lUlQv6Joaas
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2268
+      - 968
+      - 2473
+      - 968
+    _id: 4ahcH3ikbk0SGRWG
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 968
+      - 2451
+      - 1204
+    _id: H3CsNw8cWS8xeZVZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2451
+      - 1204
+      - 2473
+      - 1376
+    _id: HSC3f805vjFdfvwt
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2473
+      - 1376
+      - 2548
+      - 1398
+    _id: 7E3hiZcccLJmFpv5
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2548
+      - 1398
+      - 2989
+      - 1398
+    _id: Ha16A4CCeyPuUEFf
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2989
+      - 1398
+      - 3032
+      - 1322
+    _id: 71O9gCQiPw5GkvKd
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3032
+      - 1322
+      - 3032
+      - 1064
+    _id: oRjUV8IWMPMOoZah
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3032
+      - 1064
+      - 3161
+      - 1064
+    _id: cvhoiuEVXDFHpQo2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3161
+      - 1064
+      - 3161
+      - 1097
+    _id: 9fa6AFZ8632HIJpr
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2655
+      - 1699
+      - 2602
+      - 1699
+    _id: u0b59PnKQzsqp1pS
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 1699
+      - 2602
+      - 1516
+    _id: LHIosfUcurH6jMtI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2602
+      - 1516
+      - 2580
+      - 1473
+    _id: gVK38jMVDJkeEHCx
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2580
+      - 1473
+      - 2537
+      - 1451
+    _id: zVoaw4wdL95QCNiG
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2537
+      - 1451
+      - 2483
+      - 1441
+    _id: 9EoEPySH0hDhvwvx
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2483
+      - 1441
+      - 2408
+      - 1441
+    _id: Vx6V1TLwxOGkMN6O
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 2408
+      - 1441
+      - 2408
+      - 1570
+    _id: U3KAkHsTCiKqgMgL
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2408
+      - 1441
+      - 2344
+      - 1441
+    _id: 7Y0s727FcbbjzWOr
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2344
+      - 1441
+      - 2344
+      - 1279
+    _id: qauWPaVTv1kPjW8e
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2344
+      - 1279
+      - 2215
+      - 1258
+    _id: U89s6ljH2lgwuggw
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2215
+      - 1258
+      - 1881
+      - 1279
+    _id: yNjKrpbEil3Elsh2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 1279
+      - 1871
+      - 1688
+    _id: ToEZV00CRP4lyhiN
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1871
+      - 1688
+      - 1914
+      - 1742
+    _id: udRN74fCnxP0Ws69
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1914
+      - 1742
+      - 2139
+      - 1742
+    _id: XvSEWM86xNbiwioZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2139
+      - 1742
+      - 2150
+      - 1871
+    _id: XM1A92Ald3o6xwZ1
+  - c:
+      - 2827
+      - 1989
+      - 2656
+      - 1989
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: i4rrWaZRvhAj4B0P
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2827
+      - 1989
+      - 2827
+      - 2053
+    _id: IXKtTQVREchgO0bZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2935
+      - 1989
+      - 2935
+      - 2053
+    _id: a6qYvOrsa8nqHl0v
+  - c:
+      - 2935
+      - 2053
+      - 3021
+      - 2053
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 2vUSN86Tx5cvipK6
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 2827
+      - 2021
+      - 2935
+      - 2021
+    _id: iY6wKPU9E1ZCg8D4
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2827
+      - 2333
+      - 2827
+      - 2526
+    _id: ROkuVJveSbX76F1c
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2827
+      - 2526
+      - 2838
+      - 2559
+    _id: V5kR8WFDux20vU3Z
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2838
+      - 2559
+      - 2870
+      - 2580
+    _id: IQkO54vaQAvc2Rvq
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2870
+      - 2580
+      - 2903
+      - 2591
+    _id: VKM3Tsk2KNTODwqa
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2903
+      - 2591
+      - 3171
+      - 2591
+    _id: aKY38UML3MhHn80A
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2946
+      - 2333
+      - 2946
+      - 2440
+    _id: YAeOJcbLBL8Jfc8v
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2946
+      - 2440
+      - 2956
+      - 2462
+    _id: jern9yY6qb2Saq3G
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2956
+      - 2462
+      - 2989
+      - 2473
+    _id: pxfr6rQmvEtMNP5M
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2989
+      - 2473
+      - 3171
+      - 2473
+    _id: 7BwCFqvMQLSWXnFc
+  - c:
+      - 3333
+      - 2677
+      - 3171
+      - 2677
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: CX2HYZErpu3zVjr6
+  - c:
+      - 3451
+      - 2677
+      - 3333
+      - 2677
+    levels: []
+    light: 0
+    move: 20
+    sight: 0
+    sound: 0
+    dir: 0
+    door: 1
+    ds: 2
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: 8S9MERgFaSKLnf3V
+    doorSound: ''
+  - c:
+      - 2946
+      - 2333
+      - 2827
+      - 2333
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: ZqnpTDjPXJxgpKtf
+    doorSound: ''
+  - c:
+      - 2827
+      - 2333
+      - 2741
+      - 2333
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: KCpj9REYyx4DypKZ
+  - c:
+      - 3171
+      - 2591
+      - 3171
+      - 2473
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: e5m2S7RO3XG8r0TK
+    doorSound: ''
+  - c:
+      - 3171
+      - 2473
+      - 3171
+      - 2397
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: KwSXTt7OSPVTZHNP
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3333
+      - 2247
+      - 3333
+      - 2397
+    _id: v4tQsgVnX1eliB6l
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3451
+      - 2247
+      - 3451
+      - 2397
+    _id: N4Z3ZqbS4L9VzvXL
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3333
+      - 1570
+      - 3333
+      - 1709
+    _id: fseYOlKA4XRtSR5x
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3462
+      - 1570
+      - 3462
+      - 1709
+    _id: ciXwv8C0yPOOeMUP
+  - c:
+      - 3462
+      - 1709
+      - 3634
+      - 1709
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: x1tziX0wL5AuGEJJ
+  - c:
+      - 3333
+      - 1709
+      - 3462
+      - 1709
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: QmFd1ijZPn8H3JPt
+    doorSound: ''
+  - c:
+      - 3462
+      - 1570
+      - 3333
+      - 1570
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: iYtfEvXWjSA9ucLa
+    doorSound: ''
+  - c:
+      - 3333
+      - 1570
+      - 3075
+      - 1570
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: mOSY2Nvw685HeacY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3021
+      - 1785
+      - 3161
+      - 1785
+    _id: kJjyQrko5irVx4cb
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3161
+      - 1914
+      - 3021
+      - 1914
+    _id: vwvL3YQhXMYCEkKn
+  - c:
+      - 3021
+      - 1785
+      - 3021
+      - 1914
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: 9Dn147WiYhn07XLL
+    doorSound: ''
+  - c:
+      - 3021
+      - 1914
+      - 3021
+      - 1989
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 04HKzmyV0P33EzLH
+  - c:
+      - 3161
+      - 1785
+      - 3161
+      - 1709
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 1x56R0kIieSYFND2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1054
+      - 2333
+      - 1075
+      - 2376
+    _id: 3iz3xKtgWHzBBP00
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1075
+      - 2376
+      - 1247
+      - 2462
+    _id: Tk4E8bNtBVGpzlzb
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1247
+      - 2462
+      - 1494
+      - 2462
+    _id: 4M2OG1SdbQ0gn0pN
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1494
+      - 2462
+      - 1494
+      - 2634
+    _id: jmFZV6tZdbRdG1dS
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1494
+      - 2634
+      - 1716
+      - 2641
+    _id: KUqbXRM9pgWjlsLa
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1716
+      - 2641
+      - 1688
+      - 2569
+    _id: vq5bGpOpV2nySxzO
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1688
+      - 2569
+      - 1709
+      - 2387
+    _id: 5DBVz3Od1bWUaNrO
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1709
+      - 2387
+      - 2075
+      - 2376
+    _id: MkCQt8yBYuLBe6q6
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2075
+      - 2376
+      - 2096
+      - 2494
+    _id: aD2GqN0OuazbhaPw
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2107
+      - 2860
+      - 1914
+      - 2860
+    _id: 0QV4SCD95jqkQkv6
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1914
+      - 2860
+      - 1914
+      - 2967
+    _id: 8gfnDTsNGNpucnmV
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1914
+      - 2967
+      - 1935
+      - 2989
+    _id: P5zkQeIj3WN1MnJI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1935
+      - 2989
+      - 1967
+      - 2989
+    _id: 60aDGCH0LCOKCgYX
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 935
+      - 2333
+      - 925
+      - 2376
+    _id: 3ss3QKhA78xOCdy6
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 925
+      - 2376
+      - 946
+      - 2440
+    _id: RKqZxLD5iv36DtPa
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 946
+      - 2440
+      - 1107
+      - 2526
+    _id: p9SoS9YBLOi1Jy5N
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1107
+      - 2526
+      - 1118
+      - 2602
+    _id: Rc1FbNZ1xQUxTt4T
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1118
+      - 2602
+      - 1086
+      - 2645
+    _id: TBidAtXtaT5iDhFv
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1086
+      - 2645
+      - 1118
+      - 2849
+    _id: lo6tMtFvCyPcW1J2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1118
+      - 2849
+      - 1226
+      - 2860
+    _id: qelH9a5xpVHSZPAF
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1226
+      - 2860
+      - 1484
+      - 2849
+    _id: 6ykkgsA173us0TL8
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1484
+      - 2849
+      - 1484
+      - 2774
+    _id: 7vivcqTtYLV31to4
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1484
+      - 2774
+      - 1692
+      - 2774
+    _id: joKwFr5gbbVE6bkF
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1692
+      - 2774
+      - 1704
+      - 2834
+    _id: XeoNzkvgjztTE1yZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1704
+      - 2834
+      - 1731
+      - 2860
+    _id: ea7PSeFESub5hBKY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1731
+      - 2860
+      - 1785
+      - 2870
+    _id: X9cXUQjTJfO9IKnY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1785
+      - 2870
+      - 1795
+      - 3032
+    _id: 8qBYM8dTdnCwyWdl
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1795
+      - 3032
+      - 1828
+      - 3085
+    _id: L1GHtpa8CF4wLYJF
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1828
+      - 3085
+      - 1881
+      - 3118
+    _id: 7T8uLgloK1LNhvER
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 1881
+      - 3118
+      - 1967
+      - 3118
+    _id: Xxm0QQJpOpFBtozf
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 2
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    c:
+      - 1692
+      - 2774
+      - 1716
+      - 2641
+    _id: YHZDBb8tGUZok4zI
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3253
+      - 2822
+      - 3311
+      - 2763
+    _id: MggPGSJETG01xfgU
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3311
+      - 2763
+      - 3333
+      - 2720
+    _id: WOMMkkQql75csZq7
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3333
+      - 2720
+      - 3333
+      - 2677
+    _id: Pl6G7NAQf1o0T2iT
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3386
+      - 2849
+      - 3419
+      - 2806
+    _id: FcDjfLVtV9IjKIWN
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3419
+      - 2806
+      - 3451
+      - 2741
+    _id: l5amksxXWRs0oOtf
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3451
+      - 2741
+      - 3451
+      - 2677
+    _id: s9y6t2sBYhlRhjdv
+  - c:
+      - 2096
+      - 2494
+      - 2086
+      - 2666
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: BdyluEz14XuBoDSL
+  - c:
+      - 2086
+      - 2666
+      - 2107
+      - 2860
+    levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 9RpsK56AnRawT6Fz
+  - c:
+      - 3451
+      - 2397
+      - 3623
+      - 2397
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 5Bt0V39cJrVfsalE
+  - c:
+      - 3333
+      - 2247
+      - 3161
+      - 2247
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    _id: 8N0sixx3R3woD7lB
+  - c:
+      - 3451
+      - 2247
+      - 3333
+      - 2247
+    levels: []
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 1
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation:
+      type: ''
+      texture: null
+      flip: false
+      double: false
+      direction: 1
+      duration: 750
+      strength: 1
+    flags: {}
+    _id: CdpKGcAaGbDlV2Gs
+    doorSound: ''
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2655
+      - 1623
+      - 2677
+      - 1623
+    _id: r9JYDrPMo0ExTTRI
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2677
+      - 1623
+      - 2698
+      - 1591
+    _id: 95eMbSxPeoZsKwMw
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2698
+      - 1591
+      - 2721
+      - 1574
+    _id: YG62y9E8yZoADRyD
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2721
+      - 1574
+      - 2751
+      - 1574
+    _id: wJ69G4sWtp9Noks8
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2751
+      - 1574
+      - 2779
+      - 1593
+    _id: dI0DBIzYV8Q7S2s2
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2779
+      - 1593
+      - 2791
+      - 1618
+    _id: S30xp8nKu0nCFzOP
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2791
+      - 1618
+      - 2805
+      - 1592
+    _id: BInRBnKSoNf9FdZp
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2805
+      - 1592
+      - 2831
+      - 1576
+    _id: JVAdIVJQuWS5YUbz
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2831
+      - 1576
+      - 2861
+      - 1576
+    _id: EmxXyHiAvTxAinVY
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2861
+      - 1576
+      - 2884
+      - 1593
+    _id: xBO26s3ezanaAtyZ
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2884
+      - 1593
+      - 2894
+      - 1619
+    _id: 2r2A0LUYC8YqG35u
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2894
+      - 1619
+      - 2901
+      - 1595
+    _id: WtCkFI4n5XGNCcas
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2901
+      - 1595
+      - 2920
+      - 1576
+    _id: gcwpPskW43Y4QJCs
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2920
+      - 1576
+      - 2964
+      - 1572
+    _id: 9mIDe7fH6NHRmuUa
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2964
+      - 1572
+      - 2992
+      - 1591
+    _id: W4NRVMF84uwf33NG
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 2992
+      - 1591
+      - 3001
+      - 1617
+    _id: dAfsXwg4is0rtOUH
+  - levels:
+      - defaultLevel0000
+    light: 20
+    move: 20
+    sight: 20
+    sound: 20
+    dir: 0
+    door: 0
+    ds: 0
+    threshold:
+      light: null
+      sight: null
+      sound: null
+      attenuation: false
+    animation: null
+    flags: {}
+    c:
+      - 3001
+      - 1617
+      - 3021
+      - 1623
+    _id: c58bd6vNIM0b0ucz
+lights: []
+drawings: []
+tiles: []
+sounds: []
+regions:
+  - color: '#2839cc'
+    elevation:
+      bottom: 0
+      top: null
+      topInclusive: false
+    levels:
+      - defaultLevel0000
+    restriction:
+      enabled: false
+      type: move
+      priority: 0
+    attachment:
+      token: null
+    visibility: 4
+    highlightMode: shapes
+    displayMeasurements: false
+    hidden: true
+    name: Tunnel
+    _id: fbqfu55Wj87qSi52
+    shapes:
+      - type: rectangle
+        x: 602
+        'y': 1032
+        width: 104
+        height: 267
+        gridBased: false
+        hole: false
+        anchorX: 0
+        anchorY: 0
+        rotation: 0
+    behaviors:
+      - name: Exit Tunnel
+        type: teleportToken
+        _id: FfirKhoY9FVmpKeL
+        system:
+          destinations:
+            - ...J7NeSU5u9nWSe427.Region.rTzO1R81hok8Fa4R
+          placement: random
+          snap: true
+          choice: true
+          revealed: false
+          dialog:
+            revealed: null
+            unrevealed: null
+          transition:
+            type: null
+            duration: 1500
+        disabled: false
+        flags: {}
+        _stats:
+          coreVersion: '14.370'
+          systemId: ose
+          systemVersion: 3.5.0
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
+    locked: false
+    ownership:
+      default: 0
+    flags: {}
+    _shapeConstraints: null
+  - color: '#29cc28'
+    elevation:
+      bottom: 0
+      top: null
+      topInclusive: false
+    levels:
+      - defaultLevel0000
+    restriction:
+      enabled: false
+      type: move
+      priority: 0
+    attachment:
+      token: null
+    visibility: 4
+    highlightMode: shapes
+    displayMeasurements: false
+    hidden: true
+    name: Giant Ape Head Stairs
+    _id: dn91b6nwHV1IUZ1F
+    shapes:
+      - type: rectangle
+        x: 1720
+        'y': 3182
+        width: 258
+        height: 86
+        gridBased: false
+        hole: false
+        anchorX: 0
+        anchorY: 0
+        rotation: 0
+    behaviors:
+      - name: Climb Stairs
+        type: teleportToken
+        _id: hjfe6Vk6GA7QKlCZ
+        system:
+          destinations:
+            - ...J7NeSU5u9nWSe427.Region.imarSH8FaMVGIQS2
+          placement: random
+          snap: true
+          choice: true
+          revealed: false
+          dialog:
+            revealed: null
+            unrevealed: null
+          transition:
+            type: null
+            duration: 1500
+        disabled: false
+        flags: {}
+        _stats:
+          coreVersion: '14.370'
+          systemId: ose
+          systemVersion: 3.5.0
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
+    locked: false
+    ownership:
+      default: 0
+    flags: {}
+    _shapeConstraints: null
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+shiftX: 52
+shiftY: 72
+levels:
+  - _id: defaultLevel0000
+    name: The Mud Shrines of Lorgg - Dungeon
+    background:
+      color: '#ffffff'
+      src: systems/ose/assets/quickstart/mud-shrines-of-lorgg-dungeon.webp
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    elevation:
+      bottom: 0
+      top: null
+    foreground:
+      src: null
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    fog:
+      src: null
+    textures:
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+    visibility:
+      levels: []
+    sort: 0
+    flags: {}
+initialLevel: defaultLevel0000
+navOrder: 0
+initial:
+  x: null
+  'y': null
+  scale: null
+transition:
+  type: null
+  duration: 1500
+  activeOnly: false
+playlist: null
+playlistSound: null
+journal: null
+journalEntryPage: null
+weather: ''
+active: false

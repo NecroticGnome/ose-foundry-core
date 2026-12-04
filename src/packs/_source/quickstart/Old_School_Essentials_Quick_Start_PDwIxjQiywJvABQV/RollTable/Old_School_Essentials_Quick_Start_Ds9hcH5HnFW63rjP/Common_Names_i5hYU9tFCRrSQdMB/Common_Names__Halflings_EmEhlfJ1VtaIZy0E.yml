@@ -1,0 +1,199 @@
+_id: EmEhlfJ1VtaIZy0E
+name: 'Common Names: Halflings'
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 1d8
+replacement: true
+displayRoll: true
+folder: i5hYU9tFCRrSQdMB
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: wTzMTAQQwupvWc2o
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Bartle</p>
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: wlPeNRzyetCZroA1
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Brandy</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: ERkwO3zBrqeme1X5
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Fizzo</p>
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: mnRzFIrJ7mZA6SfK
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Gobber</p>
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: I9Wzxtkjm1NHVYgM
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Jingo</p>
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: uW5FmKOsS7owPHAm
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Nelwin</p>
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: iloWWOLR2eHroAQ1
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Quink</p>
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: WAetEd679zjWr2n6
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Twilly</p>
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

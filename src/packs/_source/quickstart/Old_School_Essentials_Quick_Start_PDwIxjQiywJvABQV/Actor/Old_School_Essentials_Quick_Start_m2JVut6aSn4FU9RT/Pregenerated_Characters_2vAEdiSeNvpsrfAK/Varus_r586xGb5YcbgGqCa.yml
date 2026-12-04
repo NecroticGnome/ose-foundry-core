@@ -1,0 +1,531 @@
+_id: r586xGb5YcbgGqCa
+name: Varus
+type: character
+img: systems/ose/assets/quickstart/art/players-10-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Cleric
+    title: Human warrior-priest with holy power against the undead
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Human warrior-priest with holy power against the
+      undead</em></p><p>After your family of pig farmers was slain by lizardfolk
+      raiders, you were adopted by the cult of the Black Alderman. Raised in the
+      Micmar Ossuary, you were educated in funerary rites and the indexing of
+      notable bones. You now travel the world seeking the skulls of legendary
+      beasts and historic people as offerings to your temple. In spare moments,
+      you practise the art of mask-carving, seeking to replicate the visages of
+      lost heroes.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.jhCNDe7D1xtillgu]{Varus—Cleric}</p>
+    xp:
+      share: 100
+      next: 1500
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 9
+      bonus: 0
+    int:
+      value: 11
+      bonus: 0
+    wis:
+      value: 13
+      bonus: 0
+    dex:
+      value: 12
+      bonus: 0
+    con:
+      value: 8
+      bonus: 0
+    cha:
+      value: 13
+      bonus: 0
+  hp:
+    hd: 1d6
+    value: 5
+    max: 5
+  saves:
+    death:
+      value: 11
+    wand:
+      value: 12
+    paralysis:
+      value: 14
+    breath:
+      value: 16
+    spell:
+      value: 15
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 2
+    sd: 1
+    ft: 1
+    hn: 1
+    ld: 1
+    fg: 1
+  languages:
+    value:
+      - Common
+  spells:
+    '1':
+      max: 0
+    enabled: false
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Varus
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/varus.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: aEeGSuIqyPd5Mo7B
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>All plus shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 1CVygoR7AeKPzymh
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: >-
+        <p>Club, mace, sling, staff, war hammer. (Holy edicts forbid clerics to
+        use sharp slashing or stabbing weapons)</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: OBeq3hPzv0oYpzf8
+    name: Turning the undead
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 3000
+    system:
+      description: >-
+        <p>Brandish your holy symbol to drive away undead monsters. Roll 2d6,
+        trying to equal or beat a target number depending on the type of undead
+        monster: skeleton: 7, zombie: 9, ghoul: 11. On a success, targeted
+        undead flee from the area and will not harm you. The number affected
+        depends on the type of undead monster: 2d6 skeletons, 1d6 zombies or
+        ghouls</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: lhpjyRqHcrkcoDb0
+    name: Use divine magic items
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: <p>You can use holy magic items such as spell scrolls</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: hLrKJZKMNWFaBQTF
+    name: Religious tenets
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 5000
+    system:
+      description: >-
+        <p>You must collect a tooth from defeated foes. For particularly worthy
+        foes, you must collect the whole skull</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: fA4mNxGB7XoIlB0Y
+    name: Plate mail
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Studded with teeth</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 3
+      aac:
+        value: 16
+      type: heavy
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 7p9QAc6jbuoDLf78
+    name: Shield
+    type: armor
+    img: icons/equipment/shield/heater-steel-worn.webp
+    sort: 2000
+    system:
+      description: <p>Painted with a skull</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 1
+      aac:
+        value: 1
+      type: shield
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: P4mm1MXBpbKNK8aO
+    name: Mace
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>Skull shaped</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: true
+      missile: false
+      slow: false
+      save: ''
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: BxmID5pOGVanUv5A
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 4000
+    system:
+      description: <p>Black leather</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: PUxYjdG6nwokpcMo
+    name: Holy symbol
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>Silver skull</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: HQycXlbv4AYGwhLm
+    name: Torches
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>6 (burn for 1 hour)</p>
+      quantity:
+        value: 6
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: tsDrGcPRYvkJ1oTc
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Gw4g3W64UhNgP4QO
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 8000
+    system:
+      description: ''
+      quantity:
+        value: 18
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

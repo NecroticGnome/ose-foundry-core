@@ -1,0 +1,362 @@
+_id: XEGHsQLZIN3C6Fha
+name: Lorggoid
+type: monster
+img: systems/ose/assets/quickstart/art/referees-16-1.webp
+folder: m2JVut6aSn4FU9RT
+sort: 0
+system:
+  retainer:
+    enabled: false
+    loyalty: 0
+    wage: ''
+  hp:
+    hd: 5d8
+    value: 22
+    max: 22
+  ac:
+    value: 5
+    mod: 0
+  aac:
+    value: 14
+    mod: 0
+  thac0:
+    value: 15
+    bba: 4
+    mod:
+      missile: 0
+      melee: 0
+  saves:
+    death:
+      value: 12
+    wand:
+      value: 13
+    paralysis:
+      value: 14
+    breath:
+      value: 15
+    spell:
+      value: 16
+  movement:
+    base: 120
+    value: ''
+  initiative:
+    value: 0
+    mod: 0
+  languages:
+    value: []
+  details:
+    biography: >-
+      <p>Giant (15′ long), amphibious, mud-covered cephalopod-like monsters with
+      elongated bodies covered in wiry brown fur. Four 10′-long barbed tentacles
+      stretch from the head, surrounding a snapping beak full of sharp
+      teeth.</p><p>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.nEWfHzkP7BIsOTSH]</p>
+    alignment: Chaotic
+    xp: '300'
+    specialAbilities: '0'
+    treasure:
+      table: ''
+      type: ''
+    appearing:
+      d: ''
+      w: ''
+    morale: '9'
+    movement: 120′ (40′)
+  attacks: ''
+  config: {}
+prototypeToken:
+  name: Lorggoid
+  displayName: 20
+  actorLink: false
+  disposition: -1
+  displayBars: 20
+  bar1:
+    attribute: hp
+  lockRotation: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/lorggoid.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: OCTs8nj0GsMNogcK
+    name: Beak
+    type: weapon
+    sort: 400000
+    flags: {}
+    img: icons/skills/melee/swords-parry-block-blue.webp
+    effects: []
+    folder: null
+    system:
+      description: ''
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      save: ''
+      equipped: false
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: green
+      damage: 1d8
+      bonus: 0
+      tags: []
+      slow: false
+      missile: false
+      melee: true
+      counter:
+        value: 1
+        max: 1
+      itemslots: 1
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: 30SqKJehoB8dOqv5
+    name: Tentacle
+    type: weapon
+    sort: 400001
+    flags: {}
+    img: icons/skills/melee/swords-parry-block-blue.webp
+    effects: []
+    folder: null
+    system:
+      description: ''
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      save: ''
+      equipped: false
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: green
+      damage: 1d4
+      bonus: 0
+      tags: []
+      slow: false
+      missile: false
+      melee: true
+      counter:
+        value: 4
+        max: 4
+      itemslots: 1
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: K8ezcahyJh4JVRqd
+    name: Acid spit
+    type: weapon
+    sort: 400002
+    flags: {}
+    img: icons/skills/melee/swords-parry-block-blue.webp
+    effects: []
+    folder: null
+    system:
+      description: ''
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      save: ''
+      equipped: false
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: blue
+      damage: 3d6
+      bonus: 0
+      tags: []
+      slow: false
+      missile: true
+      melee: true
+      counter:
+        value: 1
+        max: 1
+      itemslots: 1
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: JlWm17CZbU3tPFvM
+    name: Attack routines
+    type: ability
+    sort: 100000
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>Each round, a lorggoid can attack either with its beak and 4
+        tentacles, or with its acid spit.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: cegrkBsB7BZCAtMI
+    name: Immunities
+    type: ability
+    sort: 100001
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>Unharmed by poison, fire, and heat (including magical fire and
+        boiling mud).</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: AukcOaSpuknv53yJ
+    name: Acid spit
+    type: ability
+    sort: 100002
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>3 times per day. Range 30′. Victim may save versus breath for half
+        damage.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+  - _id: pw7PAM9StCCLwVw3
+    name: Attacking the tentacles
+    type: ability
+    sort: 100003
+    flags: {}
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    effects: []
+    folder: null
+    system:
+      description: >-
+        <p>AC 16, 6hp each. If reduced to 0hp, a tentacle can no longer attack.
+        If all tentacles are killed, the lorggoid dies.</p>
+      save: ''
+      pattern: white
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      tags: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+    ownership:
+      default: 0
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

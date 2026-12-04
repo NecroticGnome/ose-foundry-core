@@ -1,0 +1,40 @@
+_id: WPNU89LdoqGUBMAN
+name: Clay Tablet
+type: item
+img: icons/sundries/documents/document-symbol-triangle-pink.webp
+system:
+  description: >-
+    <p>A fired clay tablet inscribed with a prayer of healing written in
+    primitive Common. If a divine spell caster (e.g. cleric) reads the script
+    aloud, the tablet’s magic heals [[/r 1d6+1]] hit points to the character or
+    another creature they touch. Once the tablet’s magic has been used, the
+    tablet crumbles to dust.</p>
+  autoTags: []
+  manualTags: []
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 0
+  containerId: ''
+  treasure: true
+  isContainer: false
+  tags: []
+  equipped: false
+  itemslots: 0
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null

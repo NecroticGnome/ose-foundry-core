@@ -1,0 +1,135 @@
+_id: Gao8gDByiMWxCqoK
+name: Autumn Weather
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 2d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: zDFArY4QycwgLHKD
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>Sudden, prolonged deluge. Chance of flash floods. (Movement rate is
+      halved.)</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: uKW6Gi240hLCoc4p
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Persistent fog, reduced visibility, prolific dampness.</p>
+    weight: 1
+    range:
+      - 3
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: o4Aik3wGBCbdPtn1
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Overcast, grey skies, mild.</p>
+    weight: 1
+    range:
+      - 6
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: xbDxNsUSoFiBEngX
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Bright sun, mild, with glimpses of summer heat.</p>
+    weight: 1
+    range:
+      - 9
+      - 11
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: SNCsByH4BuCzFGDG
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Early cold snap. Prolonged frigid temperatures without warning.</p>
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

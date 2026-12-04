@@ -1,0 +1,92 @@
+_id: PDwIxjQiywJvABQV
+name: Old-School Essentials Quick-Start
+img: systems/ose/assets/quickstart/art/referees-12-1.webp
+caption: ''
+description: >-
+  <p><em>Return to the roots of fantasy adventure! Glory, wonder, and doom
+  await!</em></p><ul><li>7 ready-to-play characters.</li><li>A complete dungeon,
+  The Mud Shrines of Lorgg.</li><li>An introduction to the Plains of Gnaron
+  campaign setting, including a beautiful full-colour regional map.</li><li>The
+  basic rules for dungeons, encounters, and magic.</li></ul>
+scenes:
+  - Scene/Old_School_Essentials_Quick_Start_FR0bhSsyLmWBZ5JL/The_Mud_Shrines_of_Lorgg___Surface_J7NeSU5u9nWSe427.yml
+  - Scene/Old_School_Essentials_Quick_Start_FR0bhSsyLmWBZ5JL/The_Mud_Shrines_of_Lorgg___Dungeon_BBMQnY8ZEqwTZrdO.yml
+  - Scene/Old_School_Essentials_Quick_Start_FR0bhSsyLmWBZ5JL/The_Plains_of_Gnaron_zpsDKT3AbgYp4MXn.yml
+journal:
+  - JournalEntry/Old_School_Essentials_Quick_Start_6IJnYrnCubruaDiu/Referee_s_Quick_Start_IbNWIIRnug528cWk.yml
+  - JournalEntry/Old_School_Essentials_Quick_Start_6IJnYrnCubruaDiu/Player_s_Quick_Start_8AL5OCFE4obrJmO1.yml
+  - JournalEntry/Old_School_Essentials_Quick_Start_6IJnYrnCubruaDiu/Quick_Start_PDFs_5n44H265xTKr7OCj.yml
+actors:
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Ape_Skeletons_SBhsedDcrJ2ss9Dl.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Gullygug_Patron_q2DI6tE5vmv2dUk4.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Gullygug_Warrior_90ySZnq31EUDRQQn.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Giant_Poisonous_Frog_B8gUdW6HX9Vllc4B.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Bubbo_the_Gnome_n058WmCqLyw7pFI0.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Lorggoid_XEGHsQLZIN3C6Fha.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Nescient_Centipede_JfAwQdS07gNEyNgB.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Varus_r586xGb5YcbgGqCa.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Besmar_P45WP6CI61Bzzjx4.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Dragonfly_kAOpEbsMLInZzQCA.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Korag_SD7uo3EFB01LFQnN.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Erskine_T8OQdvasNrOOPN5q.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Janari_LB5bMKdBVt11bt7C.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/Zorra_RI5Mu87axoCcC70Z.yml
+items:
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Wand_of_Illusion_NjZLhpAB1gVT3FRU.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Folding_Boat_qpRNLql4p0y2UgsF.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Bugbane_tQpMbcMdsMM6nC2j.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Clay_Tablet_WPNU89LdoqGUBMAN.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Mud_Sword_of_Lorgg_c7p6pflRWs5mwCJK.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Uncut_Agate_6n6UcJEoqYJrMzrt.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Silver_Tongue_DrBFyUkdbqSzVZgf.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Giant_Frog_Food_LTTf7uI3SzU6UmXe.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Giant_Poisonous_Frog_Poison_Antidote_zZV5SVxU6nS1IOF7.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Stone_Ape_Head_pH8DeCHAMJOx4jQH.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Dried_Lizard_Snack_wJaJrYly2tYgBuZe.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Purple_Geode_jWEMnEexSI0or8nS.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Brass_Circlet_i14sy6BZxrCGh3gF.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Dusty_Clay_Jar_OBMTjQ9n2jsxckkw.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Chrysolite_OcWxIP4sGG97G2Ue.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Chunk_of_Amber_n0ZMZd9PQ0SDqAdL.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/Silver_Monkey_Statuette_LF0muBW1Atym7g19.yml
+tables:
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Wandering_Monsters_nQIFz1MHvXQWQnvj.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Monster_Reaction_Roll_vDbZ47Pmq3WK6rEh.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Summer_Weather_vpWT5paFTYTeNIdN.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Autumn_Weather_Gao8gDByiMWxCqoK.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Winter_Weather_rAWkgMTbG4P2TVO1.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Spring_Weather_jOj5zlR9SYDfsvz7.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Dwarves_6UZrqVzINZiuzbkS.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Elves_7eB0nrrh792PjstL.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Gnomes_uRqjaCUOEQn3mS5u.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Halflings_EmEhlfJ1VtaIZy0E.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Humans_4UpsVmo1IeaXmEP8.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/Common_Names__Orcs_P887WCaEFHCAn5IV.yml
+folders:
+  - Scene/Old_School_Essentials_Quick_Start_FR0bhSsyLmWBZ5JL/_Folder.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/_Folder.yml
+  - JournalEntry/Old_School_Essentials_Quick_Start_6IJnYrnCubruaDiu/_Folder.yml
+  - Item/Old_School_Essentials_Quick_Start_n4YuzhnAzbYAE4st/_Folder.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/_Folder.yml
+  - Actor/Old_School_Essentials_Quick_Start_m2JVut6aSn4FU9RT/Pregenerated_Characters_2vAEdiSeNvpsrfAK/_Folder.yml
+  - RollTable/Old_School_Essentials_Quick_Start_Ds9hcH5HnFW63rjP/Common_Names_i5hYU9tFCRrSQdMB/_Folder.yml
+combats: []
+macros: []
+cards: []
+playlists: []
+folder: null
+sort: 0
+flags:
+  core:
+    sheetClass: core.AdventureImporterV2
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null
+_key: '!adventures!PDwIxjQiywJvABQV'

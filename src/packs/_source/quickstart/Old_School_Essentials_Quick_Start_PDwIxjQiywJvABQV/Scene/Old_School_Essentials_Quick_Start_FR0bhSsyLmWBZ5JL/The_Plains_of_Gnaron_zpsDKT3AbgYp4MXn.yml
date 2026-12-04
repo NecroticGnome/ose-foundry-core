@@ -1,0 +1,133 @@
+_id: zpsDKT3AbgYp4MXn
+name: The Plains of Gnaron
+navigation: false
+navName: Plains of Gnaron
+folder: FR0bhSsyLmWBZ5JL
+sort: 200000
+thumb: systems/ose/assets/quickstart/plains-of-gnaron-thumb.webp
+width: 3498
+height: 2481
+padding: 0
+grid:
+  type: 4
+  size: 123
+  distance: 6
+  units: mi
+  alpha: 0.2
+  color: '#000000'
+  style: solidLines
+  thickness: 1
+tokenVision: false
+fog:
+  mode: 1
+  colors:
+    explored: null
+    unexplored: null
+environment:
+  darknessLevel: 0
+  globalLight:
+    enabled: true
+    alpha: 0.5
+    bright: false
+    color: null
+    coloration: 1
+    luminosity: 0
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    darkness:
+      min: 0
+      max: 1
+  darknessLock: false
+  cycle: false
+  base:
+    hue: 0
+    intensity: 0
+    luminosity: 0
+    saturation: 0
+    shadows: 0
+  dark:
+    hue: 0.7138888888888889
+    intensity: 0
+    luminosity: -0.25
+    saturation: 0
+    shadows: 0
+notes: []
+tokens: []
+walls: []
+lights: []
+drawings: []
+tiles: []
+sounds: []
+regions: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+shiftX: 0
+shiftY: 0
+levels:
+  - _id: defaultLevel0000
+    name: The Plains of Gnaron
+    background:
+      color: '#ffffff'
+      src: systems/ose/assets/quickstart/art/plains-of-gnaron.webp
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    elevation:
+      bottom: 0
+      top: null
+    foreground:
+      src: null
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    fog:
+      src: null
+    textures:
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+    visibility:
+      levels: []
+    sort: 0
+    flags: {}
+initialLevel: defaultLevel0000
+navOrder: 0
+initial:
+  x: null
+  'y': null
+  scale: null
+transition:
+  type: null
+  duration: 1500
+  activeOnly: false
+playlist: null
+playlistSound: null
+journal: IbNWIIRnug528cWk
+journalEntryPage: vOihgajEZ86tc3nd
+weather: ''
+active: false

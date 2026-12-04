@@ -1,0 +1,139 @@
+_id: vpWT5paFTYTeNIdN
+name: Summer Weather
+img: icons/svg/d20-grey.svg
+description: ''
+formula: 2d6
+replacement: true
+displayRoll: true
+folder: Ds9hcH5HnFW63rjP
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+results:
+  - _id: 0hHvt3VhU8lGZNIh
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>Thunderstorms: Chance of lightning and flash floods.</p><p>Armoured
+      characters travelling during thunderstorms have a [1-in-20](chance:1/20)
+      chance of being struck by lightning ([save versus death](save:death) or
+      die).</p>
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: UA5DGXP3TyPiKrec
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Overcast, occasional light rain.</p>
+    weight: 1
+    range:
+      - 3
+      - 5
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: uz45kZeYj0PoMJoq
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Warm, breezy, some clouds.</p>
+    weight: 1
+    range:
+      - 6
+      - 8
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: V0wEYTDorp1JkvUT
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: <p>Hot direct sun with little relief.</p>
+    weight: 1
+    range:
+      - 9
+      - 11
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null
+  - _id: 1LndTj9OS9F2QFHF
+    type: text
+    name: ''
+    img: icons/svg/d20-black.svg
+    description: >-
+      <p>Heat wave. Sweltering temperatures with no relief. (Movement rate is
+      halved.)</p>
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    documentUuid: null

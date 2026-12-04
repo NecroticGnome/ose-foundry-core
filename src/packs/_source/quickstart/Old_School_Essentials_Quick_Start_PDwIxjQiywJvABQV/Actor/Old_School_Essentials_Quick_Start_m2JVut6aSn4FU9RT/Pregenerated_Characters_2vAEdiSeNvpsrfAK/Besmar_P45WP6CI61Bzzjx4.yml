@@ -1,0 +1,599 @@
+_id: P45WP6CI61Bzzjx4
+name: Besmar
+type: character
+img: systems/ose/assets/quickstart/art/players-12-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Dwarf
+    title: Hardy dwarf warrior experienced in life below ground
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Hardy dwarf warrior experienced in life below ground</em></p><p>You
+      belong to the Stonebreaker clan, a mining family from the fortress-city of
+      Minitol. When your family’s mines were condemned following an infestation
+      of giant worms, you decided to strike out into the world beyond the
+      mountain, seeking fortune and glory. Fascinated by other cultures, you
+      keep a diary of customs you observe, planning to shake up staid Minitol
+      society with strange dances, odd etiquette, and exotic cuisine.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.dI71gBebOQogkCXJ]{Besmar—Dwarf}</p>
+    xp:
+      share: 100
+      next: 2200
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 11
+      bonus: 0
+    int:
+      value: 9
+      bonus: 0
+    wis:
+      value: 10
+      bonus: 0
+    dex:
+      value: 9
+      bonus: 0
+    con:
+      value: 17
+      bonus: 0
+    cha:
+      value: 11
+      bonus: 0
+  hp:
+    hd: 1d8
+    value: 9
+    max: 9
+  saves:
+    death:
+      value: 8
+    wand:
+      value: 9
+    paralysis:
+      value: 10
+    breath:
+      value: 13
+    spell:
+      value: 12
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 2
+    sd: 1
+    ft: 2
+    hn: 2
+    ld: 2
+    fg: 1
+  languages:
+    value:
+      - Common
+      - Dwarvish
+      - Gnomish
+      - Goblin
+      - Kobold
+  spells:
+    '1':
+      max: 0
+    enabled: false
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Besmar
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/besmar.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: nqbs3wv2zrn2UmZu
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>All plus shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Wb4fQoyZyPyD9aQW
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: <p>All except longbows and two-handed swords</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: BmzAC6FKqMbr0BzT
+    name: Find construction tricks
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 3000
+    system:
+      description: >-
+        <p>2-in-6. Notice new construction, moving walls, and sloping passages
+        when searching</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d6
+      rollType: below
+      rollTarget: 2
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: NEBgr3MH7bZNwo5h
+    name: Infravision
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: <p>See heat patterns in the dark up to 60′ away</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: XcRm0RuG8EIsohHS
+    name: Chain mail
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Bronze</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 5
+      aac:
+        value: 14
+      type: heavy
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: pmcBuvre3HRq0gVA
+    name: Shield
+    type: armor
+    img: icons/equipment/shield/heater-steel-worn.webp
+    sort: 2000
+    system:
+      description: <p>Round, wooden</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 1
+      aac:
+        value: 1
+      type: shield
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: bTBNSMiFME5Me7IF
+    name: Spear
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>Winged head</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: true
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 20
+        medium: 40
+        long: 60
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: D0lcvVLEI05CWrJI
+    name: Hand axe
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 4000
+    system:
+      description: <p>Inscribed with Dwarvish runes—“Cutter” and “Ripper”</p>
+      quantity:
+        value: 2
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: true
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 10
+        medium: 20
+        long: 30
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: hrL84TU6pAa2Aa9a
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>Bulky</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: rIwypCkAuvqlJ7pb
+    name: Hammer and iron spikes
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>12</p>
+      quantity:
+        value: 12
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: dWrgySiBPnriqNad
+    name: Waterskin
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>Sloshing with half a pint of dwarven spirits</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: UR3EXEuivSvY6EY5
+    name: Rations
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>7 days (mushrooms and goat cheese)</p>
+      quantity:
+        value: 7
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: GacW1ATsPCViAVEF
+    name: Torches
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 9000
+    system:
+      description: <p>4 (burn for 1 hour)</p>
+      quantity:
+        value: 4
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: sPFIJ89qhttIM5PN
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 10000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: dGFYw9P5TKjL0qJK
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 11000
+    system:
+      description: ''
+      quantity:
+        value: 10
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

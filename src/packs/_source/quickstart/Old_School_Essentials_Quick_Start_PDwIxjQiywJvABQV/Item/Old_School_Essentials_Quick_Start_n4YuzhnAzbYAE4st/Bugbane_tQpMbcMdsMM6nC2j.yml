@@ -1,0 +1,52 @@
+_id: tQpMbcMdsMM6nC2j
+name: Bugbane
+type: weapon
+img: icons/weapons/polearms/spear-flared-green.webp
+system:
+  description: >-
+    <p>A spear with a spade-shaped head that glows with a faint green light.
+    Abstract forms that resemble compound insect eyes and petal-like wings are
+    carved into the dark wood of its haft.</p><p><strong>Bonus:</strong> +1 to
+    attack and damage rolls.</p><p><strong>Against insects:</strong> Deals an
+    additional [[/r 1d6]] fire damage.</p>
+  autoTags: []
+  manualTags: []
+  quantity:
+    value: 1
+    max: 0
+  weight: 0
+  cost: 0
+  containerId: ''
+  save: ''
+  equipped: false
+  range:
+    short: 20
+    medium: 40
+    long: 60
+  pattern: white
+  damage: 1d6
+  bonus: 1
+  tags: []
+  slow: false
+  missile: true
+  melee: true
+  counter:
+    value: 1
+    max: 1
+  itemslots: 1
+effects: []
+folder: n4YuzhnAzbYAE4st
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null

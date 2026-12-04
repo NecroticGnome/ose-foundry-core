@@ -1,0 +1,572 @@
+_id: T8OQdvasNrOOPN5q
+name: Erskine
+type: character
+img: systems/ose/assets/quickstart/art/players-18-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Halfling
+    title: Halfling adventurer skilled at hiding and knife-throwing
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Halfling adventurer skilled at hiding and
+      knife-throwing</em></p><p>You are a halfling from the Plains of Gnaron.
+      One of the rare few of your folk stricken with wanderlust, you left home
+      at a young age and joined a troupe of travelling entertainers. After years
+      of hard living, buffoonery, and busking for change on the city streets of
+      Sracka, you seek more lucrative business ventures. Adventuring might do,
+      for now, but you see yourself entering high society and becoming a
+      confidant of the Emperor.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.JBi7wjjFkiSkUhTR]{Erskine—Halfling}</p>
+    xp:
+      share: 100
+      next: 2000
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 10
+      bonus: 0
+    int:
+      value: 11
+      bonus: 0
+    wis:
+      value: 8
+      bonus: 0
+    dex:
+      value: 10
+      bonus: 0
+    con:
+      value: 15
+      bonus: 0
+    cha:
+      value: 13
+      bonus: 0
+  hp:
+    hd: 1d6
+    value: 5
+    max: 5
+  saves:
+    death:
+      value: 8
+    wand:
+      value: 9
+    paralysis:
+      value: 10
+    breath:
+      value: 13
+    spell:
+      value: 12
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 2
+    sd: 1
+    ft: 1
+    hn: 2
+    ld: 2
+    fg: 1
+  languages:
+    value:
+      - Common
+      - Halfling
+  spells:
+    '1':
+      max: 0
+    enabled: false
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Erskine
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/erskine.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: M5wiA4smkSgxMsRR
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>All plus shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: WqHJE0lLCwPh79D5
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: >-
+        <p>Club, dagger, hand axe, mace, shortbow, short sword, sling, spear,
+        staff, war hammer</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: BGqh396lA1Vn9qr4
+    name: Defensive bonus
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 3000
+    system:
+      description: <p>+2 Armour Class when attacked by larger than human-sized foes</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: S5kKiT7SBdfbwHD9
+    name: Hiding
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: >-
+        <p>Vanish from sight. Chance of success depends on environment: 90% in
+        woods/undergrowth, 33% in dungeons when motionless in a shadowy area.
+        (The Referee’s Quick-Start has guidance on adjudicating use of this
+        skill)</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: IW1c7EZDpDqCnJh0
+    name: Missile attacks
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 5000
+    system:
+      description: <p>+1 to attack rolls with all missile weapons</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: wk3JX3O3qQEIDRAu
+    name: Chain mail
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Hidden under patchwork clothes</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 5
+      aac:
+        value: 14
+      type: heavy
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Hxw2yEOCYMg0YIMC
+    name: Shield
+    type: armor
+    img: icons/equipment/shield/heater-steel-worn.webp
+    sort: 2000
+    system:
+      description: <p>Round, painted like a target</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 1
+      aac:
+        value: 1
+      type: shield
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: LE7suRaFDbaMjn4E
+    name: Short sword
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>Slender, for swallowing</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: true
+      missile: false
+      slow: false
+      save: ''
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: wJp3nqwCSh8bCjiW
+    name: Dagger
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 4000
+    system:
+      description: <p>For juggling</p>
+      quantity:
+        value: 3
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d4
+      bonus: 0
+      melee: true
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 10
+        medium: 20
+        long: 30
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: zeLNWRu1Bq6XNxY2
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>Patched up</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: bu3TAhvqOysyPYOs
+    name: Torches
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>3 (burn for 1 hour), also for juggling</p>
+      quantity:
+        value: 3
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: ewECdPZ24agq0c2d
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: Vm9NX51EmOv4lGFn
+    name: Rations
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>7 days (honey cakes, cheese, dried berries)</p>
+      quantity:
+        value: 7
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: BHqN8I09QQTpDGPQ
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 9000
+    system:
+      description: ''
+      quantity:
+        value: 12
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

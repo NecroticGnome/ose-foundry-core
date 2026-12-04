@@ -1,0 +1,784 @@
+_id: RI5Mu87axoCcC70Z
+name: Zorra
+type: character
+img: systems/ose/assets/quickstart/art/players-22-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Thief
+    title: Human skulker, cat burglar, and treasure-finder extraordinaire
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Human skulker, cat burglar, and treasure-finder
+      extraordinaire</em></p><p>A native of the trade city of Micmar, you were
+      forced to skip town after you were caught trying to steal a priceless
+      heirloom from a powerful merchant family. After a narrow escape, you
+      decided to lie low and join up with a party of adventurers for work. You
+      hope to one day amass enough wealth to leave the thieving business behind
+      and build a comfortable manor somewhere, with a lavishly stocked wine
+      cellar and pantry.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.bVPGFbvbKQriIbTP]{Zorra—Thief}</p>
+    xp:
+      share: 100
+      next: 1200
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 12
+      bonus: 0
+    int:
+      value: 10
+      bonus: 0
+    wis:
+      value: 9
+      bonus: 0
+    dex:
+      value: 13
+      bonus: 0
+    con:
+      value: 12
+      bonus: 0
+    cha:
+      value: 9
+      bonus: 0
+  hp:
+    hd: 1d4
+    value: 4
+    max: 4
+  saves:
+    death:
+      value: 13
+    wand:
+      value: 14
+    paralysis:
+      value: 13
+    breath:
+      value: 16
+    spell:
+      value: 15
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 2
+    sd: 1
+    ft: 1
+    hn: 2
+    ld: 2
+    fg: 1
+  languages:
+    value:
+      - Common
+  spells:
+    '1':
+      max: 0
+    enabled: false
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Zorra
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/zorra.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: Bl0uEJkAzSyS5RL2
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>Leather armour, no shields</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: j8o0bPuBS9WdSeJS
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: <p>All</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: z6rlqzy5iiuqKeCZ
+    name: Back-stab
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 3000
+    system:
+      description: >-
+        <p>+4 bonus to attack rolls and double damage when attacking an unaware
+        opponent from behind</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: AxG2nJkZMcJzGSbm
+    name: Climb sheer surfaces
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: <p>87% chance of climbing sheer surfaces without tools</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 87
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: HpSsMw9X11HCuY3P
+    name: Find/remove treasure traps
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 5000
+    system:
+      description: >-
+        <p>10% chance of finding or disabling small, fiddly traps (e.g. on locks
+        or handles)</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 10
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: jlup0h6JfqhaWWb2
+    name: Hide in shadows
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 6000
+    system:
+      description: <p>10% chance of hiding when shadows are the only cover</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 10
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: I3o7s2t2pUyFbV8N
+    name: Move silently
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 7000
+    system:
+      description: <p>20% chance of moving without sound</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 20
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: ICO59OfIkds16HnK
+    name: Open locks
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 8000
+    system:
+      description: <p>15% chance of picking a lock using thieves’ tools</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 15
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 7rL6aSYypBnZriSs
+    name: Pick pockets
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 9000
+    system:
+      description: >-
+        <p>20% chance of filching from someone’s pocket. On a roll of above 40,
+        the victim notices</p>
+      pattern: transparent
+      requirements: ''
+      roll: 1d100
+      rollType: below
+      rollTarget: 20
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 6hrlk95MlETSkwr1
+    name: Leather armour
+    type: armor
+    img: icons/equipment/chest/breastplate-banded-steel.webp
+    sort: 1000
+    system:
+      description: <p>Battered</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      ac:
+        value: 7
+      aac:
+        value: 12
+      type: light
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 5FEUEWlbeSWMfiG7
+    name: Short sword
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 2000
+    system:
+      description: <p>Curved</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: true
+      missile: false
+      slow: false
+      save: ''
+      range:
+        short: 0
+        medium: 0
+        long: 0
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: q1d2xrDB0sSrMKGn
+    name: Dagger
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 3000
+    system:
+      description: <p>One in boot</p>
+      quantity:
+        value: 3
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d4
+      bonus: 0
+      melee: true
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 10
+        medium: 20
+        long: 30
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: qPejBY4fSblcmpwh
+    name: Shortbow
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 4000
+    system:
+      description: <p>20 arrows</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d6
+      bonus: 0
+      melee: false
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 50
+        medium: 100
+        long: 150
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: F2wwDpxLnPbliAtL
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>Black leather</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: OHg4jDWaVIAlmBO0
+    name: 50′ rope
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>With grappling hook</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: wGWx0YRrzm60UC98
+    name: Crowbar
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>Engraved with skulls and crossbones</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: OxhfDky31Iv6OxWr
+    name: Lantern
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>Jet black</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: cD2BcpGu2rbQo4T0
+    name: Oil flasks
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 9000
+    system:
+      description: <p>2 (burn for 4 hours)</p>
+      quantity:
+        value: 2
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: yRuFQHShpRKtD1QK
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 10000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: XKmiqTawzNmOJ94Y
+    name: Thieves’ tools
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 11000
+    system:
+      description: <p>Wrapped in snakeskin</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: jhE4PGw47QxLO1uf
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 12000
+    system:
+      description: ''
+      quantity:
+        value: 12
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null

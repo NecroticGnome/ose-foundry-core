@@ -1,0 +1,549 @@
+_id: LB5bMKdBVt11bt7C
+name: Janari
+type: character
+img: systems/ose/assets/quickstart/art/players-20-1.webp
+folder: 2vAEdiSeNvpsrfAK
+sort: 0
+system:
+  details:
+    class: Magic-User
+    title: Human magician wielding magic and a brace of daggers
+    level: 1
+    alignment: ''
+    biography: >-
+      <p><em>Human magician wielding magic and a brace of daggers</em></p><p>An
+      orphan from Sracka’s mercantile middle city, you were nurtured in the ways
+      of magic by local potion mongers, amulet hawkers, and fortune tellers.
+      After learning what you could on the streets, you decided to study the
+      mystic arts your own way, leaving the big city to travel the world in
+      search of tomes of ancient power and wondrous magical hats. You aim to
+      become the foremost purveyor of enchanted headgear in all the
+      Imperium.</p>
+    notes: <p>@UUID[JournalEntry.8AL5OCFE4obrJmO1.JournalEntryPage.LrfyvHVCOlYWR3nD]{Janari—Magic-User}</p>
+    xp:
+      share: 100
+      next: 2500
+      value: 0
+      bonus: 0
+  scores:
+    str:
+      value: 7
+      bonus: 0
+    int:
+      value: 13
+      bonus: 0
+    wis:
+      value: 11
+      bonus: 0
+    dex:
+      value: 12
+      bonus: 0
+    con:
+      value: 12
+      bonus: 0
+    cha:
+      value: 12
+      bonus: 0
+  hp:
+    hd: 1d4
+    value: 3
+    max: 3
+  saves:
+    death:
+      value: 13
+    wand:
+      value: 14
+    paralysis:
+      value: 13
+    breath:
+      value: 16
+    spell:
+      value: 15
+  thac0:
+    value: 19
+    bba: 0
+    mod:
+      missile: 0
+      melee: 0
+  exploration:
+    od: 1
+    sd: 1
+    ft: 1
+    hn: 1
+    ld: 1
+    fg: 1
+  languages:
+    value:
+      - Common
+      - Orcish
+  spells:
+    '1':
+      max: 1
+    enabled: true
+  config:
+    movementAuto: true
+prototypeToken:
+  name: Janari
+  actorLink: true
+  disposition: 1
+  displayName: 30
+  displayBars: 30
+  bar1:
+    attribute: hp
+  lockRotation: true
+  sight:
+    enabled: true
+  texture:
+    src: systems/ose/assets/quickstart/tokens/janari.Token.webp
+    fit: contain
+  width: 1
+  height: 1
+  ring:
+    enabled: true
+    subject:
+      scale: 1
+      texture: null
+items:
+  - _id: 8TaFewtHQKNSkn9s
+    name: Armour training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 1000
+    system:
+      description: <p>None</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: uS0taZRbGXslF72s
+    name: Weapons training
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 2000
+    system:
+      description: <p>Dagger</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: olVlEOIgLzYkNWDF
+    name: Sleep
+    type: spell
+    img: icons/magic/control/hypnosis-mesmerism-swirl.webp
+    sort: 3000
+    system:
+      description: >-
+        <p>Can be cast once a day. Creatures around a point you choose within
+        240′ come under a magical slumber. A total of 2d8 Hit Dice of creatures
+        are affected and fall asleep for 4d4 turns. Creatures with the lowest
+        Hit Dice are affected first. Sleeping creatures can be killed by a
+        single attack with a bladed weapon, and can be awakened with force (e.g.
+        slapping). Undead and creatures of 5 Hit Dice or more are immune. See
+        p32 for magic rules</p>
+      lvl: 1
+      class: Magic-User
+      duration: ''
+      range: ''
+      roll: ''
+      save: ''
+      memorized: 1
+      cast: 1
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: ylLj3RZesTvct7kn
+    name: Use arcane magic items
+    type: ability
+    img: icons/sundries/books/book-tooled-eye-gold-red.webp
+    sort: 4000
+    system:
+      description: <p>You can use magic items such as wands</p>
+      pattern: transparent
+      requirements: ''
+      roll: ''
+      rollType: result
+      rollTarget: 0
+      blindroll: false
+      save: ''
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: ECYGLsvooRnUHkQv
+    name: Dagger
+    type: weapon
+    img: icons/weapons/swords/shortsword-guard-brass.webp
+    sort: 1000
+    system:
+      description: <p>Hidden in the folds of your cloak</p>
+      quantity:
+        value: 7
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      equipped: true
+      damage: 1d4
+      bonus: 0
+      melee: true
+      missile: true
+      slow: false
+      save: ''
+      range:
+        short: 10
+        medium: 20
+        long: 30
+      pattern: transparent
+      tags: []
+      counter:
+        value: 0
+        max: 0
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: c4GF1uxLkjKGISAz
+    name: Backpack
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 2000
+    system:
+      description: <p>Under robes</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: cC08003LKGBa1eom
+    name: Spell book
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 3000
+    system:
+      description: <p>Leather-bound, embroidered eye appears to move</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: qfTkcdx28QOTZ2dl
+    name: Lantern
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 4000
+    system:
+      description: <p>Mysterious purple glass</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: 9hSv8yGifGFJ6Kt3
+    name: Oil flasks
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 5000
+    system:
+      description: <p>2 (burn for 4 hours)</p>
+      quantity:
+        value: 2
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: C9s9yvnj1BoR1f0s
+    name: Tinder box
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 6000
+    system:
+      description: <p>Flint and steel for lighting fires</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: orn2cb9Ccyw8Hhyz
+    name: 50′ rope
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 7000
+    system:
+      description: <p>Braided unicorn hair (fake)</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: XhDyaDlk479ErDMB
+    name: Waterskin
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 8000
+    system:
+      description: <p>2 pints of Sracka Sweet Cider (sewer apples)</p>
+      quantity:
+        value: 2
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: xCaEJduGg2qnj6ZE
+    name: 10′ pole
+    type: item
+    img: icons/sundries/survival/bedroll-blue-red.webp
+    sort: 9000
+    system:
+      description: <p>Wooden, useful for poking things</p>
+      quantity:
+        value: 1
+        max: 0
+      weight: 0
+      cost: 0
+      containerId: ''
+      treasure: false
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+  - _id: OvaFTzt2xSO5dvU0
+    name: Gold pieces
+    type: item
+    img: icons/commodities/currency/coins-plain-stack-gold-yellow.webp
+    sort: 10000
+    system:
+      description: ''
+      quantity:
+        value: 6
+        max: 0
+      weight: 0
+      cost: 1
+      containerId: ''
+      treasure: true
+    effects: []
+    folder: null
+    flags: {}
+    ownership:
+      default: 0
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: ose
+      systemVersion: 3.5.0
+      createdTime: 1796083200000
+      modifiedTime: 1796083200000
+      lastModifiedBy: null
+effects: []
+flags: {}
+ownership:
+  default: 0
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: ose
+  systemVersion: 3.5.0
+  createdTime: 1796083200000
+  modifiedTime: 1796083200000
+  lastModifiedBy: null
