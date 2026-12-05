@@ -6,6 +6,134 @@
   "commit": false,
   "contributors": [
     {
+      "login": "sneat",
+      "name": "Blair McMillan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/293277?v=4",
+      "profile": "https://github.com/sneat",
+      "contributions": [
+        "code",
+        "doc",
+        "maintenance",
+        "review"
+      ]
+    },
+    {
+      "login": "anthonyronda",
+      "name": "Anthony Ronda",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1410433?v=4",
+      "profile": "https://ronda.dev",
+      "contributions": [
+        "code",
+        "maintenance"
+      ]
+    },
+    {
+      "login": "mesfoliesludiques",
+      "name": "U~man",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43685820?v=4",
+      "profile": "https://github.com/mesfoliesludiques",
+      "contributions": [
+        "code",
+        "doc"
+      ]
+    },
+    {
+      "login": "Rughalt",
+      "name": "Antoni Sobkowicz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/802214?v=4",
+      "profile": "http://www.dragonshorn.info",
+      "contributions": [
+        "code",
+        "infra"
+      ]
+    },
+    {
+      "login": "tasandberg",
+      "name": "Tim Sandberg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6488787?v=4",
+      "profile": "https://tasandberg.github.io",
+      "contributions": [
+        "code",
+        "infra",
+        "test",
+        "review"
+      ]
+    },
+    {
+      "login": "JustinFreitas",
+      "name": "Justin Freitas",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7852499?v=4",
+      "profile": "https://www.linkedin.com/in/justinfreitas",
+      "contributions": [
+        "code",
+        "doc",
+        "review"
+      ]
+    },
+    {
+      "login": "Tremah",
+      "name": "Patrick Schäfer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34700917?v=4",
+      "profile": "https://github.com/Tremah",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "NekohimeMusou",
+      "name": "Nekohime",
+      "avatar_url": "https://avatars.githubusercontent.com/u/37454858?v=4",
+      "profile": "https://github.com/NekohimeMusou",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Lavaman369",
+      "name": "Lavaman369",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47902737?v=4",
+      "profile": "https://github.com/Lavaman369",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "kamioftea",
+      "name": "Jeff Horton",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2327261?v=4",
+      "profile": "https://www.jeff-horton.uk",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "apoapostolov",
+      "name": "Apostol Apostolov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4083812?v=4",
+      "profile": "http://www.apostolapostolov.com",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "mdanielak",
+      "name": "mdanielak",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6941778?v=4",
+      "profile": "https://github.com/mdanielak",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Favashi",
+      "name": "Toni Ruiz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16167848?v=4",
+      "profile": "http://toniruiz.es",
+      "contributions": [
+        "translation"
+      ]
+    },
+    {
       "login": "Godforsaken84",
       "name": "Godforsaken84",
       "avatar_url": "https://avatars.githubusercontent.com/u/100036544?v=4",
@@ -227,8 +355,8 @@
     }
   ],
   "contributorsPerLine": 7,
-  "projectName": "ose",
-  "projectOwner": "vttred",
+  "projectName": "ose-foundry-core",
+  "projectOwner": "NecroticGnome",
   "repoType": "github",
   "repoHost": "https://github.com",
   "skipCi": true,
