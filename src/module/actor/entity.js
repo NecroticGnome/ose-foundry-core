@@ -677,12 +677,13 @@ export default class OseActor extends Actor {
 
     const label = game.i18n.localize(`OSE.scores.${score}.long`);
     const rollParts = ["1d20"];
+    const bonus = Number(options.bonus) || 0;
 
     const data = {
       actor: this,
       roll: {
         type: "check",
-        target: actorData.scores[score].value,
+        target: actorData.scores[score].value + bonus,
       },
 
       details: game.i18n.format("OSE.roll.details.attribute", {

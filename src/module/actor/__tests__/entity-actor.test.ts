@@ -731,6 +731,16 @@ export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.
         await actor.delete();
       });
     });
+
+    it("applies an explicit bonus to the target without changing the score", async () => {
+      const actor = (await createMockActor("character")) as OseActor;
+      const target = actor.system.scores.wis.value;
+      await actor.rollCheck("wis", { fastForward: true, bonus: 1 });
+      await waitUntil(() => game.messages?.size === 1);
+      expect(game.messages?.contents[0]?.content).toContain(`(${target + 1} or lower)`);
+      expect(actor.system.scores.wis.value).equal(target);
+      await actor.delete();
+    });
   });
 
   describe("rollHitDice(options)", () => {
