@@ -1,6 +1,14 @@
 import { describe, expect, it } from "vitest";
 import type { ClassLevelRow } from "../progression";
-import { buildSpellPools, casterLevelOf, monsterCasterLevel, type PoolClass, type PoolSpell } from "../spells";
+import {
+  buildSpellPools,
+  casterLevelOf,
+  classSpellLevels,
+  monsterCasterLevel,
+  type PoolClass,
+  type PoolSpell,
+  spellLevels,
+} from "../spells";
 
 const row = (spellSlots: Record<string, number>): ClassLevelRow => ({
   xp: 0,
@@ -96,6 +104,21 @@ describe("buildSpellPools", () => {
     expect(result.assignment).toEqual({ s: "cleric" });
   });
 
+  it("adds effect slots to the first pool with slots at that level", () => {
+    const { pools } = buildSpellPools([cleric, mage], [], { 1: 1 });
+    expect(pools.map((p) => p.slots[1]?.max)).toEqual([2, 2]);
+  });
+
+  it("adds effect slots at a level no pool has to the first pool", () => {
+    const { pools } = buildSpellPools([cleric, mage], [], { 9: 1 });
+    expect(pools.map((p) => p.slots[9]?.max)).toEqual([1, undefined]);
+  });
+
+  it("removes slots for a negative effect, down to 0", () => {
+    const { pools } = buildSpellPools([mage], [], { 1: -5 });
+    expect(pools[0]?.slots[1]?.max).toBe(0);
+  });
+
   it("leaves spells alone when no class has a spell table", () => {
     const witch = cls("w", "Witch", "witch", []);
     const result = buildSpellPools([witch, fighter], [spell("s", 1, "Witch")]);
@@ -130,5 +153,27 @@ describe("monsterCasterLevel", () => {
     expect(monsterCasterLevel(null, "11**")).toBe(11);
     expect(monsterCasterLevel("", "3+1*")).toBe(3);
     expect(monsterCasterLevel(undefined, "")).toBe(0);
+  });
+});
+
+describe("spellLevels", () => {
+  it("lists levels 1 to the given maximum", () => {
+    expect(spellLevels(9)).toEqual(["1", "2", "3", "4", "5", "6", "7", "8", "9"]);
+  });
+  it("defaults to 6 for a missing or invalid maximum", () => {
+    for (const v of [undefined, 0, -2, "x"]) expect(spellLevels(v)).toEqual(["1", "2", "3", "4", "5", "6"]);
+  });
+  it("rounds a fractional maximum down", () => {
+    expect(spellLevels(7.8)).toHaveLength(7);
+  });
+});
+
+describe("classSpellLevels", () => {
+  it("uses the class's maximum spell level", () => {
+    expect(classSpellLevels({ maxSpellLevel: 9, levels: [] })).toHaveLength(9);
+    expect(classSpellLevels({ maxSpellLevel: 3, levels: [] })).toHaveLength(3);
+  });
+  it("still includes higher levels the class has slots for", () => {
+    expect(classSpellLevels({ maxSpellLevel: 6, levels: [row({ 1: 1 }), row({ 8: 1, 9: 0 })] })).toHaveLength(8);
   });
 });

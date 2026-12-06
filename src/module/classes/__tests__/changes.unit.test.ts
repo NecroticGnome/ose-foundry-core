@@ -33,4 +33,8 @@ describe("statChanges", () => {
       { key: "spells.2", from: 0, to: 1 },
     ]);
   });
+  it("orders spell levels numerically", () => {
+    const keys = statChanges(stats({ spells: {} }), stats({ spells: { 2: 1, 10: 1 } })).map((c) => c.key);
+    expect(keys).toEqual(["spells.2", "spells.10"]);
+  });
 });

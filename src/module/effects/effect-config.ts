@@ -1,6 +1,7 @@
 /**
  * @file Adds attribute key suggestions and a reference link to Foundry's Active Effect editor.
  */
+import { classSpellLevels } from "../classes/spells";
 import { type EffectKey, effectKeys } from "./effect-keys";
 
 const REFERENCE = "https://necroticgnome.github.io/ose-foundry-core/actor-attributes.html";
@@ -11,6 +12,14 @@ type ActorType = (typeof TYPES)[number];
 const actorType = (parent: any): ActorType | null => {
   const actor = parent?.documentName === "Actor" ? parent : parent?.parent;
   return TYPES.includes(actor?.type) ? actor.type : null;
+};
+
+// The highest spell level: a class's own, else the character's classes', else 6.
+// biome-ignore lint/suspicious/noExplicitAny: the effect's parent, as above
+const maxSpellLevel = (parent: any): number => {
+  if (parent?.type === "class") return classSpellLevels(parent.system).length;
+  const actor = parent?.documentName === "Actor" ? parent : parent?.parent;
+  return actor?.system?.spellSlotLevels?.length ?? 6;
 };
 
 // The character's class table columns, e.g. system.tables.skills.hs.current.
@@ -28,7 +37,8 @@ export const augmentEffectConfig = (app: any, element: HTMLElement | JQuery) => 
   if (!section) return;
   const type = actorType(app.document?.parent);
   const keys = new Map<string, EffectKey>();
-  for (const t of type ? [type] : TYPES) for (const k of effectKeys(t)) keys.set(k.key, k);
+  for (const t of type ? [type] : TYPES)
+    for (const k of effectKeys(t, maxSpellLevel(app.document?.parent))) keys.set(k.key, k);
   for (const k of tableKeys(app.document?.parent)) keys.set(k.key, k);
 
   const id = `ose-effect-keys-${app.id}`;

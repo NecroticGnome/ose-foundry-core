@@ -23,6 +23,7 @@ export const statChanges = (before: ClassStats, after: ClassStats): StatChange[]
   diff("thac0", before.thac0, after.thac0);
   for (const s of SAVE_KEYS) diff(`saves.${s}`, before.saves[s], after.saves[s]);
   const levels = new Set([...Object.keys(before.spells), ...Object.keys(after.spells)]);
-  for (const l of [...levels].sort()) diff(`spells.${l}`, before.spells[l], after.spells[l]);
+  for (const l of [...levels].sort((a, b) => Number(a) - Number(b)))
+    diff(`spells.${l}`, before.spells[l], after.spells[l]);
   return out;
 };

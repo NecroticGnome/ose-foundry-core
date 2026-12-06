@@ -430,6 +430,43 @@
     overflow-x: auto;
   }
 
+  // The progression table scrolls inside the tab, keeping its scrollbars and header in view.
+  .tab[data-tab="progression"].active {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .class-table-scroll {
+      flex: 0 1 auto;
+      min-height: 0;
+      overflow: auto;
+    }
+
+    // Sticky cells need the table itself not to clip.
+    .class-table {
+      overflow: visible;
+    }
+
+    thead th,
+    .level {
+      position: sticky;
+      z-index: 1;
+      background: var(--table-header-bg-color);
+    }
+
+    thead th {
+      top: 0;
+    }
+
+    .level {
+      left: 0;
+    }
+
+    thead th.level {
+      z-index: 2;
+    }
+  }
+
   .class-table-legend {
     margin-top: 0.5rem;
 

@@ -36,6 +36,12 @@ describe("effectKeys", () => {
     expect(monster.some((k) => /scores|exploration|ac\.mod|details\.xp\.bonus/.test(k))).toBe(false);
   });
 
+  it("offers spell slots up to the given spell level, 6 by default", () => {
+    expect(keys("character")).toContain("system.spells.6.max");
+    expect(keys("character")).not.toContain("system.spells.7.max");
+    expect(effectKeys("character", 9).map((k) => k.key)).toContain("system.spells.9.max");
+  });
+
   it("never offers derived fields an effect can't change", () => {
     for (const type of ["character", "monster"] as const) {
       expect(keys(type).some((k) => /\.mod$/.test(k) && k.includes("scores"))).toBe(false);
