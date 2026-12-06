@@ -106,7 +106,12 @@ export const casterLevelOf = (
   fallback: number,
 ) => {
   const pool = pools.find((p) => p.key === assignment[spellId]);
-  return classes.find((c) => c.id === pool?.classId)?.level || fallback;
+  if (pool) return classes.find((c) => c.id === pool.classId)?.level || fallback;
+  const casterLevels = classes
+    .filter((c) => pools.some((p) => p.classId === c.id))
+    .map((c) => c.level)
+    .filter((level) => level > 0);
+  return casterLevels.length ? Math.max(...casterLevels) : fallback;
 };
 
 // A monster casts at its set caster level otherwise falling back to the monsters HD count.

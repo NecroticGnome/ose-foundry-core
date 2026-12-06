@@ -141,8 +141,12 @@ describe("casterLevelOf", () => {
     const cleric3 = cls("c", "Cleric", "cleric", [row({ 1: 1 }), row({ 1: 1 }), row({ 1: 2 })], 3);
     expect(level([cleric3, mage5], spell("x", 1, "Magic-User", { castAs: "cleric" }))).toBe(3);
   });
-  it("falls back for unallocated spells and characters without classes", () => {
-    expect(level([fighter6, mage5], spell("x", 1, "Druid", { castAs: "none" }))).toBe(6);
+  it("prefers the highest caster level when no pool is assigned", () => {
+    const cleric3 = cls("c", "Cleric", "cleric", [row({ 1: 1 }), row({ 1: 1 }), row({ 1: 2 })], 3);
+    expect(level([cleric3, fighter6, mage5], spell("x", 1, "Druid", { castAs: "none" }), 6)).toBe(5);
+  });
+  it("falls back when no class has a spell pool or there are no classes", () => {
+    expect(level([fighter6], spell("x", 1, "Druid", { castAs: "none" }), 6)).toBe(6);
     expect(level([], spell("x", 1, "Magic-User"), 4)).toBe(4);
   });
 });

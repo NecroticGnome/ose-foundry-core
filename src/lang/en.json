@@ -399,6 +399,7 @@
   "OSE.error.unexpectedSettings": "unexpected OSE setting {configName}: {configValue}",
   "OSE.error.cantDealDamageTo": "Can't deal damage to {nameOrId}",
   "OSE.error.invalidRollFormula": "{name}: \"{formula}\" isn't a valid roll formula.",
+  "OSE.error.casterLevelNoActor": "{name}: \"{formula}\" needs an owning Actor to use @casterLevel.",
 
   "TYPES.Base": "Base",
   "TYPES.Item.ability": "Ability",

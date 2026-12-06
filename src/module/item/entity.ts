@@ -191,6 +191,13 @@ export default class OseItem extends Item {
     if (!itemData.roll) {
       throw new Error("This Item does not have a formula to roll!");
     }
+    if (this.type === "spell" && !this.actor && /@casterLevel\b/.test(itemData.roll)) {
+      ui.notifications.warn(
+        game.i18n.format("OSE.error.casterLevelNoActor", { name: this.name, formula: itemData.roll }),
+      );
+      return;
+    }
+
     if (!Roll.validate(itemData.roll)) {
       ui.notifications.warn(
         game.i18n.format("OSE.error.invalidRollFormula", { name: this.name, formula: itemData.roll }),
