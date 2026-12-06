@@ -49,9 +49,7 @@ const read = (label: string, ref: string): RollLink | null => {
 
 /** The roll links in a piece of text. */
 export const parseRollLinks = (text: string): RollLink[] =>
-  [...text.matchAll(LINK)]
-    .map((m) => read(m[1] ?? "", m[2] ?? ""))
-    .filter((link): link is RollLink => link !== null);
+  [...text.matchAll(LINK)].map((m) => read(m[1] ?? "", m[2] ?? "")).filter((link): link is RollLink => link !== null);
 
 /** The text of a roll link; square brackets can't appear in its label. */
 export const rollLink = (kind: Kind, key: string, label: string) =>
