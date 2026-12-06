@@ -4,6 +4,7 @@
 import OSE from "../config";
 import OseDice from "../helpers-dice";
 import { getRollMode } from "../helpers-message-mode";
+import OseTags from "../helpers-tags";
 import type OseDataModelClass from "./data-model-class";
 import type OseDataModelRace from "./data-model-race";
 import type { ITEM_DATA_MODELS } from "./data-models";
@@ -189,6 +190,12 @@ export default class OseItem extends Item {
 
     if (!itemData.roll) {
       throw new Error("This Item does not have a formula to roll!");
+    }
+    if (!Roll.validate(itemData.roll)) {
+      ui.notifications.warn(
+        game.i18n.format("OSE.error.invalidRollFormula", { name: this.name, formula: itemData.roll }),
+      );
+      return;
     }
 
     const label = `${this.name}`;
@@ -472,7 +479,7 @@ export default class OseItem extends Item {
     };
     const chatItemData = templateData.data as AnyItemSystem;
     if (itemType === "spell") templateData.casterLevel = this.casterLevel;
-    templateData.rollFormula = new Roll(chatItemData.roll ?? "", templateData).formula;
+    templateData.rollFormula = OseTags.displayFormula(chatItemData.roll ?? "", templateData);
     chatItemData.properties = this.system.autoTags;
 
     // Render the chat card template
