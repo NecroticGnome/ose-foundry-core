@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { chanceLink, parseRollLinks, rollLink } from "../roll-links";
+import type OseActor from "../../actor/entity";
+import { actorsForLink, chanceLink, parseRollLinks, rollLink } from "../roll-links";
 
 describe("parseRollLinks", () => {
   it("reads chance, save and ability links", () =>
@@ -30,4 +31,16 @@ describe("chanceLink", () => {
 
 describe("rollLink", () => {
   it("uses the label", () => expect(rollLink("save", "death", "Save vs. Death")).toBe("[Save vs. Death](save:death)"));
+});
+
+describe("actorsForLink", () => {
+  const character = { type: "character", name: "Hero" } as unknown as OseActor;
+  const monster = { type: "monster", name: "Orc" } as unknown as OseActor;
+
+  it("keeps every actor for save links", () =>
+    expect(actorsForLink("save", [character, monster])).toEqual([character, monster]));
+  it("keeps only characters for ability links", () =>
+    expect(actorsForLink("ability", [monster, character])).toEqual([character]));
+  it("keeps none when only unsupported actors are selected", () =>
+    expect(actorsForLink("ability", [monster])).toEqual([]));
 });
