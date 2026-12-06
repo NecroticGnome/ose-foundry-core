@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { sheetSteps } from "../sheet-tour";
 
@@ -23,5 +24,20 @@ describe("sheetSteps", () => {
   it("puts each paragraph on its own line", () => {
     const [step] = sheetSteps("<h2>6. Ability Scores</h2><p>One.</p>\n<p><strong>Two:</strong> 2.</p>");
     expect(step?.content).toBe("One.\n<strong>Two:</strong> 2.");
+  });
+});
+
+describe("character-sheet tour targets", () => {
+  const sectionClasses = (tab: string) => (tab.match(/<section[^>]*class="([^"]*)"/)?.[1] ?? "").split(/\s+/);
+
+  const tabPartial = (name: string) =>
+    readFileSync(new URL(`../../../templates/actors/partials/${name}`, import.meta.url), "utf8");
+
+  it("points the equipment step at exactly one sheet section", () => {
+    const [step] = sheetSteps("<h2>4. Equipment</h2><p>Gear.</p>");
+    const wanted = step?.target.split(".").slice(1) ?? [];
+    const tabs = ["character-spells-tab.html", "character-inventory-tab.html"].map(tabPartial);
+    const matches = tabs.filter((tab) => wanted.every((name) => sectionClasses(tab).includes(name)));
+    expect(matches).toHaveLength(1);
   });
 });
