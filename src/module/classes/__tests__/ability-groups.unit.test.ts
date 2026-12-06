@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { abilityOwner, grantFor, groupKey } from "../ability-groups";
+import { abilityOwner, grantFor, groupedAbility, groupKey } from "../ability-groups";
 
 const thief = { type: "class", key: "thief" };
 const mu = { type: "class", key: "magic-user" };
@@ -31,6 +31,22 @@ describe("abilityOwner", () => {
     expect(abilityOwner(ability({ grantedBy: { type: "class", key: "cleric" }, requirements: "thief" }), owners)).toBe(
       thief,
     );
+  });
+
+  it("prefers an explicit group override over the original grant", () => {
+    expect(abilityOwner(ability({ grantedBy: mu, groupOverride: { type: "none", key: "" } }), owners)).toBeNull();
+    expect(abilityOwner(ability({ grantedBy: mu, groupOverride: elf }), owners)).toBe(elf);
+  });
+
+  it("reads the override first but keeps the original grant for provenance", () => {
+    const flags: Record<string, unknown> = { grantedBy: mu, groupOverride: elf };
+    const item = {
+      id: "a1",
+      system: { requirements: "" },
+      getFlag: (_scope: string, key: string) => flags[key],
+    };
+
+    expect(groupedAbility(item, "ose")).toEqual({ grantedBy: mu, groupOverride: elf, classKey: undefined, requirements: "" });
   });
 
   it("leaves unmatched abilities in the plain list", () => {

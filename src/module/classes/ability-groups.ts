@@ -9,19 +9,22 @@ export const NO_GROUP = "none";
 
 export interface GroupedAbility {
   grantedBy?: Grant;
+  // Where the user explicitly listed the ability; provenance stays in grantedBy.
+  groupOverride?: Grant;
   classKey?: string;
   requirements: string;
 }
 
-// Its grant, then its class table link, then a class or race its requirements specify.
+// Its display group, then its class table link, then a class or race its requirements specify.
 export const abilityOwner = <T extends Grant>(ability: GroupedAbility, owners: T[]): T | null => {
-  const { grantedBy, classKey } = ability;
-  if (grantedBy?.type === NO_GROUP) return null;
+  const { classKey } = ability;
+  const grant = ability.groupOverride ?? ability.grantedBy;
+  if (grant?.type === NO_GROUP) return null;
   const find = (type: string, key?: string) => owners.find((o) => o.type === type && o.key === key);
   const named = (ability.requirements ?? "").split(",").map(toKey).filter(Boolean);
   const byName = (type: string) => owners.find((o) => o.type === type && named.includes(o.key));
   return (
-    (grantedBy && find(grantedBy.type, grantedBy.key)) ||
+    (grant && find(grant.type, grant.key)) ||
     (classKey && find("class", classKey)) ||
     byName("class") ||
     byName("race") ||
@@ -43,6 +46,7 @@ export const groupOwners = (actor: { system: { classes?: FlaggedItem[]; race?: F
 
 export const groupedAbility = (item: FlaggedItem, scope: string): GroupedAbility => ({
   grantedBy: item.getFlag(scope, "grantedBy") as Grant | undefined,
+  groupOverride: item.getFlag(scope, "groupOverride") as Grant | undefined,
   classKey: (item.getFlag(scope, "classTarget") as { classKey?: string } | undefined)?.classKey,
   requirements: item.system.requirements ?? "",
 });
