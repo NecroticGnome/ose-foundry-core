@@ -14,7 +14,7 @@ import {
   splitXp,
   startingProgress,
 } from "../classes/progression";
-import { casterLevelOf, monsterCasterLevel } from "../classes/spells";
+import { casterLevelOf, monsterCasterLevel, spellLevels } from "../classes/spells";
 import { tableRowValues } from "../classes/tables";
 import OSE from "../config";
 import skipRollDialogCheck from "../helpers-behaviour";
@@ -302,7 +302,9 @@ export default class OseActor extends Actor {
       hp: (hp.max ?? 0) + (hp.fraction ?? 0),
       thac0: thac0.value ?? 0,
       saves: Object.fromEntries(SAVE_KEYS.map((k) => [k, saves[k]?.value ?? 0])),
-      spells: Object.fromEntries([1, 2, 3, 4, 5, 6].map((l) => [l, spells?.slots?.[l]?.max ?? 0])),
+      spells: Object.fromEntries(
+        (this.system.spellSlotLevels ?? spellLevels()).map((l) => [l, spells?.slots?.[l]?.max ?? 0]),
+      ),
     };
   }
 
@@ -326,13 +328,16 @@ export default class OseActor extends Actor {
       thac0: i18n.localize("OSE.Thac0"),
       ...Object.fromEntries(SAVE_KEYS.map((k) => [`saves.${k}`, i18n.localize(`OSE.saves.${k}.long`)])),
       ...Object.fromEntries(
-        [1, 2, 3, 4, 5, 6].map((l) => [`spells.${l}`, i18n.format(key("SpellSlots"), { level: l })]),
+        (this.system.spellSlotLevels ?? spellLevels()).map((l) => [
+          `spells.${l}`,
+          i18n.format(key("SpellSlots"), { level: l }),
+        ]),
       ),
       hd: i18n.localize("OSE.HitDice"),
     };
     const show = (k, v) => (k === "hp" ? formatHp(v) : v);
     const changes = statChanges(before, this.classStats()).map((c) => ({
-      label: labels[c.key],
+      label: labels[c.key] ?? i18n.format(key("SpellSlots"), { level: c.key.replace("spells.", "") }),
       from: show(c.key, c.from),
       to: show(c.key, c.to),
     }));

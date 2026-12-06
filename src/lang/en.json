@@ -536,6 +536,8 @@
   "OSE.spells.CastAsHint": "Which of the character's classes this spell uses slots from.",
   "OSE.spells.CastAsAuto": "Automatic (by spell list)",
   "OSE.classes.SpellList": "Spell List",
+  "OSE.classes.MaxSpellLevel": "Maximum Spell Level",
+  "OSE.classes.MaxSpellLevelHint": "Sets how many spell levels the progression table shows. Default is 6.",
   "OSE.classes.SpellListHint": "The spell list this class casts from (e.g. Magic-User).",
   "OSE.warnings.spellUnallocated": "{item} isn't allocated to any of this character's classes.",
   "OSE.warnings.classCombination": "{cls} and {other} are classes of similar function and can't normally be combined.",

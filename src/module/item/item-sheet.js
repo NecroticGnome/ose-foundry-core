@@ -15,6 +15,7 @@ import {
   standardPrimeReq,
 } from "../classes/progression";
 import { boundLabels } from "../classes/requirements";
+import { classSpellLevels } from "../classes/spells";
 import {
   cellHint,
   columnHeader,
@@ -322,7 +323,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
       ...context,
       saveKeys: SAVE_KEYS,
       // Viewing shows only spell levels the class ever gets slots for.
-      spellLevels: ["1", "2", "3", "4", "5", "6"].filter(
+      spellLevels: classSpellLevels(system).filter(
         (lvl) => this.editing || system.levels.some((row) => row.spellSlots?.[lvl] > 0),
       ),
       scoreOptions: Object.fromEntries(Object.keys(CONFIG.OSE.scores).map((k) => [k, k.toUpperCase()])),

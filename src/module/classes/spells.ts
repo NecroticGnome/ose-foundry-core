@@ -4,6 +4,25 @@
 import { normaliseName } from "./matching";
 import { type ClassLevelRow, levelRow } from "./progression";
 
+/** Spell levels "1" to `max` (default 6). */
+export const spellLevels = (max: unknown = 6) => {
+  const n = Math.floor(Number(max));
+  return Array.from({ length: n >= 1 ? n : 6 }, (_, i) => String(i + 1));
+};
+
+/** A class's spell levels: up to its Maximum spell level, or its highest level with slots. */
+export const classSpellLevels = ({ maxSpellLevel, levels }: { maxSpellLevel?: number; levels: ClassLevelRow[] }) =>
+  spellLevels(
+    Math.max(
+      Number(maxSpellLevel) || 6,
+      ...levels.flatMap((r) =>
+        Object.entries(r.spellSlots ?? {})
+          .filter(([, n]) => n > 0)
+          .map(([lvl]) => Number(lvl)),
+      ),
+    ),
+  );
+
 export interface PoolClass {
   id: string;
   name: string;
@@ -34,7 +53,8 @@ export const NO_POOL = "none";
 
 const isCaster = (c: PoolClass) => c.levels.some((r) => Object.values(r.spellSlots ?? {}).some((n) => n > 0));
 
-export const buildSpellPools = (classes: PoolClass[], spells: PoolSpell[]) => {
+/** Builds each caster's pool; `bonus` is slots from effects, per spell level. */
+export const buildSpellPools = (classes: PoolClass[], spells: PoolSpell[], bonus: Record<string, number> = {}) => {
   const pools: SpellPool[] = classes.filter(isCaster).map((c) => {
     const row = levelRow(c.levels, c.level);
     const slots = Object.fromEntries(
@@ -44,6 +64,12 @@ export const buildSpellPools = (classes: PoolClass[], spells: PoolSpell[]) => {
     );
     return { key: c.key || c.id, classId: c.id, name: c.name, list: c.spellList || c.name, slots };
   });
+  // effects can't name a pool, so the first one casting at that level takes them.
+  for (const [lvl, n] of Object.entries(bonus)) {
+    const pool = pools.find((p) => p.slots[lvl]) ?? pools[0];
+    if (!pool || !n) continue;
+    pool.slots[lvl] = { used: 0, ...pool.slots[lvl], max: Math.max(0, (pool.slots[lvl]?.max ?? 0) + n) };
+  }
 
   const byList = (s: PoolSpell) => pools.find((p) => normaliseName(p.list) === normaliseName(s.class));
   const place = (s: PoolSpell) => {
