@@ -62,18 +62,18 @@ const enrich = (match: RegExpMatchArray) => {
   // content-link for automatic styling.
   a.classList.add("content-link", "ose-roll-link");
   Object.assign(a.dataset, { kind, key, die: String(die) });
-  a.innerHTML = `<i class="fa-solid fa-dice-${kind === "chance" ? "d6" : "d20"}" inert></i>`;
+  const icon = kind === "chance" ? `fa-dice-d${[4, 6, 8, 10, 12, 20].includes(die) ? die : 6}` : "fa-dice-d20";
+  a.innerHTML = `<i class="fa-solid ${icon}" inert></i>`;
   a.append(label);
   return a;
 };
 
-const rollChance = (target: number, die: number, label: string, event: MouseEvent) => {
-  const actor = canvas?.tokens?.controlled[0]?.actor;
+const rollChance = (target: number, die: number, label: string, event: MouseEvent, actor: OseActor) => {
   return OseDice.Roll({
     parts: [`1d${die}`],
-    data: { roll: { type: "below", target } },
+    data: { actor, roll: { type: "below", target } },
     skipDialog: skipRollDialogCheck(event),
-    speaker: ChatMessage.getSpeaker(actor ? { actor } : {}),
+    speaker: ChatMessage.getSpeaker({ actor: actor as Actor }),
     flavor: label,
     title: label,
   });
@@ -88,10 +88,6 @@ const onClick = (event: MouseEvent) => {
   if (!link) return;
   event.preventDefault();
   const { kind, key = "", die } = link.dataset;
-  if (kind === "chance") {
-    rollChance(Number(key), Number(die) || 6, link.textContent ?? "", event);
-    return;
-  }
   // The selected tokens, or the user's own character.
   const tokens = canvas?.tokens?.controlled.map((t) => t.actor) ?? [];
   const selected = (tokens.length ? tokens : [game.user?.character]).filter(Boolean) as OseActor[];
@@ -102,6 +98,10 @@ const onClick = (event: MouseEvent) => {
   const actors = actorsForLink(kind, selected);
   if (!actors.length) {
     ui.notifications?.warn("OSE.error.noActorForRoll", { localize: true });
+    return;
+  }
+  if (kind === "chance") {
+    for (const actor of actors) rollChance(Number(key), Number(die) || 6, link.textContent ?? "", event, actor);
     return;
   }
   for (const actor of actors) {
