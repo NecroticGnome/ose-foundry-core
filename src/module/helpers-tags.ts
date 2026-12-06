@@ -26,8 +26,16 @@ const OseTags = {
       casterLevel,
     };
 
-    const tagFormula = new Roll(data.roll ?? "", formulaData).formula;
-    return tagFormula;
+    return OseTags.displayFormula(data.roll ?? "", formulaData);
+  },
+
+  /** A formula for display (parsed if possible). */
+  displayFormula(formula: string, data: object) {
+    try {
+      return new Roll(formula, data as Record<string, unknown>).formula;
+    } catch {
+      return formula;
+    }
   },
 
   /**

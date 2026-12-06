@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import OseDataModelSpell from "../data-model-spell";
 
 describe("OseDataModelSpell", () => {
@@ -70,6 +70,24 @@ describe("OseDataModelSpell", () => {
       expect(spell.autoTags).toHaveLength(5);
       expect(spell.autoTags[3]?.label).toContain("1d6");
       expect(spell.autoTags[4]).toEqual({ label: CONFIG.OSE.saves_long.death, icon: "fa-skull" });
+    });
+
+    it("shows an unparseable roll as written instead of throwing", () => {
+      const Roll = globalThis.Roll;
+      vi.stubGlobal(
+        "Roll",
+        class {
+          constructor() {
+            throw new SyntaxError("bad formula");
+          }
+        },
+      );
+      try {
+        const spell = new OseDataModelSpell({ roll: "(@casterLevel)d6 Creatures" });
+        expect(spell.autoTags[3]).toEqual({ label: "OSE.items.Roll (@casterLevel)d6 Creatures" });
+      } finally {
+        vi.stubGlobal("Roll", Roll);
+      }
     });
   });
 });

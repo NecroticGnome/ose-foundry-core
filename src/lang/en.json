@@ -398,6 +398,7 @@
   "OSE.error.noGP": "You need a GP item to use this feature.",
   "OSE.error.unexpectedSettings": "unexpected OSE setting {configName}: {configValue}",
   "OSE.error.cantDealDamageTo": "Can't deal damage to {nameOrId}",
+  "OSE.error.invalidRollFormula": "{name}: \"{formula}\" isn't a valid roll formula.",
 
   "TYPES.Base": "Base",
   "TYPES.Item.ability": "Ability",
