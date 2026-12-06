@@ -17,7 +17,7 @@ const TARGETS: Record<number, [string, string]> = {
   1: ["attributes", ".sheet-header .header-details"],
   2: ["notes", ".notes-tab .description"],
   3: ["abilities", ".inventory.abilities"],
-  4: ["inventory", "section.inventory"],
+  4: ["inventory", "section.inventory.equipment"],
   5: ["attributes", ".resources > .flexrow:first-child"],
   6: ["attributes", ".attributes-tab > .attribute-group:first-child"],
   7: ["attributes", ".attributes-tab > .attribute-group:last-child"],
