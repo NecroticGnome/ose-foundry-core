@@ -14,6 +14,7 @@ import {
   scoreValues,
   standardPrimeReq,
 } from "../classes/progression";
+import { exportProgression, importProgression } from "../classes/progression-io";
 import { boundLabels } from "../classes/requirements";
 import { classSpellLevels } from "../classes/spells";
 import {
@@ -113,6 +114,8 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
       openRules: OseItemSheet._onOpenRules,
       togglePrimeReqCustom: OseItemSheet._onTogglePrimeReqCustom,
       copyFormula: OseItemSheet._onCopyFormula,
+      copyProgression: OseItemSheet._onCopyProgression,
+      pasteProgression: OseItemSheet._onPasteProgression,
     },
   };
 
@@ -619,7 +622,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
     return this.item.update({ "system.tables": tables });
   }
 
-  static _onAddTable() {
+  _onAddTable() {
     const n = this.item.system.tables.length + 1;
     const rows = Array.from({ length: this.item.system.levels.length || 1 }, () => ({}));
     return this.#editTables((t) =>
@@ -674,7 +677,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
   }
 
   // Leaving custom mode replaces the rows with the standard table, so confirm if they differ.
-  static async _onTogglePrimeReqCustom() {
+  async _onTogglePrimeReqCustom() {
     if (!this.primeReqCustom) {
       this.#primeReqCustom = true;
       return this.render();
@@ -691,6 +694,33 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
     }
     this.#primeReqCustom = false;
     return this.item.update({ "system.primeReqs": defaultPrimeReqs([ability]) });
+  }
+
+  static async _onCopyProgression() {
+    if (!this.editing || this.item.type !== "class") return;
+    await game.clipboard.copyPlainText(exportProgression(this.item.system.levels));
+    ui.notifications.info(game.i18n.localize("OSE.classes.ProgressionCopied"));
+  }
+
+  async _onPasteProgression() {
+    if (!this.editing || this.item.type !== "class") return;
+    const result = await foundry.applications.api.DialogV2.prompt({
+      window: { title: "OSE.classes.PasteProgression" },
+      content: `<div class="form-group"><label>${game.i18n.localize("OSE.classes.ProgressionJson")}</label>
+        <textarea name="json" rows="12" autofocus></textarea></div>`,
+      ok: {
+        callback: (_event, button) => Object.fromEntries(new FormData(button.form ?? undefined)),
+      },
+      rejectClose: false,
+    }).catch(() => null);
+    if (!result) return;
+    try {
+      const levels = importProgression(String(result.json ?? ""));
+      await this.item.update(this.#resized({ system: { maxLevel: levels.length, levels } }));
+      ui.notifications.info(game.i18n.format("OSE.classes.ProgressionImported", { count: levels.length }));
+    } catch (error) {
+      ui.notifications.error(game.i18n.format("OSE.classes.ProgressionInvalid", { error: error.message }));
+    }
   }
 
   static async _onCopyFormula(_event, target) {

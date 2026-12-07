@@ -220,6 +220,8 @@
       <div class="class-table-actions flexrow">
         <button type="button" data-action="addLevel"><i class="fas fa-plus"></i> {{localize 'OSE.classes.AddLevel'}}</button>
         <button type="button" data-action="removeLevel" {{#unless system.levels.length}}disabled{{/unless}}><i class="fas fa-minus"></i> {{localize 'OSE.classes.RemoveLevel'}}</button>
+        <button type="button" data-action="copyProgression"><i class="fas fa-copy"></i> {{localize 'OSE.classes.CopyProgression'}}</button>
+        <button type="button" data-action="pasteProgression"><i class="fas fa-paste"></i> {{localize 'OSE.classes.PasteProgression'}}</button>
       </div>
       {{/if}}
       {{#unless system.levels.length}}<p class="hint">{{localize 'OSE.classes.NoTableHint'}}</p>{{/unless}}
