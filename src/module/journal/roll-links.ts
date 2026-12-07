@@ -81,9 +81,11 @@ const rollChance = (target: number, die: number, label: string, event: MouseEven
   });
 };
 
-/** Actors that can roll a link's kind. Ability checks only roll for characters. */
+/** Actors that can roll a link's kind. Ability and exploration-skill checks only roll for characters. */
 export const actorsForLink = (kind: string | undefined, actors: OseActor[]): OseActor[] =>
-  actors.filter((actor) => kind !== "ability" || (actor as { type?: string }).type === "character");
+  actors.filter(
+    (actor) => (kind !== "ability" && kind !== "skill") || (actor as { type?: string }).type === "character",
+  );
 
 const onClick = (event: MouseEvent) => {
   const link = (event.target as HTMLElement | null)?.closest<HTMLElement>("a.ose-roll-link");

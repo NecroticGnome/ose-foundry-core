@@ -95,13 +95,26 @@ describe("module load", () => {
 describe("roll link click", () => {
   it("rolls the exploration skill on each selected actor", () => {
     const { click } = register();
-    const actor = { rollExploration: vi.fn(), rollSave: vi.fn(), rollCheck: vi.fn() };
+    const actor = { type: "character", rollExploration: vi.fn(), rollSave: vi.fn(), rollCheck: vi.fn() };
     vi.stubGlobal("canvas", { tokens: { controlled: [{ actor }] } });
     const link = { dataset: { kind: "skill", key: "ld", die: "6" }, textContent: "LD" };
     const event = { target: { closest: () => link }, preventDefault: vi.fn() };
     click(event);
     expect(actor.rollExploration).toHaveBeenCalledWith("ld", { event });
     expect(actor.rollCheck).not.toHaveBeenCalled();
+  });
+
+  it("warns instead of rolling a skill when only a monster is selected", () => {
+    const { click } = register();
+    const monster = { type: "monster", rollExploration: vi.fn(), rollSave: vi.fn(), rollCheck: vi.fn() };
+    const warn = vi.fn();
+    vi.stubGlobal("ui", { notifications: { warn } });
+    vi.stubGlobal("canvas", { tokens: { controlled: [{ actor: monster }] } });
+    const link = { dataset: { kind: "skill", key: "ld", die: "6" }, textContent: "LD" };
+    const event = { target: { closest: () => link }, preventDefault: vi.fn() };
+    click(event);
+    expect(monster.rollExploration).not.toHaveBeenCalled();
+    expect(warn).toHaveBeenCalledWith("OSE.error.noActorForRoll", { localize: true });
   });
 });
 
@@ -113,6 +126,8 @@ describe("actorsForLink", () => {
     expect(actorsForLink("save", [character, monster])).toEqual([character, monster]));
   it("keeps only characters for ability links", () =>
     expect(actorsForLink("ability", [monster, character])).toEqual([character]));
+  it("keeps only characters for skill links", () =>
+    expect(actorsForLink("skill", [monster, character])).toEqual([character]));
   it("keeps none when only unsupported actors are selected", () =>
     expect(actorsForLink("ability", [monster])).toEqual([]));
 });
