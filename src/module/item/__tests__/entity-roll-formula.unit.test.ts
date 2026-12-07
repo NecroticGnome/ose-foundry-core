@@ -20,7 +20,12 @@ describe("OseItem.rollFormula", () => {
     const rollSpy = vi.spyOn(OseDice, "Roll").mockResolvedValue(undefined as never);
     vi.stubGlobal("ui", { notifications: { warn } });
     vi.stubGlobal("game", { ...game, i18n: { ...game.i18n, format } });
-    vi.stubGlobal("Roll", class extends Roll { static validate = () => true });
+    vi.stubGlobal(
+      "Roll",
+      class extends Roll {
+        static validate = () => true;
+      },
+    );
     vi.stubGlobal("ChatMessage", { getSpeaker: () => ({}) });
 
     const item = {

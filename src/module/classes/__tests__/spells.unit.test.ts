@@ -99,11 +99,14 @@ describe("buildSpellPools", () => {
   });
 
   it("does not report spells placed by their own list or an explicit choice", () => {
-    const result = buildSpellPools([cleric, mage], [
-      spell("a", 1, "Cleric"),
-      spell("b", 1, "Magic-User", { castAs: "cleric" }),
-      spell("c", 1, "Cleric", { castAs: "none" }),
-    ]);
+    const result = buildSpellPools(
+      [cleric, mage],
+      [
+        spell("a", 1, "Cleric"),
+        spell("b", 1, "Magic-User", { castAs: "cleric" }),
+        spell("c", 1, "Cleric", { castAs: "none" }),
+      ],
+    );
     expect(result.fallbacks).toEqual([]);
   });
 
