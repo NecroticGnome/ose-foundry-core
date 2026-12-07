@@ -79,6 +79,10 @@ const rollChance = (target: number, die: number, label: string, event: MouseEven
   });
 };
 
+/** Actors that can roll a link's kind. Ability checks only roll for characters. */
+export const actorsForLink = (kind: string | undefined, actors: OseActor[]): OseActor[] =>
+  actors.filter((actor) => kind !== "ability" || (actor as { type?: string }).type === "character");
+
 const onClick = (event: MouseEvent) => {
   const link = (event.target as HTMLElement | null)?.closest<HTMLElement>("a.ose-roll-link");
   if (!link) return;
@@ -90,9 +94,14 @@ const onClick = (event: MouseEvent) => {
   }
   // The selected tokens, or the user's own character.
   const tokens = canvas?.tokens?.controlled.map((t) => t.actor) ?? [];
-  const actors = (tokens.length ? tokens : [game.user?.character]).filter(Boolean) as OseActor[];
-  if (!actors.length) {
+  const selected = (tokens.length ? tokens : [game.user?.character]).filter(Boolean) as OseActor[];
+  if (!selected.length) {
     ui.notifications?.warn("OSE.error.noTokenControlled", { localize: true });
+    return;
+  }
+  const actors = actorsForLink(kind, selected);
+  if (!actors.length) {
+    ui.notifications?.warn("OSE.error.noActorForRoll", { localize: true });
     return;
   }
   for (const actor of actors) {
