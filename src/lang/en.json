@@ -61,6 +61,7 @@
   "OSE.roll.direction.exactly": "{target} exactly",
   "OSE.roll.direction.orHigher": "{target} or higher",
   "OSE.roll.direction.orLower": "{target} or lower",
+  "OSE.roll.chanceLabel": "{target}-in-{die}",
   "OSE.roll.reaction": "Reaction roll",
   "OSE.roll.individualInit": "{name} rolls for Initiative!",
   "OSE.roll.individualInitGroup": "Initiative Rolls",

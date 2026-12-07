@@ -39,25 +39,34 @@ const LINK = new RegExp(
   "g",
 );
 
-const read = (label: string, ref: string): RollLink => {
+const read = (label: string, ref: string): RollLink | null => {
   const [kind, rest = ""] = ref.split(":") as [Kind, string];
   const [key = "", die] = rest.split("/");
-  return { label, kind, key: SAVE_ALIASES[key] ?? key, die: Number(die ?? 6) };
+  const value = Number(die ?? 6);
+  if (kind === "chance" && !(value >= 2 && Number(key) >= 1 && Number(key) <= value)) return null;
+  return { label, kind, key: SAVE_ALIASES[key] ?? key, die: value };
 };
 
 /** The roll links in a piece of text. */
-export const parseRollLinks = (text: string) => [...text.matchAll(LINK)].map((m) => read(m[1] ?? "", m[2] ?? ""));
+export const parseRollLinks = (text: string): RollLink[] =>
+  [...text.matchAll(LINK)].map((m) => read(m[1] ?? "", m[2] ?? "")).filter((link): link is RollLink => link !== null);
 
 /** The text of a roll link; square brackets can't appear in its label. */
 export const rollLink = (kind: Kind, key: string, label: string) =>
   `[${label.replace(/[[\]]/g, "").trim()}](${kind}:${key})`;
 
-/** A target-in-die chance link, labelled "2-in-6" unless given a label. */
+/** A target-in-die chance link, labelled from OSE.roll.chanceLabel unless given a label. */
 export const chanceLink = (target: number, die: number, label = "") =>
-  rollLink("chance", die === 6 ? `${target}` : `${target}/${die}`, label || `${target}-in-${die}`);
+  rollLink(
+    "chance",
+    die === 6 ? `${target}` : `${target}/${die}`,
+    label || game.i18n.format("OSE.roll.chanceLabel", { target: String(target), die: String(die) }),
+  );
 
 const enrich = (match: RegExpMatchArray) => {
-  const { label, kind, key, die } = read(match[1] ?? "", match[2] ?? "");
+  const link = read(match[1] ?? "", match[2] ?? "");
+  if (!link) return null;
+  const { label, kind, key, die } = link;
   const a = document.createElement("a");
   // content-link for automatic styling.
   a.classList.add("content-link", "ose-roll-link");
@@ -138,8 +147,8 @@ const promptChance = async (view: EditorView) => {
     rejectClose: false,
   }).catch(() => null);
   if (!result) return;
-  const target = Math.max(1, Number.parseInt(String(result.target), 10) || 1);
   const die = Math.max(2, Number.parseInt(String(result.die), 10) || 6);
+  const target = Math.min(die, Math.max(1, Number.parseInt(String(result.target), 10) || 1));
   insert(view, (label) => chanceLink(target, die, label));
 };
 
