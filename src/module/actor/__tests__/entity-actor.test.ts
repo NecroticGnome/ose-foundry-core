@@ -737,7 +737,7 @@ export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.
       const target = actor.system.scores.wis.value;
       await actor.rollCheck("wis", { fastForward: true, bonus: 1 });
       await waitUntil(() => game.messages?.size === 1);
-      expect(game.messages?.contents[0]?.content).toContain(`(${target + 1} or lower)`);
+      expect(game.messages?.contents[0]?.content).contain(`(${target + 1} or lower)`);
       expect(actor.system.scores.wis.value).equal(target);
       await actor.delete();
     });
