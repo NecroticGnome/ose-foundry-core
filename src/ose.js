@@ -26,6 +26,7 @@ import OseItem from "./module/item/entity";
 import OseItemSheet from "./module/item/item-sheet";
 import { registerRollLinks } from "./module/journal/roll-links";
 import { registerSheetTour } from "./module/journal/sheet-tour";
+import { advanceLightSources, syncItemLight } from "./module/light-sources-runtime";
 import { migrateQuickStartPregens, promptClassMigration, repairSpellSlotAdjustments } from "./module/migration";
 import { convertSingleActor } from "./module/migration/convert-actor";
 import OsePartySheet from "./module/party/party-sheet";
@@ -82,6 +83,8 @@ Hooks.once("init", async () => {
     startingProgress,
     rollsStartingHp,
     convertSingleActor,
+    advanceLightSources,
+    syncItemLight,
   };
 
   // Init Party Sheet handler
@@ -185,6 +188,7 @@ Hooks.on("renderChatMessageHTML", chat.addChatMessageButtons);
 Hooks.on("renderRollTableSheet", treasure.augmentTable);
 Hooks.on("renderActiveEffectConfig", augmentEffectConfig);
 Hooks.on("updateActor", party.update);
+Hooks.on("updateItem", syncItemLight);
 /**
  * @param {OSECombatTracker} app - The combat tracker application
  * @param {HTMLElement} html - The HTML element of the combat tracker
