@@ -3,6 +3,7 @@
  */
 
 import { insertByLevel, sortByLevel } from "../classes/abilities";
+import { classModifierEffectData, classModifierKeys, readClassModifiers } from "../classes/class-modifiers";
 import { buildEffectData, readChanges } from "../classes/effects";
 import { resizeLevels, xpForLevel } from "../classes/levels";
 import { toKey } from "../classes/matching";
@@ -113,6 +114,9 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
       openRules: OseItemSheet._onOpenRules,
       togglePrimeReqCustom: OseItemSheet._onTogglePrimeReqCustom,
       copyFormula: OseItemSheet._onCopyFormula,
+      addClassModifier: OseItemSheet._onAddClassModifier,
+      removeClassModifier: OseItemSheet._onRemoveClassModifier,
+      addAbility: OseItemSheet._onAddAbility,
     },
   };
 
@@ -129,6 +133,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
         { id: "progression", label: "OSE.classes.TabProgression" },
         { id: "tables", label: "OSE.classes.TabTables" },
         { id: "abilities", label: "OSE.category.abilities" },
+        { id: "modifiers", label: "OSE.classes.TabModifiers" },
         { id: "restrictions", label: "OSE.classes.TabRestrictions" },
         { id: "limits", label: "OSE.race.TabLimits" },
         { id: "modifiers", label: "OSE.race.TabModifiers" },
@@ -138,7 +143,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
   };
 
   static #TAB_IDS = {
-    class: ["details", "progression", "tables", "abilities", "restrictions"],
+    class: ["details", "progression", "tables", "abilities", "modifiers", "restrictions"],
     race: ["details", "limits", "abilities", "modifiers"],
   };
 
@@ -170,6 +175,10 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
   get editing() {
     this.#editing ??= !this.item.system?.key;
     return this.isEditable && this.#editing;
+  }
+
+  get canEditClass() {
+    return this.item.type === "class" && this.isEditable && !!game.user?.isGM;
   }
 
   static PARTS = {
@@ -372,6 +381,17 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
         t.columns.map((c) => ({ value: `${t.key}.${c.key}`, label: `${c.name || columnHeader(c.key)} (${t.label})` })),
       ),
       computedBonus: actor ? primeReqBonus(system.primeReqs, scores) : "",
+      canEditClass: this.canEditClass,
+      canEditAbilities: this.editing || this.canEditClass,
+      classModifierRows: (() => {
+        const rows = readClassModifiers(this.#classModifierEffect() ?? {});
+        const keys = classModifierKeys();
+        return rows.map((row) => ({
+          ...row,
+          choices: keys.map((key) => ({ value: key, selected: key === row.key })),
+        }));
+      })(),
+      classModifierChoices: classModifierKeys().map((key) => ({ value: key, label: key })),
     };
   }
 
@@ -452,6 +472,11 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
     for (const input of this.element.querySelectorAll("[data-modifier]")) {
       input.addEventListener("change", (ev) => this.#setModifier(ev.target.dataset.modifier, ev.target.value));
     }
+    for (const input of this.element.querySelectorAll("[data-class-modifier]")) {
+      input.addEventListener("change", (ev) =>
+        this.#setClassModifier(Number(ev.target.dataset.index), ev.target.dataset.classModifier, ev.target.value),
+      );
+    }
     // Dropping a class or race onto an ability's requirements adds its key.
     const requirements = this.element.querySelector("[data-drop-requirements]");
     if (requirements && this.isEditable) {
@@ -502,6 +527,70 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
 
   #modifierEffect() {
     return this.item.effects.find((e) => e.getFlag(game.system.id, "raceModifiers"));
+  }
+
+  #classModifierEffect() {
+    return this.item.effects.find((e) => e.getFlag(game.system.id, "classModifiers"));
+  }
+
+  async #saveClassModifiers(modifiers) {
+    const data = classModifierEffectData(this.item.name, modifiers, game.release.generation);
+    const effect = this.#classModifierEffect();
+    if (effect) return effect.update(data);
+    return this.item.createEmbeddedDocuments("ActiveEffect", [data]);
+  }
+
+  _onAddClassModifier() {
+    if (!this.canEditClass) return;
+    const modifiers = readClassModifiers(this.#classModifierEffect() ?? {});
+    const used = new Set(modifiers.map((m) => m.key));
+    const key = classModifierKeys().find((candidate) => !used.has(candidate)) ?? "system.ac.mod";
+    return this.#saveClassModifiers([...modifiers, { key, value: 1 }]);
+  }
+
+  _onRemoveClassModifier(_event, target) {
+    if (!this.canEditClass) return;
+    const index = Number(target.dataset.index);
+    const modifiers = readClassModifiers(this.#classModifierEffect() ?? {}).filter((_m, i) => i !== index);
+    return this.#saveClassModifiers(modifiers);
+  }
+
+  async #setClassModifier(index, field, value) {
+    if (!this.canEditClass) return;
+    const modifiers = readClassModifiers(this.#classModifierEffect() ?? {});
+    const current = modifiers[index];
+    if (!current) return;
+    if (field === "key") current.key = String(value);
+    else current.value = Number(value) || 0;
+    return this.#saveClassModifiers(modifiers);
+  }
+
+  static async _onAddAbility() {
+    if (!this.canEditClass && !this.editing) return;
+    const result = await foundry.applications.api.DialogV2.prompt({
+      window: { title: "OSE.classes.AddAbility" },
+      content: `<div class="form-group"><label>${game.i18n.localize("OSE.classes.AbilityUuid")}</label>
+        <input name="uuid" type="text" autofocus /></div>`,
+      ok: {
+        callback: (_event, button) => Object.fromEntries(new FormData(button.form ?? undefined)),
+      },
+      rejectClose: false,
+    }).catch(() => null);
+    if (!result) return;
+    const doc = await fromUuid(String(result.uuid ?? ""));
+    if (doc?.type !== "ability") {
+      ui.notifications.warn(game.i18n.localize("OSE.classes.AbilityNotFound"));
+      return;
+    }
+    const abilities = this.item.system.toObject().abilities;
+    if (abilities.some((a) => a.uuid === doc.uuid)) return;
+    return this.item.update({
+      "system.abilities": insertByLevel(abilities, {
+        uuid: doc.uuid,
+        level: 1,
+        target: defaultTarget(this.item.system.tables ?? [], doc),
+      }),
+    });
   }
 
   // Race ability modifiers live in one transferred Active Effect.

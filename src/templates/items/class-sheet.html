@@ -327,6 +327,28 @@
     </div>
 
     {{!-- Restrictions --}}
+    {{!-- Class modifiers, GM only --}}
+    <div class="tab {{tabs.modifiers.cssClass}}" data-group="primary" data-tab="modifiers">
+      <p class="hint">{{localize 'OSE.classes.ModifiersHint'}}</p>
+      {{#if canEditClass}}
+      <table class="class-table modifiers">
+        <thead><tr><th>{{localize 'OSE.classes.ModifierKey'}}</th><th>{{localize 'OSE.Modifier'}}</th><th></th></tr></thead>
+        <tbody>
+          {{#each classModifierRows as |mod i|}}
+          <tr>
+            <td><select data-class-modifier="key" data-index="{{i}}">{{selectOptions mod.choices selected=mod.key}}</select></td>
+            <td><input type="number" data-class-modifier="value" data-index="{{i}}" value="{{mod.value}}" /></td>
+            <td><a data-action="removeClassModifier" data-index="{{i}}" data-tooltip="OSE.Delete"><i class="fas fa-trash"></i></a></td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+      <button type="button" data-action="addClassModifier"><i class="fas fa-plus"></i> {{localize 'OSE.classes.AddModifier'}}</button>
+      {{else}}
+      <p class="hint">{{localize 'OSE.classes.ModifiersGmOnly'}}</p>
+      {{/if}}
+    </div>
+
     <div class="tab {{tabs.restrictions.cssClass}}" data-group="primary" data-tab="restrictions">
       {{#if editing}}
       <div class="class-fields">
