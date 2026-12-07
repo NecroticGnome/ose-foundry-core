@@ -582,7 +582,10 @@ export default class OseActor extends Actor {
       title += ` ${game.i18n.localize("OSE.saves.poison.short")} (${data.roll.poison})`;
     }
 
-    const rollMethod = actorType === "character" ? OseDice.RollSave : OseDice.Roll;
+    // The dialog offered by RollSave adds the magic and poison modifiers itself, so it
+    // is only safe to use when those modifiers are not already in the roll value.
+    const rollMethod =
+      actorType === "character" && !options.magic && !options.poison ? OseDice.RollSave : OseDice.Roll;
 
     // Roll and return
     return rollMethod({

@@ -6,6 +6,7 @@ const globals = globalThis as unknown as Record<string, unknown>;
 
 let forcedDie = 10;
 const captures: Array<Record<string, unknown>> = [];
+const formulas: string[] = [];
 
 class ForcedRoll {
   formula: string;
@@ -14,6 +15,7 @@ class ForcedRoll {
 
   constructor(formula = "") {
     this.formula = formula;
+    formulas.push(formula);
   }
 
   async evaluate() {
@@ -41,7 +43,44 @@ config.Dice = { rollModes: {} };
 config.sounds = { dice: "dice" };
 
 const foundryGlobal = globals.foundry as Record<string, unknown>;
+
+type DialogButton = {
+  action: string;
+  callback?: (event: unknown, button: unknown) => unknown;
+};
+
+type DialogOptions = {
+  buttons: DialogButton[];
+  submit: () => void;
+};
+
+class FakeDialog {
+  static open: FakeDialog[] = [];
+  options: DialogOptions;
+
+  constructor(options: DialogOptions) {
+    this.options = options;
+    FakeDialog.open.push(this);
+  }
+
+  render() {
+    return this;
+  }
+
+  actions() {
+    return this.options.buttons.map((button) => button.action);
+  }
+
+  async press(action: string) {
+    const button = this.options.buttons.find((entry) => entry.action === action);
+    if (!button?.callback) throw new Error(`No ${action} button in the save dialog`);
+    await button.callback({}, { form: { bonus: { value: "" }, rollMode: { value: "publicroll" } } });
+    this.options.submit();
+  }
+}
+
 foundryGlobal.applications = {
+  api: { DialogV2: FakeDialog },
   handlebars: {
     renderTemplate: vi.fn(async (_template: string, templateData: Record<string, unknown>) => {
       captures.push(templateData);
@@ -52,6 +91,10 @@ foundryGlobal.applications = {
 
 const gameGlobal = globals.game as Record<string, unknown>;
 gameGlobal.user = { id: "u1" };
+gameGlobal.release = { generation: 13 };
+gameGlobal.settings = {
+  get: (_scope: string, key: string) => (key === "invertedCtrlBehavior" ? false : "publicroll"),
+};
 gameGlobal.i18n = {
   localize: (key: string) =>
     key === "OSE.saves.magic.short" ? "vs Magic" : key === "OSE.saves.poison.short" ? "vs Poison" : key,
@@ -124,5 +167,65 @@ describe("rollSave programmatic options", () => {
     expect(result().isSuccess).toBe(false);
     expect(title()).toBe(baseTitle);
     expect(actor.system.saves.death.value).toBe(baseSave);
+  });
+});
+
+describe("rollSave dialog selection with magic and poison", () => {
+  const currentDialog = () => {
+    const dialog = FakeDialog.open.at(-1);
+    if (!dialog) throw new Error("rollSave did not open a dialog");
+    return dialog;
+  };
+
+  // Waits for the async template render that precedes the dialog construction.
+  const rollSaveThroughDialog = async (actor: object, options: Record<string, unknown>, action = "ok") => {
+    const known = FakeDialog.open.length;
+    const pending = OseActor.prototype.rollSave.call(actor, "death", options);
+    for (let tick = 0; tick < 20 && FakeDialog.open.length === known; tick++) {
+      await Promise.resolve();
+    }
+    await currentDialog().press(action);
+    return pending;
+  };
+
+  beforeEach(() => {
+    captures.length = 0;
+    formulas.length = 0;
+    FakeDialog.open.length = 0;
+    forcedDie = 10;
+  });
+
+  it("still offers the magic and poison buttons when neither is in the roll value", async () => {
+    const actor = makeActor();
+    await rollSaveThroughDialog(actor, {});
+    expect(currentDialog().actions()).toEqual(["ok", "magic", "Poison", "cancel"]);
+    expect(formulas.at(-1)).toBe("1d20");
+  });
+
+  it("opens the plain roll dialog when magic is already applied, so the modifier is not doubled", async () => {
+    const actor = makeActor();
+    await rollSaveThroughDialog(actor, { magic: true });
+    expect(currentDialog().actions()).toEqual(["ok", "cancel"]);
+    expect(formulas.at(-1)).toBe("1d20+3");
+    expect(result().total).toBe(10 + 3);
+    expect(title()).toBe(`${baseTitle} vs Magic (3)`);
+  });
+
+  it("opens the plain roll dialog when poison is already applied, so the modifier is not doubled", async () => {
+    const actor = makeActor();
+    await rollSaveThroughDialog(actor, { poison: true });
+    expect(currentDialog().actions()).toEqual(["ok", "cancel"]);
+    expect(formulas.at(-1)).toBe("1d20+1");
+    expect(result().total).toBe(10 + 1);
+    expect(title()).toBe(`${baseTitle} vs Poison (1)`);
+  });
+
+  it("opens the plain roll dialog when both modifiers are already applied", async () => {
+    const actor = makeActor();
+    await rollSaveThroughDialog(actor, { magic: true, poison: true });
+    expect(currentDialog().actions()).toEqual(["ok", "cancel"]);
+    expect(formulas.at(-1)).toBe("1d20+3+1");
+    expect(result().total).toBe(10 + 3 + 1);
+    expect(title()).toBe(`${baseTitle} vs Magic (3) vs Poison (1)`);
   });
 });
