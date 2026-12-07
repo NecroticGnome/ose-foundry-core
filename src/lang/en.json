@@ -542,6 +542,7 @@
   "OSE.classes.MaxSpellLevelHint": "Sets how many spell levels the progression table shows. Default is 6.",
   "OSE.classes.SpellListHint": "The spell list this class casts from (e.g. Magic-User).",
   "OSE.warnings.spellUnallocated": "{item} isn't allocated to any of this character's classes.",
+  "OSE.warnings.spellMisassigned": "{item} has no matching class assignment, so it is using the {pool} spell slots. Set Cast As on the spell so it casts at the right level.",
   "OSE.warnings.classCombination": "{cls} and {other} are classes of similar function and can't normally be combined.",
   "OSE.classes.RemoveWithAbilities": "Remove {name}? The following abilities came with it. Untick any you want to keep.",
   "OSE.classes.StartTitle": "Add {cls}",

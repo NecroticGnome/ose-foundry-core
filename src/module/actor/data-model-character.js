@@ -154,10 +154,11 @@ export default class OseDataModelCharacter extends foundry.abstract.TypeDataMode
     this.spellPools = [];
     this.spellAssignment = {};
     this.unallocatedSpells = [];
+    this.misassignedSpells = [];
     const { classes } = this;
     if (!classes.length) return;
     const spells = this.spellList;
-    const { pools, assignment, other } = buildSpellPools(
+    const { pools, assignment, other, fallbacks } = buildSpellPools(
       classes.map((c) => ({
         id: c.id,
         name: c.name,
@@ -201,6 +202,11 @@ export default class OseDataModelCharacter extends foundry.abstract.TypeDataMode
     this.spellAssignment = assignment;
     this.unallocatedSpells = spells.filter((s) => other.includes(s.id));
     this.otherSpellLevels = byLevel(this.unallocatedSpells);
+    this.misassignedSpells = fallbacks.map((f) => ({
+      id: f.id,
+      name: spells.find((s) => s.id === f.id)?.name ?? f.id,
+      pool: f.pool,
+    }));
   }
 
   #prepareWarnings() {
@@ -249,6 +255,7 @@ export default class OseDataModelCharacter extends foundry.abstract.TypeDataMode
         Object.entries(this.parent._source.system.scores ?? {}).map(([k, v]) => [k, v?.value]),
       ),
       unallocatedSpells: (this.unallocatedSpells ?? []).map((s) => ({ id: s.id, name: s.name })),
+      misassignedSpells: (this.misassignedSpells ?? []).map((s) => ({ id: s.id, name: s.name, pool: s.pool })),
       abilities: getItemsOfActorOfType(this.parent, "ability").map((a) => ({
         id: a.id,
         name: a.name,

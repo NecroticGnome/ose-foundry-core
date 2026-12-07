@@ -89,6 +89,24 @@ describe("buildSpellPools", () => {
     });
   });
 
+  it("reports a spell whose Cast As class is not on the character", () => {
+    const result = buildSpellPools([cleric, mage], [spell("s", 1, "Cleric", { castAs: "druid" })]);
+    expect(result.fallbacks).toEqual([{ id: "s", pool: "Cleric" }]);
+  });
+
+  it("reports a spell that only fits the single pool", () => {
+    expect(buildSpellPools([mage], [spell("s", 1, "Druid")]).fallbacks).toEqual([{ id: "s", pool: "Magic-User" }]);
+  });
+
+  it("does not report spells placed by their own list or an explicit choice", () => {
+    const result = buildSpellPools([cleric, mage], [
+      spell("a", 1, "Cleric"),
+      spell("b", 1, "Magic-User", { castAs: "cleric" }),
+      spell("c", 1, "Cleric", { castAs: "none" }),
+    ]);
+    expect(result.fallbacks).toEqual([]);
+  });
+
   it("counts cast spells against their own pool", () => {
     const { pools } = buildSpellPools(
       [cleric, mage],
