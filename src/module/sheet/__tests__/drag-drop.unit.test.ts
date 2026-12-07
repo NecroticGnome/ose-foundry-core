@@ -76,6 +76,39 @@ describe("onDropFolder", () => {
       { name: "B", type: "ability", system: {}, flags: { ose: { grantedBy: grant } } },
     ]);
   });
+
+  it("tags every owned ability in a world folder dropped on an ability group", async () => {
+    const owned = (name: string) => ({
+      uuid: `Item.${name}`,
+      name,
+      type: "ability",
+      system: {},
+      toObject: () => ({ name, type: "ability", system: {} }),
+    });
+    vi.stubGlobal(
+      "fromUuid",
+      vi.fn(() => {
+        throw new Error("world items must not be resolved from uuid");
+      }),
+    );
+    let created: Record<string, unknown>[] = [];
+    const sheet = {
+      actor: { createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items) },
+    };
+    const folder = {
+      type: "Item",
+      contents: [owned("A"), owned("B")],
+      getSubfolders: () => [],
+    };
+
+    await onDropFolder(sheet, groupEvent("class.thief"), folder);
+
+    const grant = { type: "class", key: "thief" };
+    expect(created).toEqual([
+      { name: "A", type: "ability", system: {}, flags: { ose: { grantedBy: grant } } },
+      { name: "B", type: "ability", system: {}, flags: { ose: { grantedBy: grant } } },
+    ]);
+  });
 });
 
 describe("onDropItem ability groups", () => {
