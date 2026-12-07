@@ -217,6 +217,7 @@ declare global {
       "ose.tweaksMigrated": boolean;
       "ose.spellSlotsRepaired": boolean;
       "ose.systemMigrationVersion": string;
+      "ose.situationalModifiers": unknown[];
     }
   }
 }

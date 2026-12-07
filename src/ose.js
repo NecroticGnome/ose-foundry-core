@@ -33,6 +33,7 @@ import templates from "./module/preloadTemplates";
 import * as renderList from "./module/renderList";
 import { initializeTokenRing, promptTokenRingSelection } from "./module/rings";
 import registerSettings from "./module/settings";
+import { applySituationalModifier, registerSituationalModifiers } from "./module/situational-modifiers";
 import OseWelcomeScreen from "./module/welcome/welcome-screen";
 
 import "./e2e";
@@ -61,6 +62,7 @@ Hooks.once("init", async () => {
 
   // Register custom system settings
   registerSettings();
+  registerSituationalModifiers();
 
   CONFIG.Combat.documentClass = OSECombat;
   CONFIG.Combatant.documentClass = OSECombatant;
@@ -82,6 +84,7 @@ Hooks.once("init", async () => {
     startingProgress,
     rollsStartingHp,
     convertSingleActor,
+    applySituationalModifier,
   };
 
   // Init Party Sheet handler
