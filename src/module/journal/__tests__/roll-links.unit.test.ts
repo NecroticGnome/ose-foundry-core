@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { chanceLink, parseRollLinks, registerRollLinks, rollLink } from "../roll-links";
+import type OseActor from "../../actor/entity";
+import { actorsForLink, chanceLink, parseRollLinks, registerRollLinks, rollLink } from "../roll-links";
 
 describe("parseRollLinks", () => {
   it("reads chance, save and ability links", () =>
@@ -74,9 +75,9 @@ describe("editor menu", () => {
     const skills = config.ose?.entries.find((e) => e.action === "ose-skills");
     expect(skills?.title).toBe("OSE.editor.Skills");
     expect(skills?.children?.map((c) => c.action)).toEqual(
-      Object.keys((globalThis as unknown as { CONFIG: { OSE: { exploration_skills: object } } }).CONFIG.OSE.exploration_skills).map(
-        (key) => `ose-skill-${key}`,
-      ),
+      Object.keys(
+        (globalThis as unknown as { CONFIG: { OSE: { exploration_skills: object } } }).CONFIG.OSE.exploration_skills,
+      ).map((key) => `ose-skill-${key}`),
     );
   });
 });
@@ -102,4 +103,16 @@ describe("roll link click", () => {
     expect(actor.rollExploration).toHaveBeenCalledWith("ld", { event });
     expect(actor.rollCheck).not.toHaveBeenCalled();
   });
+});
+
+describe("actorsForLink", () => {
+  const character = { type: "character", name: "Hero" } as unknown as OseActor;
+  const monster = { type: "monster", name: "Orc" } as unknown as OseActor;
+
+  it("keeps every actor for save links", () =>
+    expect(actorsForLink("save", [character, monster])).toEqual([character, monster]));
+  it("keeps only characters for ability links", () =>
+    expect(actorsForLink("ability", [monster, character])).toEqual([character]));
+  it("keeps none when only unsupported actors are selected", () =>
+    expect(actorsForLink("ability", [monster])).toEqual([]));
 });
