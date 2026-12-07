@@ -81,6 +81,16 @@ describe("editor menu", () => {
   });
 });
 
+describe("module load", () => {
+  it("loads before the init hook creates CONFIG.OSE", async () => {
+    vi.resetModules();
+    // src/ose.js assigns CONFIG.OSE inside its init hook, after this module has been evaluated.
+    vi.stubGlobal("CONFIG", { TextEditor: { enrichers: [] } });
+    const { parseRollLinks: parse } = await import("../roll-links");
+    expect(parse("[LD](skill:ld)")).toEqual([{ label: "LD", kind: "skill", key: "ld", die: 6 }]);
+  });
+});
+
 describe("roll link click", () => {
   it("rolls the exploration skill on each selected actor", () => {
     const { click } = register();

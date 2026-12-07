@@ -7,7 +7,7 @@
  */
 import type { EditorView } from "prosemirror-view";
 import type OseActor from "../actor/entity";
-import type { ExplorationSkill } from "../config";
+import { type ExplorationSkill, OSE } from "../config";
 import skipRollDialogCheck from "../helpers-behaviour";
 import Dice from "../helpers-dice";
 
@@ -34,7 +34,7 @@ const SAVE_ALIASES: Record<string, string> = {
 };
 const SAVES = ["death", "wand", "paralysis", "breath", "spell", ...Object.keys(SAVE_ALIASES)];
 const ABILITIES = ["str", "int", "wis", "dex", "con", "cha"];
-const SKILLS = Object.keys(CONFIG.OSE.exploration_skills);
+const SKILLS = Object.keys(OSE.exploration_skills);
 
 const LINK = new RegExp(
   `\\[([^\\]]+)\\]\\((chance:\\d+(?:/\\d+)?|save:(?:${SAVES.join("|")})|ability:(?:${ABILITIES.join("|")})|skill:(?:${SKILLS.join("|")}))\\)`,
@@ -183,19 +183,17 @@ const addEditorMenu = (menu: Menu, config: DropDowns) => {
       {
         action: "ose-saves",
         title: loc("OSE.category.saves"),
-        children: links("save", CONFIG.OSE.saves_long, (save) => game.i18n.format("OSE.roll.save", { save })),
+        children: links("save", OSE.saves_long, (save) => game.i18n.format("OSE.roll.save", { save })),
       },
       {
         action: "ose-checks",
         title: loc("OSE.editor.Checks"),
-        children: links("ability", CONFIG.OSE.scores, (attribute) =>
-          game.i18n.format("OSE.roll.attribute", { attribute }),
-        ),
+        children: links("ability", OSE.scores, (attribute) => game.i18n.format("OSE.roll.attribute", { attribute })),
       },
       {
         action: "ose-skills",
         title: loc("OSE.editor.Skills"),
-        children: links("skill", CONFIG.OSE.exploration_skills, (exploration) =>
+        children: links("skill", OSE.exploration_skills, (exploration) =>
           game.i18n.format("OSE.roll.exploration", { exploration }),
         ),
       },
