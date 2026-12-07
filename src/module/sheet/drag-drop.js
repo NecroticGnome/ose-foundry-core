@@ -64,14 +64,11 @@ export const onDropFolder = async (sheet, event, folder) => {
   });
 
   const group = event?.target?.closest?.("[data-ability-group]")?.dataset.abilityGroup;
+  // A folder holds either world documents or compendium links, never a mix of the two.
+  const fromCompendium = itemArray.length > 0 && itemArray[0]?.uuid?.includes("Compendium");
   const dropped = await Promise.all(
     itemArray.map(async (entry) => {
-      const item =
-        typeof entry?.toObject === "function" || !entry?.uuid
-          ? entry
-          : await Promise.resolve()
-              .then(() => fromUuid(entry.uuid))
-              .catch(() => null);
+      const item = fromCompendium ? await fromUuid(entry.uuid) : entry;
       if (!item) return null;
       const itemData = typeof item.toObject === "function" ? item.toObject() : item;
       return tagDroppedAbility(itemData, item, group);

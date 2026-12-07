@@ -46,7 +46,12 @@ describe("abilityOwner", () => {
       getFlag: (_scope: string, key: string) => flags[key],
     };
 
-    expect(groupedAbility(item, "ose")).toEqual({ grantedBy: mu, groupOverride: elf, classKey: undefined, requirements: "" });
+    expect(groupedAbility(item, "ose")).toEqual({
+      grantedBy: mu,
+      groupOverride: elf,
+      classKey: undefined,
+      requirements: "",
+    });
   });
 
   it("leaves unmatched abilities in the plain list", () => {

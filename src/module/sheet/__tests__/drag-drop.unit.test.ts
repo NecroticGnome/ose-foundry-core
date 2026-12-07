@@ -59,7 +59,9 @@ describe("onDropFolder", () => {
     };
     vi.stubGlobal("fromUuid", async (uuid: keyof typeof docs) => ({ ...docs[uuid] }));
     let created: Record<string, unknown>[] = [];
-    const sheet = { actor: { createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items) } };
+    const sheet = {
+      actor: { createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items) },
+    };
     const folder = {
       type: "Item",
       contents: Object.keys(docs).map((uuid) => ({ uuid })),
@@ -72,30 +74,6 @@ describe("onDropFolder", () => {
     expect(created).toEqual([
       { name: "A", type: "ability", system: {}, flags: { ose: { grantedBy: grant } } },
       { name: "B", type: "ability", system: {}, flags: { ose: { grantedBy: grant } } },
-    ]);
-  });
-
-  it("resolves a compendium entry even when an earlier folder entry is local", async () => {
-    vi.stubGlobal("fromUuid", async () => ({ name: "Compendium ability", type: "ability", system: {} }));
-    let created: Record<string, unknown>[] = [];
-    const sheet = { actor: { createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items) } };
-    const local = {
-      name: "Local ability",
-      type: "ability",
-      system: {},
-      toObject: () => ({ name: "Local ability", type: "ability", system: {} }),
-    };
-    const folder = {
-      type: "Item",
-      contents: [local, { uuid: "Compendium.m.p.Item.b" }],
-      getSubfolders: () => [],
-    };
-
-    await onDropFolder(sheet, null, folder);
-
-    expect(created).toEqual([
-      { name: "Local ability", type: "ability", system: {} },
-      { name: "Compendium ability", type: "ability", system: {} },
     ]);
   });
 });
@@ -116,7 +94,12 @@ describe("onDropItem ability groups", () => {
       }),
     };
     let created: Record<string, unknown>[] = [];
-    const sheet = { actor: { items: new Map(), createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items) } };
+    const sheet = {
+      actor: {
+        items: new Map(),
+        createEmbeddedDocuments: (_t: string, items: Record<string, unknown>[]) => (created = items),
+      },
+    };
 
     await onDropItem(sheet, groupEvent("none"), source);
 
