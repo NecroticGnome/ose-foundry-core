@@ -33,6 +33,8 @@ import templates from "./module/preloadTemplates";
 import * as renderList from "./module/renderList";
 import { initializeTokenRing, promptTokenRingSelection } from "./module/rings";
 import registerSettings from "./module/settings";
+import { processConditionTurn, registerConditions } from "./module/condition-runtime";
+import { applyCondition } from "./module/conditions";
 import OseWelcomeScreen from "./module/welcome/welcome-screen";
 
 import "./e2e";
@@ -61,6 +63,7 @@ Hooks.once("init", async () => {
 
   // Register custom system settings
   registerSettings();
+  registerConditions();
 
   CONFIG.Combat.documentClass = OSECombat;
   CONFIG.Combatant.documentClass = OSECombatant;
@@ -82,6 +85,8 @@ Hooks.once("init", async () => {
     startingProgress,
     rollsStartingHp,
     convertSingleActor,
+    applyCondition,
+    processConditionTurn,
   };
 
   // Init Party Sheet handler
@@ -185,6 +190,10 @@ Hooks.on("renderChatMessageHTML", chat.addChatMessageButtons);
 Hooks.on("renderRollTableSheet", treasure.augmentTable);
 Hooks.on("renderActiveEffectConfig", augmentEffectConfig);
 Hooks.on("updateActor", party.update);
+Hooks.on("updateCombat", async (combat, changed) => {
+  if (!game.settings.get(game.system.id, "conditionTurns")) return;
+  await processConditionTurn(combat, changed);
+});
 /**
  * @param {OSECombatTracker} app - The combat tracker application
  * @param {HTMLElement} html - The HTML element of the combat tracker
