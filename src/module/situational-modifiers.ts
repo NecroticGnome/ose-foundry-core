@@ -6,17 +6,21 @@
  * it creates an Active Effect owned by the named modifier, so the same
  * modifier can be toggled on several actors without editing prepared data.
  */
+import { buildEffectData, type Change } from "./classes/effects";
 import { tweakFields } from "./effects/tweaks";
 
-export type ModifierTarget =
-  | "initiative"
-  | "melee"
-  | "missile"
-  | "meleeDamage"
-  | "missileDamage"
-  | "ac"
-  | "magic"
-  | "xp";
+export type ModifierTarget = "initiative" | "melee" | "missile" | "meleeDamage" | "missileDamage" | "ac" | "magic";
+
+/** The targets accepted by the world setting and its data schema. */
+export const TARGETS: readonly ModifierTarget[] = [
+  "initiative",
+  "melee",
+  "missile",
+  "meleeDamage",
+  "missileDamage",
+  "ac",
+  "magic",
+];
 
 export interface SituationalModifier {
   id: string;
@@ -44,9 +48,8 @@ export const parseModifier = (value: unknown): SituationalModifier | null => {
     .toLowerCase()
     .replace(/[\s-]+/g, "_");
   const label = String(raw.label ?? "").trim();
-  const target = String(raw.target ?? "")
-    .trim()
-    .toLowerCase() as ModifierTarget;
+  const rawTarget = String(raw.target ?? "").trim();
+  const target = TARGETS.find((t) => t.toLowerCase() === rawTarget.toLowerCase()) ?? (rawTarget as ModifierTarget);
   const number = Number(raw.value);
   if (!ID.test(id) || !label || !(target in modifierPaths()) || !Number.isFinite(number)) return null;
   return { id, label, target, value: number };
@@ -56,23 +59,18 @@ export const parseModifier = (value: unknown): SituationalModifier | null => {
 export const parseModifiers = (value: unknown): SituationalModifier[] =>
   (Array.isArray(value) ? value : []).map(parseModifier).filter((m): m is SituationalModifier => !!m);
 
-/** Active Effect changes for a modifier. AC also changes ascending AC so either mode benefits. */
-export const modifierChanges = (modifier: SituationalModifier, type = "character") => {
+/** Active Effect changes for a modifier, in the shape the running Foundry version expects. */
+export const modifierChanges = (modifier: SituationalModifier, type = "character"): Change[] => {
   const path = modifierPaths(type)[modifier.target];
-  if (!path) return [];
-  const changes = [{ key: path, mode: 2 as const, value: modifier.value }];
-  const ac = tweakFields(type).find((field) => field.id === "ac");
-  if (modifier.target === "ac" && ac?.twin) changes.push({ key: ac.twin, mode: 2 as const, value: modifier.value });
-  return changes;
+  return path ? [{ key: path, type: "add", value: modifier.value }] : [];
 };
 
 /** Stable effect name and flags for a modifier, so repeat application replaces rather than stacks. */
-export const modifierEffectData = (modifier: SituationalModifier, type = "character") => ({
-  name: modifier.label,
-  icon: "icons/svg/aura.svg",
-  flags: { [game.system.id]: { situationalModifier: modifier.id } },
-  changes: modifierChanges(modifier, type),
-});
+export const modifierEffectData = (modifier: SituationalModifier, type = "character") =>
+  buildEffectData(modifier.label, modifierChanges(modifier, type), game.release.generation, {
+    img: "icons/svg/aura.svg",
+    flags: { [game.system.id]: { situationalModifier: modifier.id } },
+  });
 
 /** Find the existing Active Effects that represent one named modifier. */
 export const modifierEffects = (actor: { effects?: Iterable<{ flags?: unknown }> }, id: string) => {
@@ -88,23 +86,20 @@ export const modifierEffects = (actor: { effects?: Iterable<{ flags?: unknown }>
 type EffectRecord = { id?: string; flags?: unknown };
 
 type ModifierActor = {
+  type: string;
   effects?: Iterable<EffectRecord>;
   createEmbeddedDocuments?: (type: string, data: unknown[], options?: unknown) => Promise<unknown>;
   deleteEmbeddedDocuments?: (type: string, ids: string[], options?: unknown) => Promise<unknown>;
 };
 
 /** A no-duplicate plan for turning one named modifier on or off for an actor. */
-export const planModifierSync = (
-  actor: ModifierActor,
-  modifier: SituationalModifier,
-  active: boolean,
-  type = "character",
-) => {
+export const planModifierSync = (actor: ModifierActor, modifier: SituationalModifier, active: boolean) => {
   const existing = modifierEffects(actor, modifier.id);
+  const changes = modifierChanges(modifier, actor.type);
   if (active)
-    return existing.length
+    return existing.length || !changes.length
       ? { create: [], deleteIds: [] }
-      : { create: [modifierEffectData(modifier, type)], deleteIds: [] };
+      : { create: [modifierEffectData(modifier, actor.type)], deleteIds: [] };
   return { create: [], deleteIds: existing.map((effect) => String((effect as EffectRecord).id ?? "")).filter(Boolean) };
 };
 
@@ -113,9 +108,8 @@ export const applySituationalModifier = async (
   actor: ModifierActor,
   modifier: SituationalModifier,
   active: boolean,
-  type = "character",
 ) => {
-  const { create, deleteIds } = planModifierSync(actor, modifier, active, type);
+  const { create, deleteIds } = planModifierSync(actor, modifier, active);
   if (deleteIds.length && actor.deleteEmbeddedDocuments) {
     await actor.deleteEmbeddedDocuments("ActiveEffect", deleteIds);
   }
@@ -127,13 +121,21 @@ export const applySituationalModifier = async (
 
 /** Register the world setting and publish the registry on CONFIG.OSE. */
 export const registerSituationalModifiers = () => {
+  const { ArrayField, SchemaField, StringField, NumberField } = foundry.data.fields;
   const settings = game.settings as unknown as { register(namespace: string, key: string, config: unknown): void };
   settings.register(game.system.id, "situationalModifiers", {
     name: "OSE.Setting.SituationalModifiers",
     hint: "OSE.Setting.SituationalModifiersHint",
     scope: "world",
-    config: true,
-    type: new foundry.data.fields.ArrayField(new foundry.data.fields.ObjectField()),
+    config: false,
+    type: new ArrayField(
+      new SchemaField({
+        id: new StringField({ required: true, blank: false, validate: (v: string) => ID.test(v) }),
+        label: new StringField({ required: true, blank: false }),
+        target: new StringField({ required: true, choices: TARGETS }),
+        value: new NumberField({ required: true, nullable: false }),
+      }),
+    ),
     default: [],
     restricted: true,
   });
