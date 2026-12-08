@@ -3,14 +3,7 @@
  */
 import { applyCondition, type ConditionActor, conditionsForTiming, parseConditions, saveTarget } from "./conditions";
 
-type CombatLike = {
-  turn: number | null;
-  round?: number | null;
-  previous: { actor?: ConditionActor } | null;
-  combatant?: { actor?: ConditionActor };
-  getFlag?: (scope: string, key: string) => unknown;
-  setFlag?: (scope: string, key: string, value: unknown) => Promise<unknown>;
-};
+type CombatantLike = { actor?: unknown };
 
 /** Read and validate the condition registry from world settings. */
 export const registeredConditions = () => {
@@ -44,12 +37,6 @@ export const registerConditions = () => {
   Object.defineProperty(CONFIG.OSE, "conditions", { configurable: true, get: registeredConditions });
 };
 
-/** Which phases a turn change should process, if any. */
-export const phasesForChange = (changed: Record<string, unknown> = {}) => {
-  if (!("turn" in changed) && !("round" in changed)) return [];
-  return ["end", "start"] as const;
-};
-
 /** Resolve one condition's optional formula and save, then notify and remove it when cleared. */
 export const resolveTimedCondition = async (
   actor: ConditionActor,
@@ -80,24 +67,21 @@ export const resolveTimedCondition = async (
   }
 };
 
-/** Process timed conditions for a combat turn change. Active GM only. */
-export const processConditionTurn = async (combat: CombatLike, changed: Record<string, unknown> = {}) => {
+/** Process timed conditions for one combatant at one turn phase. */
+export const processConditionTurn = async (
+  combatant: CombatantLike | null | undefined,
+  timing: "start" | "end",
+) => {
   if (!game.user?.isActiveGM) return [];
-  const phases = phasesForChange(changed);
-  if (!phases.length) return [];
-  const key = `${combat.round ?? ""}:${combat.turn ?? ""}`;
-  if (combat.getFlag?.(game.system.id, "conditionTurn") === key) return [];
-  await combat.setFlag?.(game.system.id, "conditionTurn", key);
+  const settings = game.settings as unknown as { get(namespace: string, key: string): unknown };
+  if (!settings.get(game.system.id, "conditionTurns")) return [];
+  const actor = combatant?.actor as ConditionActor | null | undefined;
+  if (!actor) return [];
   const registry = registeredConditions();
-  if (!registry.length) return [];
   const processed: string[] = [];
-  for (const phase of phases) {
-    const actor = phase === "end" ? combat.previous?.actor : combat.combatant?.actor;
-    if (!actor) continue;
-    for (const condition of conditionsForTiming(registry, actor, phase)) {
-      await resolveTimedCondition(actor, condition);
-      processed.push(`${phase}:${condition.id}`);
-    }
+  for (const condition of conditionsForTiming(registry, actor, timing)) {
+    await resolveTimedCondition(actor, condition);
+    processed.push(`${timing}:${condition.id}`);
   }
   return processed;
 };

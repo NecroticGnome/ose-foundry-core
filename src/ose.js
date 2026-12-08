@@ -190,10 +190,6 @@ Hooks.on("renderChatMessageHTML", chat.addChatMessageButtons);
 Hooks.on("renderRollTableSheet", treasure.augmentTable);
 Hooks.on("renderActiveEffectConfig", augmentEffectConfig);
 Hooks.on("updateActor", party.update);
-Hooks.on("updateCombat", async (combat, changed) => {
-  if (!game.settings.get(game.system.id, "conditionTurns")) return;
-  await processConditionTurn(combat, changed);
-});
 /**
  * @param {OSECombatTracker} app - The combat tracker application
  * @param {HTMLElement} html - The HTML element of the combat tracker
