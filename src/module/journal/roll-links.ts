@@ -7,13 +7,14 @@
  */
 import type { EditorView } from "prosemirror-view";
 import type OseActor from "../actor/entity";
+import { type ExplorationSkill, OSE } from "../config";
 import skipRollDialogCheck from "../helpers-behaviour";
 import Dice from "../helpers-dice";
 
 // biome-ignore lint/suspicious/noExplicitAny: the JS dice helper's options are inferred too narrowly
 const OseDice = Dice as any;
 
-type Kind = "chance" | "save" | "ability";
+type Kind = "chance" | "save" | "ability" | "skill";
 
 export interface RollLink {
   label: string;
@@ -33,9 +34,10 @@ const SAVE_ALIASES: Record<string, string> = {
 };
 const SAVES = ["death", "wand", "paralysis", "breath", "spell", ...Object.keys(SAVE_ALIASES)];
 const ABILITIES = ["str", "int", "wis", "dex", "con", "cha"];
+const SKILLS = Object.keys(OSE.exploration_skills);
 
 const LINK = new RegExp(
-  `\\[([^\\]]+)\\]\\((chance:\\d+(?:/\\d+)?|save:(?:${SAVES.join("|")})|ability:(?:${ABILITIES.join("|")}))\\)`,
+  `\\[([^\\]]+)\\]\\((chance:\\d+(?:/\\d+)?|save:(?:${SAVES.join("|")})|ability:(?:${ABILITIES.join("|")})|skill:(?:${SKILLS.join("|")}))\\)`,
   "g",
 );
 
@@ -88,9 +90,11 @@ const rollChance = (target: number, die: number, label: string, event: MouseEven
   });
 };
 
-/** Actors that can roll a link's kind. Ability checks only roll for characters. */
+/** Actors that can roll a link's kind. Ability and exploration-skill checks only roll for characters. */
 export const actorsForLink = (kind: string | undefined, actors: OseActor[]): OseActor[] =>
-  actors.filter((actor) => kind !== "ability" || (actor as { type?: string }).type === "character");
+  actors.filter(
+    (actor) => (kind !== "ability" && kind !== "skill") || (actor as { type?: string }).type === "character",
+  );
 
 const onClick = (event: MouseEvent) => {
   const link = (event.target as HTMLElement | null)?.closest<HTMLElement>("a.ose-roll-link");
@@ -115,6 +119,7 @@ const onClick = (event: MouseEvent) => {
   }
   for (const actor of actors) {
     if (kind === "save") actor.rollSave(key, { event });
+    else if (kind === "skill") actor.rollExploration(key as ExplorationSkill, { event });
     else actor.rollCheck(key, { event });
   }
 };
@@ -198,13 +203,18 @@ const addEditorMenu = (menu: Menu, config: DropDowns) => {
       {
         action: "ose-saves",
         title: loc("OSE.category.saves"),
-        children: links("save", CONFIG.OSE.saves_long, (save) => game.i18n.format("OSE.roll.save", { save })),
+        children: links("save", OSE.saves_long, (save) => game.i18n.format("OSE.roll.save", { save })),
       },
       {
         action: "ose-checks",
         title: loc("OSE.editor.Checks"),
-        children: links("ability", CONFIG.OSE.scores, (attribute) =>
-          game.i18n.format("OSE.roll.attribute", { attribute }),
+        children: links("ability", OSE.scores, (attribute) => game.i18n.format("OSE.roll.attribute", { attribute })),
+      },
+      {
+        action: "ose-skills",
+        title: loc("OSE.editor.Skills"),
+        children: links("skill", OSE.exploration_skills, (exploration) =>
+          game.i18n.format("OSE.roll.exploration", { exploration }),
         ),
       },
     ],
