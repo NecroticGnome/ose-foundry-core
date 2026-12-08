@@ -556,6 +556,7 @@ export default class OseActor extends Actor {
     const rollParts = ["1d20"];
     const actorData = this.system;
     const actorType = this.type;
+    const bonus = Number(options.bonus) || 0;
 
     const data = {
       actor: this,
@@ -568,7 +569,22 @@ export default class OseActor extends Actor {
       details: game.i18n.format("OSE.roll.details.save", { save: label }),
     };
 
-    const rollMethod = actorType === "character" ? OseDice.RollSave : OseDice.Roll;
+    // Saves are met at or above the target, so a positive bonus lowers it.
+    data.roll.target = data.roll.type === "above" ? data.roll.target - bonus : data.roll.target + bonus;
+
+    let title = game.i18n.format("OSE.roll.save", { save: label });
+    if (options.magic) {
+      rollParts.push(`${data.roll.magic}`);
+      title += ` ${game.i18n.localize("OSE.saves.magic.short")} (${data.roll.magic})`;
+    }
+    if (options.poison) {
+      rollParts.push(`${data.roll.poison}`);
+      title += ` ${game.i18n.localize("OSE.saves.poison.short")} (${data.roll.poison})`;
+    }
+
+    // The dialog offered by RollSave adds the magic and poison modifiers itself, so it
+    // is only safe to use when those modifiers are not already in the roll value.
+    const rollMethod = actorType === "character" && !options.magic && !options.poison ? OseDice.RollSave : OseDice.Roll;
 
     // Roll and return
     return rollMethod({
@@ -578,7 +594,7 @@ export default class OseActor extends Actor {
       skipDialog: options.fastForward || skipRollDialogCheck(options.event),
       speaker: ChatMessage.getSpeaker({ actor: this }),
       flavor: game.i18n.format("OSE.roll.save", { save: label }),
-      title: game.i18n.format("OSE.roll.save", { save: label }),
+      title,
       chatMessage: options.chatMessage,
     });
   }
