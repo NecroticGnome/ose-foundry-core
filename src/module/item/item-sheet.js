@@ -540,7 +540,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
     return this.item.createEmbeddedDocuments("ActiveEffect", [data]);
   }
 
-  _onAddClassModifier() {
+  static _onAddClassModifier() {
     if (!this.canEditClass) return;
     const modifiers = readClassModifiers(this.#classModifierEffect() ?? {});
     const used = new Set(modifiers.map((m) => m.key));
@@ -548,7 +548,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
     return this.#saveClassModifiers([...modifiers, { key, value: 1 }]);
   }
 
-  _onRemoveClassModifier(_event, target) {
+  static _onRemoveClassModifier(_event, target) {
     if (!this.canEditClass) return;
     const index = Number(target.dataset.index);
     const modifiers = readClassModifiers(this.#classModifierEffect() ?? {}).filter((_m, i) => i !== index);
