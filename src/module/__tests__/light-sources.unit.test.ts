@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   advanceLight,
   hasLightChange,
+  hasLightSourceData,
   isLit,
   parseLight,
   planAdvanceLights,
@@ -30,13 +31,22 @@ describe("isLit and tokenLightChanges", () => {
     expect(isLit({ ...lit(), radius: 0 })).toBe(false);
   });
 
-  it("maps feet to grid units and only lights a lit source", () => {
-    expect(tokenLightChanges(lit(), { distance: 5, units: "ft" })).toEqual({ dim: 6, bright: 0 });
-    expect(tokenLightChanges(lit(), { distance: 1.5, units: "m" }).dim).toBeCloseTo(6.096, 3);
-    expect(tokenLightChanges({ ...lit(), active: false }, { distance: 5, units: "ft" })).toEqual({
+  it("keeps feet independent of grid distance and converts metres by unit only", () => {
+    expect(tokenLightChanges(lit(), { units: "ft" })).toEqual({ dim: 30, bright: 0 });
+    expect(tokenLightChanges(lit(), { units: "m" }).dim).toBeCloseTo(30 / 3.280839895, 3);
+    expect(tokenLightChanges({ ...lit(), active: false }, { units: "ft" })).toEqual({
       dim: 0,
       bright: 0,
     });
+  });
+});
+
+describe("hasLightSourceData", () => {
+  it("distinguishes a configured light from blank item defaults", () => {
+    expect(hasLightSourceData({ active: false, turns: 0, remaining: 0, radius: 0 })).toBe(false);
+    expect(hasLightSourceData(undefined)).toBe(false);
+    expect(hasLightSourceData({ active: true, turns: 0, remaining: 0, radius: 0 })).toBe(true);
+    expect(hasLightSourceData({ active: false, turns: 6, remaining: 6, radius: 30 })).toBe(true);
   });
 });
 

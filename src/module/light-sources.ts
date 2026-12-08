@@ -14,7 +14,6 @@ export interface LightState {
 }
 
 export interface SceneGridLike {
-  distance?: number;
   units?: string;
 }
 
@@ -52,15 +51,19 @@ export const parseLight = (value: unknown): LightState => {
 /** A light is lit only while active, with fuel left, and with a positive radius. */
 export const isLit = (light: LightState) => light.active && light.remaining > 0 && light.radius > 0;
 
-/** Foundry token light fields. The item stores feet; the token stores grid units. */
+/** Foundry token light fields. Convert feet to the scene's display unit only. */
 export const tokenLightChanges = (light: LightState, grid?: SceneGridLike) => {
-  const distance = Number(grid?.distance);
   const feetPerUnit = FEET_PER_SCENE_UNIT[String(grid?.units ?? "").trim().toLowerCase()] ?? 1;
-  const radius = Number.isFinite(distance) && distance > 0 ? light.radius / (distance * feetPerUnit) : light.radius;
   return {
-    dim: isLit(light) ? Math.max(0, radius) : 0,
+    dim: isLit(light) ? Math.max(0, light.radius / feetPerUnit) : 0,
     bright: 0,
   };
+};
+
+/** Whether an item carries actual light-source data rather than blank defaults. */
+export const hasLightSourceData = (value: unknown): boolean => {
+  const light = parseLight(value);
+  return light.active || light.turns > 0 || light.remaining > 0 || light.radius > 0;
 };
 
 /** Whether an update payload touches `system.light`, nested or dotted. */

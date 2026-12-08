@@ -95,7 +95,7 @@
           </div>
         </label>
         {{/unless}}
-        {{#if (eq type "item")}}
+        {{#if isLightSource}}
         <fieldset class="light-source">
           <legend>{{localize "OSE.items.LightSource"}}</legend>
           <label class="form-group">
@@ -116,7 +116,9 @@
             </div>
           </label>
           <label class="form-group">
-            <span class="form-label">{{localize "OSE.items.LightRemaining"}}</span>
+            <span class="form-label" data-tooltip="OSE.items.LightRemainingHint">
+              {{localize "OSE.items.LightRemaining"}}
+            </span>
             <div class="form-fields">
               <input
                 type="text"
