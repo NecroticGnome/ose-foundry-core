@@ -58,11 +58,18 @@ type MenuBuilder = (menu: unknown, config: MenuConfig) => void;
 
 const register = () => {
   const listeners: Record<string, Handler> = {};
+  const enrichers: { pattern: RegExp; enricher: (match: RegExpMatchArray) => HTMLElement }[] = [];
   let buildMenu: MenuBuilder | undefined;
   vi.stubGlobal("document", {
     addEventListener: (type: string, fn: Handler) => {
       listeners[type] = fn;
     },
+    createElement: () => ({
+      classList: { add: vi.fn() },
+      dataset: {} as Record<string, string>,
+      innerHTML: "",
+      append: vi.fn(),
+    }),
   });
   vi.stubGlobal("Hooks", {
     on: (_name: string, fn: MenuBuilder) => {
@@ -70,15 +77,29 @@ const register = () => {
     },
   });
   const ose = (globalThis as unknown as { CONFIG: { OSE: unknown } }).CONFIG.OSE;
-  vi.stubGlobal("CONFIG", { OSE: ose, TextEditor: { enrichers: [] } });
+  vi.stubGlobal("CONFIG", { OSE: ose, TextEditor: { enrichers } });
   registerRollLinks();
   return {
     click: (event: unknown) => listeners.click?.(event),
     buildMenu: (config: MenuConfig) => buildMenu?.({ schema: { nodes: {} } }, config),
+    enrich: (match: RegExpMatchArray) => enrichers[0]?.enricher(match),
   };
 };
 
 afterEach(() => vi.unstubAllGlobals());
+
+describe("roll link enrichment", () => {
+  it("draws the die named by a chance link", () => {
+    const { enrich } = register();
+    const element = enrich([
+      "[Find secret doors](chance:1/20)",
+      "Find secret doors",
+      "chance:1/20",
+    ] as RegExpMatchArray);
+    expect(element?.innerHTML).toContain("fa-dice-d20");
+    expect(element?.dataset).toMatchObject({ kind: "chance", key: "1", die: "20" });
+  });
+});
 
 describe("editor menu", () => {
   it("offers one exploration-skill entry per configured skill", () => {

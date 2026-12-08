@@ -73,7 +73,8 @@ const enrich = (match: RegExpMatchArray) => {
   // content-link for automatic styling.
   a.classList.add("content-link", "ose-roll-link");
   Object.assign(a.dataset, { kind, key, die: String(die) });
-  a.innerHTML = `<i class="fa-solid fa-dice-${kind === "chance" ? "d6" : "d20"}" inert></i>`;
+  const icon = kind === "chance" ? `fa-dice-d${[4, 6, 8, 10, 12, 20].includes(die) ? die : 6}` : "fa-dice-d20";
+  a.innerHTML = `<i class="fa-solid ${icon}" inert></i>`;
   a.append(label);
   return a;
 };
