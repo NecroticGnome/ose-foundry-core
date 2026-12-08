@@ -16,10 +16,10 @@ jobs:
     steps:
       # Standard required steps for a Node.js package
       - name: Checkout repository to add to workspace
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js version 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: 'npm'
@@ -36,9 +36,9 @@ jobs:
       # Doing it this way works for forks as well
       - name: Insert release-specific values in manifest file
         id: sub_manifest_link_version
-        uses: microsoft/variable-substitution@v1
-        with:
-          files: "system.json"
+        run: |
+          jq '.id = env.id | .title = env.title | .version = env.version | .url = env.url | .manifest = env.manifest | .download = env.download' system.json > system.tmp
+          mv system.tmp system.json
         env:
           id: ose
           title: "Old-School Essentials"
