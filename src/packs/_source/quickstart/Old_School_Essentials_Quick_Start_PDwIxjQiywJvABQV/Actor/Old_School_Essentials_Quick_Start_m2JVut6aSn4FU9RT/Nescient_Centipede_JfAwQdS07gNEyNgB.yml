@@ -1,7 +1,7 @@
 _id: JfAwQdS07gNEyNgB
 name: Nescient Centipede
 type: monster
-img: systems/ose/assets/quickstart/tokens/letter-c.webp
+img: systems/ose/assets/quickstart/art/giant-centipede.webp
 folder: m2JVut6aSn4FU9RT
 sort: 0
 system:
@@ -48,7 +48,7 @@ system:
     biography: >-
       <p>2′-long centipede with orange freckles splattered across its iridescent
       purple
-      exoskeleton.</p><p>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.lkJOQhoKVOcL79s2]</p>
+      exoskeleton.</p><p>@UUID[JournalEntry.IbNWIIRnug528cWk.JournalEntryPage.lkJOQhoKVOcL79s2]</p><hr><p>Art by Frank Scacalossi from his collection of free-for-personal-use VTT tokens at https://youseethis.blog/tokens. Inclusion in the OSE Foundry VTT Quick-Start with permission of the artist.</p>
     alignment: Neutral
     xp: '6'
     specialAbilities: '0'
@@ -72,7 +72,7 @@ prototypeToken:
     attribute: hp
   lockRotation: true
   texture:
-    src: systems/ose/assets/quickstart/tokens/letter-c.Token.webp
+    src: systems/ose/assets/quickstart/tokens/nescient-centipede.Token.webp
     fit: contain
   width: 1
   height: 1

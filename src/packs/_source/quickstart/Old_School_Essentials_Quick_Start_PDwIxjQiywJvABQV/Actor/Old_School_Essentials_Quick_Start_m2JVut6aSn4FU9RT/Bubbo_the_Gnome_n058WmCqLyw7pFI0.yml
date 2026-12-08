@@ -1,7 +1,7 @@
 _id: n058WmCqLyw7pFI0
 name: Bubbo the Gnome
 type: monster
-img: systems/ose/assets/quickstart/tokens/letter-b.webp
+img: systems/ose/assets/quickstart/art/gnome.webp
 folder: m2JVut6aSn4FU9RT
 sort: 0
 system:
@@ -73,7 +73,7 @@ prototypeToken:
     attribute: hp
   lockRotation: true
   texture:
-    src: systems/ose/assets/quickstart/tokens/letter-b.Token.webp
+    src: systems/ose/assets/quickstart/tokens/bubbo.Token.webp
     fit: contain
   width: 1
   height: 1
