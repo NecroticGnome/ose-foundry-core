@@ -1,14 +1,27 @@
 /**
  * @file Document-facing light source helpers.
  */
-import { type LightState, parseLight, planAdvanceLights, tokenLightChanges } from "./light-sources";
+import {
+  type LightState,
+  type SceneGridLike,
+  hasLightChange,
+  parseLight,
+  planAdvanceLights,
+  tokenLightChanges,
+} from "./light-sources";
+
+type LightTokenPlaceable = {
+  isOwner: boolean;
+  document: {
+    parent?: { grid?: SceneGridLike };
+    update: (data: unknown) => Promise<unknown>;
+  };
+};
 
 type LightItem = {
   id: string;
   system?: { light?: unknown };
-  parent?: {
-    getActiveTokens?: () => Iterable<{ isOwner: boolean; update: (data: unknown) => Promise<unknown> }>;
-  };
+  parent?: { getActiveTokens?: () => Iterable<LightTokenPlaceable> };
   update: (data: unknown) => Promise<unknown>;
 };
 
@@ -29,11 +42,15 @@ export const syncItemLight = async (
   _options: unknown = {},
   _userId = "",
 ) => {
-  const keys = Object.keys(change).filter((key) => key.startsWith("system.light"));
-  if (!keys.length) return;
+  if (!hasLightChange(change)) return [];
   const light: LightState = parseLight(item.system?.light);
   const tokens = [...(item.parent?.getActiveTokens?.() ?? [])].filter((token) => token.isOwner);
-  const update = { light: tokenLightChanges(light) };
-  await Promise.all(tokens.map((token) => token.update(update)));
-  return update;
+  const updates = await Promise.all(
+    tokens.map(async (token) => {
+      const update = { light: tokenLightChanges(light, token.document.parent?.grid) };
+      await token.document.update(update);
+      return update;
+    }),
+  );
+  return updates;
 };

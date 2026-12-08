@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { advanceLight, isLit, parseLight, planAdvanceLights, tokenLightChanges } from "../light-sources";
+import {
+  advanceLight,
+  hasLightChange,
+  isLit,
+  parseLight,
+  planAdvanceLights,
+  tokenLightChanges,
+} from "../light-sources";
 
 const lit = (remaining = 5) => ({ active: true, turns: 5, remaining, radius: 30 });
 
@@ -23,9 +30,22 @@ describe("isLit and tokenLightChanges", () => {
     expect(isLit({ ...lit(), radius: 0 })).toBe(false);
   });
 
-  it("maps only a lit source to a positive token light radius", () => {
-    expect(tokenLightChanges(lit())).toEqual({ dim: 30, bright: 0 });
-    expect(tokenLightChanges({ ...lit(), active: false })).toEqual({ dim: 0, bright: 0 });
+  it("maps feet to grid units and only lights a lit source", () => {
+    expect(tokenLightChanges(lit(), { distance: 5, units: "ft" })).toEqual({ dim: 6, bright: 0 });
+    expect(tokenLightChanges(lit(), { distance: 1.5, units: "m" }).dim).toBeCloseTo(6.096, 3);
+    expect(tokenLightChanges({ ...lit(), active: false }, { distance: 5, units: "ft" })).toEqual({
+      dim: 0,
+      bright: 0,
+    });
+  });
+});
+
+describe("hasLightChange", () => {
+  it("matches nested and dotted light updates only", () => {
+    expect(hasLightChange({ system: { light: { active: true } } })).toBe(true);
+    expect(hasLightChange({ "system.light.radius": 30 })).toBe(true);
+    expect(hasLightChange({ system: { cost: 1 } })).toBe(false);
+    expect(hasLightChange({ system: { lighting: true } })).toBe(false);
   });
 });
 

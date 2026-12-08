@@ -168,6 +168,38 @@
         flex: 0 0 90px;
       }
 
+      .light-source {
+        flex: 0 0 auto;
+        min-width: 0;
+        margin: 0;
+        padding: 0 2px 2px;
+        border: 1px solid var(--color-border);
+        border-radius: 3px;
+
+        > legend {
+          padding: 0 3px;
+          font-size: var(--font-size-12);
+        }
+
+        .form-group {
+          gap: 0;
+          font-size: var(--font-size-12);
+
+          > .form-label {
+            flex: 0 0 48px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+          }
+
+          > .form-fields {
+            flex: 1 1 auto;
+            min-width: 0;
+            justify-content: flex-end;
+          }
+        }
+      }
+
       .form-group.block-input {
         flex-direction: column;
         align-items: stretch;

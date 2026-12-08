@@ -1,9 +1,10 @@
 /**
  * @file Generic light-source lifetime helpers.
  *
- * A light source is a physical item with a number of turns remaining. Abstract
- * helpers plan updates; document writes stay at the edge so the rules can be
- * tested without a live world.
+ * A light source is a physical item with a number of turns remaining. Radius
+ * is stored in feet, the unit OSE rules use. Abstract helpers plan updates;
+ * document writes stay at the edge so the rules can be tested without a live
+ * world.
  */
 export interface LightState {
   active: boolean;
@@ -12,7 +13,25 @@ export interface LightState {
   radius: number;
 }
 
+export interface SceneGridLike {
+  distance?: number;
+  units?: string;
+}
+
 const DEFAULT_LIGHT: LightState = { active: false, turns: 0, remaining: 0, radius: 0 };
+const FEET_PER_METER = 3.280839895;
+const FEET_PER_SCENE_UNIT: Record<string, number> = {
+  "": 1,
+  "'": 1,
+  ft: 1,
+  foot: 1,
+  feet: 1,
+  m: FEET_PER_METER,
+  meter: FEET_PER_METER,
+  meters: FEET_PER_METER,
+  metre: FEET_PER_METER,
+  metres: FEET_PER_METER,
+};
 
 /** Normalize untrusted light data from old items or imported content. */
 export const parseLight = (value: unknown): LightState => {
@@ -33,11 +52,26 @@ export const parseLight = (value: unknown): LightState => {
 /** A light is lit only while active, with fuel left, and with a positive radius. */
 export const isLit = (light: LightState) => light.active && light.remaining > 0 && light.radius > 0;
 
-/** Foundry token light fields. Radius is stored in scene units by the item. */
-export const tokenLightChanges = (light: LightState) => ({
-  dim: isLit(light) ? light.radius : 0,
-  bright: 0,
-});
+/** Foundry token light fields. The item stores feet; the token stores grid units. */
+export const tokenLightChanges = (light: LightState, grid?: SceneGridLike) => {
+  const distance = Number(grid?.distance);
+  const feetPerUnit = FEET_PER_SCENE_UNIT[String(grid?.units ?? "").trim().toLowerCase()] ?? 1;
+  const radius = Number.isFinite(distance) && distance > 0 ? light.radius / (distance * feetPerUnit) : light.radius;
+  return {
+    dim: isLit(light) ? Math.max(0, radius) : 0,
+    bright: 0,
+  };
+};
+
+/** Whether an update payload touches `system.light`, nested or dotted. */
+export const hasLightChange = (change: unknown, path: readonly string[] = []): boolean => {
+  if (!change || typeof change !== "object") return false;
+  return Object.entries(change).some(([key, value]) => {
+    const next = [...path, key];
+    const field = next.join(".");
+    return field === "system.light" || field.startsWith("system.light.") || hasLightChange(value, next);
+  });
+};
 
 /** Advance one turn. A source at zero goes dark and stays at zero. */
 export const advanceLight = (light: LightState) => {

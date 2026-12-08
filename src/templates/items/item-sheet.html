@@ -100,19 +100,39 @@
           <legend>{{localize "OSE.items.LightSource"}}</legend>
           <label class="form-group">
             <span class="form-label">{{localize "OSE.items.LightActive"}}</span>
-            <div class="form-fields"><input type="checkbox" name="system.light.active" {{checked system.light.active}} data-dtype="Boolean" /></div>
+            <div class="form-fields">
+              <input
+                type="checkbox"
+                name="system.light.active"
+                {{checked system.light.active}}
+                data-dtype="Boolean"
+              />
+            </div>
           </label>
           <label class="form-group">
             <span class="form-label">{{localize "OSE.items.LightTurns"}}</span>
-            <div class="form-fields"><input type="text" name="system.light.turns" value="{{system.light.turns}}" data-dtype="Number" /></div>
+            <div class="form-fields">
+              <input type="text" name="system.light.turns" value="{{system.light.turns}}" data-dtype="Number" />
+            </div>
           </label>
           <label class="form-group">
             <span class="form-label">{{localize "OSE.items.LightRemaining"}}</span>
-            <div class="form-fields"><input type="text" name="system.light.remaining" value="{{system.light.remaining}}" data-dtype="Number" /></div>
+            <div class="form-fields">
+              <input
+                type="text"
+                name="system.light.remaining"
+                value="{{system.light.remaining}}"
+                data-dtype="Number"
+              />
+            </div>
           </label>
           <label class="form-group">
-            <span class="form-label">{{localize "OSE.items.LightRadius"}}</span>
-            <div class="form-fields"><input type="text" name="system.light.radius" value="{{system.light.radius}}" data-dtype="Number" /></div>
+            <span class="form-label" data-tooltip="OSE.items.LightRadiusHint">
+              {{localize "OSE.items.LightRadius"}}
+            </span>
+            <div class="form-fields">
+              <input type="text" name="system.light.radius" value="{{system.light.radius}}" data-dtype="Number" />
+            </div>
           </label>
         </fieldset>
         {{/if}}
