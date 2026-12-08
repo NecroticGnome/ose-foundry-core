@@ -179,19 +179,26 @@ export default ({ describe, it, expect, after, before }: QuenchMethods) => {
       const typed = actor?.sheet?.element.querySelector<HTMLInputElement>('input[name="system.details.treasure.type"]');
       expect(typed?.value).equal("C + 100gp");
 
-      const tables = await RollTable.create([{ name: `Treasure A ${key}` }, { name: `Treasure B ${key}` }]);
-      const links = tables.map((t) => `@UUID[RollTable.${t.id}]`).join(" ");
-      await actor?.update({ "system.details.treasure.table": links });
-      await actor?.sheet?.render({ force: true });
-      await waitForInput();
-      const field = actor?.sheet?.element.querySelector(".treasure-table");
-      expect(field?.querySelectorAll(".treasure-links a").length).equal(2);
-      expect(field?.querySelector(".treasure-summary a")?.textContent?.trim()).equal(`Treasure A ${key}`);
-      expect(field?.querySelector(".treasure-summary .more")?.textContent).equal("+2");
-      expect(field?.querySelector<HTMLInputElement>('input[name="system.details.treasure.type"]')?.value).equal(
-        "C + 100gp",
-      );
-      await RollTable.deleteDocuments(tables.map((t) => t.id as string));
+      const tables = (await RollTable.create([
+        { name: `Treasure A ${key}` },
+        { name: `Treasure B ${key}` },
+      ])) as unknown as RollTable[];
+      try {
+        const links = tables.map((t) => `@UUID[RollTable.${t.id}]`).join(" ");
+        await actor?.update({ "system.details.treasure.table": links });
+        await actor?.sheet?.render({ force: true });
+        await waitForInput();
+        const field = actor?.sheet?.element.querySelector(".treasure-table");
+        expect(field?.querySelectorAll(".treasure-links a").length).equal(2);
+        // Creation order isn't guaranteed, so compare with the first link.
+        expect(field?.querySelector(".treasure-summary a")?.textContent?.trim()).equal(tables[0]?.name);
+        expect(field?.querySelector(".treasure-summary .more")?.textContent).equal("+2");
+        expect(field?.querySelector<HTMLInputElement>('input[name="system.details.treasure.type"]')?.value).equal(
+          "C + 100gp",
+        );
+      } finally {
+        await RollTable.deleteDocuments(tables.map((t) => t.id as string));
+      }
     });
   });
 
