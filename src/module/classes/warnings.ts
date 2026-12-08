@@ -41,6 +41,7 @@ export interface WarningInput {
   equippedWeapons: { id: string; name: string; tags: string[]; granted?: boolean }[];
   scores: Record<string, number>;
   unallocatedSpells: { id: string; name: string }[];
+  misassignedSpells?: { id: string; name: string; pool: string }[];
   abilities: { id: string; name: string; requirements: string }[];
   sharedColumns?: { id: string; key: string; cls: string; other: string; used: string }[];
 }
@@ -204,6 +205,9 @@ export const computeWarnings = (input: WarningInput): Warning[] => {
   }
   for (const spell of input.unallocatedSpells ?? []) {
     out.push(warn("spellUnallocated", spell.id, { item: spell.name }));
+  }
+  for (const spell of input.misassignedSpells ?? []) {
+    out.push(warn("spellMisassigned", spell.id, { item: spell.name, pool: spell.pool }));
   }
   if (classes.some((c) => c.hasTable)) {
     for (const cls of classes.filter((c) => !c.hasTable)) out.push(warn("customMix", cls.id, { cls: cls.name }));

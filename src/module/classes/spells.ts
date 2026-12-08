@@ -53,6 +53,12 @@ export const NO_POOL = "none";
 
 const isCaster = (c: PoolClass) => c.levels.some((r) => Object.values(r.spellSlots ?? {}).some((n) => n > 0));
 
+/** A spell placed in a pool it was not assigned to, so the player can fix the assignment. */
+export interface PoolFallback {
+  id: string;
+  pool: string;
+}
+
 /** Builds each caster's pool; `bonus` is slots from effects, per spell level. */
 export const buildSpellPools = (classes: PoolClass[], spells: PoolSpell[], bonus: Record<string, number> = {}) => {
   const pools: SpellPool[] = classes.filter(isCaster).map((c) => {
@@ -72,29 +78,36 @@ export const buildSpellPools = (classes: PoolClass[], spells: PoolSpell[], bonus
   }
 
   const byList = (s: PoolSpell) => pools.find((p) => normaliseName(p.list) === normaliseName(s.class));
-  const place = (s: PoolSpell) => {
-    if (s.castAs === NO_POOL) return null;
+  // A pool counts as assigned when Cast As names it, or when the spell's own list picks it out and
+  // Cast As is empty. Any other placement is a guess the player should correct.
+  const place = (s: PoolSpell): { pool: SpellPool | null; guessed: boolean } => {
+    if (s.castAs === NO_POOL) return { pool: null, guessed: false };
     const chosen = pools.find((p) => p.key === s.castAs);
-    if (chosen) return chosen;
-    return byList(s) ?? (pools.length === 1 ? pools[0] : null) ?? null;
+    if (chosen) return { pool: chosen, guessed: false };
+    const listed = byList(s);
+    if (listed) return { pool: listed, guessed: Boolean(s.castAs) };
+    const only = pools.length === 1 ? (pools[0] ?? null) : null;
+    return { pool: only, guessed: Boolean(only) };
   };
 
   const assignment: Record<string, string | null> = {};
   const other: string[] = [];
+  const fallbacks: PoolFallback[] = [];
   // No tabled caster: slots stay hand-entered and nothing is "unallocated".
-  if (!pools.length) return { pools, assignment, other };
+  if (!pools.length) return { pools, assignment, other, fallbacks };
   for (const s of spells) {
-    const pool = place(s);
+    const { pool, guessed } = place(s);
     assignment[s.id] = pool?.key ?? null;
     if (!pool) {
       other.push(s.id);
       continue;
     }
+    if (guessed) fallbacks.push({ id: s.id, pool: pool.name });
     const lvl = String(s.lvl);
     pool.slots[lvl] = pool.slots[lvl] ?? { max: 0, used: 0 };
     pool.slots[lvl].used += Number(s.cast) || 0;
   }
-  return { pools, assignment, other };
+  return { pools, assignment, other, fallbacks };
 };
 
 // The level a spell is cast at as defined by its pool's class level otherwise returns the provided fallback.
@@ -106,7 +119,12 @@ export const casterLevelOf = (
   fallback: number,
 ) => {
   const pool = pools.find((p) => p.key === assignment[spellId]);
-  return classes.find((c) => c.id === pool?.classId)?.level || fallback;
+  if (pool) return classes.find((c) => c.id === pool.classId)?.level || fallback;
+  const casterLevels = classes
+    .filter((c) => pools.some((p) => p.classId === c.id))
+    .map((c) => c.level)
+    .filter((level) => level > 0);
+  return casterLevels.length ? Math.max(...casterLevels) : fallback;
 };
 
 // A monster casts at its set caster level otherwise falling back to the monsters HD count.

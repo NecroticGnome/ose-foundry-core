@@ -228,6 +228,13 @@ describe("spell warnings", () => {
   it("warns about spells not allocated to a class, on the spell", () => {
     expect(keys(input({ unallocatedSpells: [{ id: "s", name: "Sleep" }] }))).toEqual(["spellUnallocated:s"]);
   });
+
+  it("warns when a spell is placed in a pool its class assignment doesn't name", () => {
+    const warnings = computeWarnings(input({ misassignedSpells: [{ id: "s", name: "Sleep", pool: "Magic-User" }] }));
+    expect(warnings.map((w) => [w.key, w.itemId, w.message, w.data])).toEqual([
+      ["spellMisassigned", "s", "OSE.warnings.spellMisassigned", { item: "Sleep", pool: "Magic-User" }],
+    ]);
+  });
 });
 
 describe("class combination warnings", () => {
