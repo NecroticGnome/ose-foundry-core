@@ -1103,7 +1103,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+      src: systems/ose/assets/quickstart/tokens/giant-poisonous-frog.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1203,7 +1203,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+      src: systems/ose/assets/quickstart/tokens/giant-poisonous-frog.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1303,7 +1303,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1450,7 +1450,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1597,7 +1597,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1744,7 +1744,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1844,7 +1844,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -1944,7 +1944,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2044,7 +2044,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2144,7 +2144,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2244,7 +2244,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-b.Token.webp
+      src: systems/ose/assets/quickstart/tokens/bubbo.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2344,7 +2344,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2444,7 +2444,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2544,7 +2544,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2644,7 +2644,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2744,7 +2744,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -2883,7 +2883,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -3022,7 +3022,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -3161,7 +3161,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -3300,7 +3300,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-w.Token.webp
+      src: systems/ose/assets/quickstart/tokens/gullygug-warrior.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5
@@ -4339,7 +4339,7 @@ tokens:
       attribute: hp
     lockRotation: true
     texture:
-      src: systems/ose/assets/quickstart/tokens/letter-c.Token.webp
+      src: systems/ose/assets/quickstart/tokens/nescient-centipede.Token.webp
       fit: contain
       anchorX: 0.5
       anchorY: 0.5

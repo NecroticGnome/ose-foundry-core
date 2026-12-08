@@ -1,7 +1,7 @@
 _id: q2DI6tE5vmv2dUk4
 name: Gullygug Patron
 type: monster
-img: systems/ose/assets/quickstart/tokens/letter-p.webp
+img: systems/ose/assets/quickstart/art/gullygug.webp
 folder: m2JVut6aSn4FU9RT
 sort: 0
 system:
@@ -69,7 +69,7 @@ prototypeToken:
     attribute: hp
   lockRotation: true
   texture:
-    src: systems/ose/assets/quickstart/tokens/letter-p.Token.webp
+    src: systems/ose/assets/quickstart/tokens/gullygug-patron.Token.webp
     fit: contain
   width: 1
   height: 1

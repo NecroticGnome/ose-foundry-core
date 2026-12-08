@@ -1,7 +1,7 @@
 _id: B8gUdW6HX9Vllc4B
 name: Giant Poisonous Frog
 type: monster
-img: systems/ose/assets/quickstart/tokens/letter-f.webp
+img: systems/ose/assets/quickstart/art/giant-poisonous-frog.webp
 folder: m2JVut6aSn4FU9RT
 sort: 0
 system:
@@ -71,7 +71,7 @@ prototypeToken:
     attribute: hp
   lockRotation: true
   texture:
-    src: systems/ose/assets/quickstart/tokens/letter-f.Token.webp
+    src: systems/ose/assets/quickstart/tokens/giant-poisonous-frog.Token.webp
     fit: contain
   width: 1
   height: 1
