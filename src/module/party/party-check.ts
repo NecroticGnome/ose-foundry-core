@@ -1,89 +1,138 @@
 /**
- * @file Pure helpers for a single shared die resolved against each party actor.
+ * @file Rules for a group check: the GM names a check, then each player rolls their own die.
  */
-import type { Attribute, ExplorationSkill } from "../config";
+import type { Attribute, ExplorationSkill, RollType, Save } from "../config";
 
-export type CheckSource = { type: "exploration" | "score" | "save"; key: string };
-export type CheckMode = "below" | "above";
+/** How a check is compared with its target. `check` is the score rule with natural 1 and 20. */
+export type CheckDirection = RollType | "check";
+
+export type CheckSourceType = "exploration" | "score" | "save" | "ability";
+export type CheckSource = { type: CheckSourceType; key: string };
 
 export interface PartyCheck {
   label: string;
-  formula: string;
-  mode: CheckMode;
   source: CheckSource;
 }
 
-export interface PartyActor {
-  id: string;
+export interface PartyCheckAbility {
   name: string;
+  type: string;
   system?: {
-    exploration?: Partial<Record<ExplorationSkill, number>>;
-    scores?: Partial<Record<Attribute, { value?: number }>>;
-    saves?: Record<string, { value?: number }>;
+    roll?: string;
+    rollType?: RollType | "";
+    rollTarget?: number | null;
+    effectiveTarget?: number | null;
   };
 }
 
-export interface PartyCheckResult {
-  actorId: string;
+export interface PartyCheckActor {
+  id: string;
   name: string;
-  target: number | null;
-  success: boolean | null;
+  ownership?: Record<string, number | undefined>;
+  system?: {
+    exploration?: Partial<Record<ExplorationSkill, number>>;
+    scores?: Partial<Record<Attribute, { value?: number }>>;
+    saves?: Partial<Record<Save, { value?: number }>>;
+  };
+  items?: Iterable<PartyCheckAbility>;
 }
 
-/** Normalize untrusted dialog data into a check request. */
+/** One actor's own die and target, taken from the source the GM chose. */
+export interface ActorCheck {
+  actorId: string;
+  name: string;
+  formula: string;
+  direction: CheckDirection;
+  target: number;
+}
+
+const sourceTypes: CheckSourceType[] = ["exploration", "score", "save", "ability"];
+
+const finite = (value: unknown): number | null => (typeof value === "number" && Number.isFinite(value) ? value : null);
+
+const findAbility = (actor: PartyCheckActor, name: string): PartyCheckAbility | undefined => {
+  for (const item of actor.items ?? []) {
+    if (item.type === "ability" && item.name === name) return item;
+  }
+  return undefined;
+};
+
+/** Normalize untrusted dialog data. The formula comes from the source, never from the dialog. */
 export const parsePartyCheck = (value: unknown): PartyCheck | null => {
   if (!value || typeof value !== "object") return null;
   const raw = value as Record<string, unknown>;
   const label = String(raw.label ?? "").trim();
-  const formula = String(raw.formula ?? "")
-    .replace(/\s+/g, "")
-    .toLowerCase();
   const combined = String(raw.source ?? "");
-  const [sourceType, sourceKey] = combined.includes(":") ? combined.split(":", 2) : [raw.type, raw.key];
-  const type = sourceType === "score" || sourceType === "save" ? sourceType : "exploration";
-  const key = String(sourceKey ?? "").trim();
-  const mode = raw.mode === "above" || (raw.mode === undefined && type === "save") ? "above" : "below";
-  if (!label || !/^\d*d\d+(?:[+-]\d+)?$/.test(formula) || !key) return null;
-  return { label, formula, mode, source: { type, key } };
+  const separator = combined.indexOf(":");
+  if (separator < 1) return null;
+  const type = combined.slice(0, separator) as CheckSourceType;
+  if (!sourceTypes.includes(type) || !label) return null;
+  let key: string;
+  try {
+    key = decodeURIComponent(combined.slice(separator + 1)).trim();
+  } catch {
+    return null;
+  }
+  return key ? { label, source: { type, key } } : null;
 };
 
-/** A target is a number already stored on the actor, never a derived guess. */
-export const targetFor = (actor: PartyActor, source: CheckSource): number | null => {
-  if (source.type === "exploration") {
-    const target = actor.system?.exploration?.[source.key as ExplorationSkill];
-    return typeof target === "number" && Number.isFinite(target) ? target : null;
+/** Names of rollable abilities in the party, including class skills with their own die and target. */
+export const abilityChoices = (actors: PartyCheckActor[]): string[] => {
+  const names = new Set<string>();
+  for (const actor of actors) {
+    for (const item of actor.items ?? []) {
+      if (item.type === "ability" && item.system?.roll) names.add(item.name);
+    }
   }
-  if (source.type === "score") {
-    const target = actor.system?.scores?.[source.key as Attribute]?.value;
-    return typeof target === "number" && Number.isFinite(target) ? target : null;
-  }
-  const target = actor.system?.saves?.[source.key]?.value;
-  return typeof target === "number" && Number.isFinite(target) ? target : null;
+  return [...names].sort((a, b) => a.localeCompare(b));
 };
 
-/** One die result, compared against each actor's own target. Missing targets do not succeed. */
-export const evaluatePartyCheck = (total: number, actors: PartyActor[], check: PartyCheck): PartyCheckResult[] =>
-  actors.map((actor) => {
-    const target = targetFor(actor, check.source);
-    const success = target === null ? null : check.mode === "above" ? total >= target : total <= target;
-    return { actorId: actor.id, name: actor.name, target, success };
+/** A target is a number the system already stores or derives, never a fresh table. */
+export const targetFor = (actor: PartyCheckActor, source: CheckSource): number | null => {
+  if (source.type === "exploration") return finite(actor.system?.exploration?.[source.key as ExplorationSkill]);
+  if (source.type === "score") return finite(actor.system?.scores?.[source.key as Attribute]?.value);
+  if (source.type === "save") return finite(actor.system?.saves?.[source.key as Save]?.value);
+  const ability = findAbility(actor, source.key);
+  return finite(ability?.system?.effectiveTarget ?? ability?.system?.rollTarget);
+};
+
+/** Die and comparison for one actor. Ability items carry their own formula, so a d6 thief variant keeps its die. */
+export const checkForActor = (actor: PartyCheckActor, source: CheckSource): ActorCheck | null => {
+  const target = targetFor(actor, source);
+  if (target === null) return null;
+  const base = { actorId: actor.id, name: actor.name, target };
+  if (source.type === "ability") {
+    const ability = findAbility(actor, source.key);
+    const formula = ability?.system?.roll?.replace(/\s/g, "") ?? "";
+    const direction = ability?.system?.rollType;
+    if (!formula || !direction) return null;
+    return { ...base, formula, direction };
+  }
+  if (source.type === "exploration") return { ...base, formula: "1d6", direction: "below" };
+  if (source.type === "save") return { ...base, formula: "1d20", direction: "above" };
+  return { ...base, formula: "1d20", direction: "check" };
+};
+
+/** The public card names the check but never names actors or outcomes. */
+export const partyCheckCard = (check: PartyCheck): string =>
+  `<p><strong>${escapeHtml(check.label)}</strong></p><p>${escapeHtml(game.i18n.localize("OSE.partyCheck.RollPrompt"))}</p>`;
+
+/** Each actor's owner receives only their own die and target. */
+export const partyCheckInstruction = (check: PartyCheck, checkForOne: ActorCheck): string => {
+  const directionKey =
+    checkForOne.direction === "above"
+      ? "OSE.roll.direction.orHigher"
+      : checkForOne.direction === "result"
+        ? "OSE.roll.direction.exactly"
+        : "OSE.roll.direction.orLower";
+  const direction = game.i18n.format(directionKey, { target: String(checkForOne.target) });
+  const instruction = game.i18n.format("OSE.partyCheck.RollOwn", {
+    formula: checkForOne.formula,
+    direction,
   });
-
-/** Public card text hides the shared die while showing who can use the rolled result. */
-export const partyCheckSummary = (check: PartyCheck, results: PartyCheckResult[]) => {
-  const succeeded = results.filter((r) => r.success === true).map((r) => r.name);
-  const failed = results.filter((r) => r.success === false).map((r) => r.name);
-  const list = (names: string[]) => (names.length ? names.join(", ") : "-");
-  return `<p><strong>${escapeHtml(check.label)}</strong></p><p>${game.i18n.localize("OSE.partyCheck.Succeeded")}: ${list(succeeded.map(escapeHtml))}</p><p>${game.i18n.localize("OSE.partyCheck.Failed")}: ${list(failed.map(escapeHtml))}</p>`;
-};
-
-/** GM-only card text includes the shared die so the GM can adjudicate retries. */
-export const partyCheckGmText = (check: PartyCheck, total: number, results: PartyCheckResult[]) => {
-  const rows = results.map((r) => `${escapeHtml(r.name)}: ${r.target ?? "-"}`).join("; ");
-  return `<p><strong>${escapeHtml(check.label)}</strong></p><p>${game.i18n.format("OSE.partyCheck.SharedDie", {
-    formula: check.formula,
-    total: String(total),
-  })}</p><p>${rows}</p>`;
+  const scoreNote =
+    checkForOne.direction === "check" ? `<p>${escapeHtml(game.i18n.localize("OSE.partyCheck.ScoreNote"))}</p>` : "";
+  return `<p><strong>${escapeHtml(check.label)}</strong></p><p>${escapeHtml(instruction)}</p>${scoreNote}`;
 };
 
 const escapeHtml = (value: string) =>
@@ -91,6 +140,3 @@ const escapeHtml = (value: string) =>
     /[&<>"']/g,
     (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char] ?? char,
   );
-
-/** Escape user data before it enters a chat card. */
-export const escapeCheckText = escapeHtml;
