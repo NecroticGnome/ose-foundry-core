@@ -318,6 +318,47 @@ export default ({ describe, it, expect, after, afterEach }: QuenchMethods) => {
     });
   });
 
+  describe("_onRollAbilityScore(event, target)", () => {
+    const loyaltyLink = (sheet: unknown) =>
+      (sheet as OseActorSheetCharacter | null | undefined)?.element?.querySelector<HTMLAnchorElement>(
+        '.ability-score[data-stat="lr"] a[data-action="rollAbilityScore"]',
+      );
+
+    it("rolls the retainer's loyalty when the loyalty score is clicked", async () => {
+      const actor = await createMockActorKey("character", { system: { retainer: { enabled: true, loyalty: 7 } } }, key);
+      await actor.sheet?.render(true);
+      await waitUntil(() => !!loyaltyLink(actor.sheet));
+      expect(loyaltyLink(actor.sheet), "loyalty score on the rendered sheet").not.null;
+      // Record the call, then roll as normal.
+      const roller = actor as unknown as { rollLoyalty: (...args: unknown[]) => unknown };
+      const rollLoyalty = roller.rollLoyalty.bind(actor);
+      const calls: unknown[][] = [];
+      roller.rollLoyalty = (...args) => {
+        calls.push(args);
+        return rollLoyalty(...args);
+      };
+
+      await trashChat();
+      loyaltyLink(actor.sheet)?.click();
+      await waitUntil(() => game.messages?.size === 1);
+      expect(game.messages?.size).equal(1);
+      expect(calls).to.have.length(1);
+      expect(calls[0], "rollLoyalty takes only its options").to.have.length(1);
+      expect(calls[0]?.[0]).to.have.property("event").that.is.instanceOf(Event);
+
+      const content = game.messages?.contents[0]?.content ?? "";
+      expect(content).contain(game.i18n.localize("OSE.roll.loyalty"));
+      expect(content).contain(game.i18n.format("OSE.roll.direction.orLower", { target: "7" }));
+      expect(content).contain("roll-result");
+      await actor.delete();
+    });
+
+    afterEach(async () => {
+      await trashChat();
+      await closeSheets();
+    });
+  });
+
   describe("_chooseLang()", () => {
     it("renders a dialog", async () => {
       const actor = await createMockActorKey("character", {}, key);
