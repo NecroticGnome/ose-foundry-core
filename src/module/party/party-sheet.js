@@ -2,6 +2,7 @@
  * @file An application for managing the current party.
  */
 import OseParty from "./party";
+import { rollPartyCheck } from "./party-check-runtime";
 import OsePartyXP from "./party-xp";
 
 const { HandlebarsApplicationMixin, ApplicationV2 } = foundry.applications.api;
@@ -38,6 +39,7 @@ export default class OsePartySheet extends HandlebarsApplicationMixin(Applicatio
     dragDrop: [{ dragSelector: ".actor-list .actor", dropSelector: ".party-members" }],
     actions: {
       dealXP: OsePartySheet._onDealXP,
+      partyCheck: OsePartySheet._onPartyCheck,
       openActorSheet: OsePartySheet._onOpenActorSheet,
       removeActor: OsePartySheet._onRemoveActor,
     },
@@ -156,6 +158,9 @@ export default class OsePartySheet extends HandlebarsApplicationMixin(Applicatio
 
   static _onDealXP() {
     return this._handleDealXP();
+  }
+  static _onPartyCheck() {
+    return rollPartyCheck(OseParty.currentParty);
   }
   static _onOpenActorSheet(_event, target) {
     return this._handleOpenActorSheet(target);
