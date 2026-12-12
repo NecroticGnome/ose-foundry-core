@@ -1,6 +1,7 @@
 /**
  * @file System-level modifications to the way combat works
  */
+import { processConditionTurn } from "../condition-runtime";
 import { OSE } from "../config";
 import OSECombatGroupSelector from "./combat-set-groups";
 import type { OSECombatant } from "./combatant";
@@ -299,6 +300,18 @@ export class OSECombat extends foundry.documents.Combat {
       Object.assign(this.previous, previous);
     }
     return super._manageTurnEvents();
+  }
+
+  /** @override */
+  protected async _onEndTurn(combatant: Combatant, context: Combat.TurnEventContext) {
+    await super._onEndTurn(combatant, context);
+    await processConditionTurn(combatant, "end");
+  }
+
+  /** @override */
+  protected async _onStartTurn(combatant: Combatant, context: Combat.TurnEventContext) {
+    await super._onStartTurn(combatant, context);
+    await processConditionTurn(combatant, "start");
   }
 
   /**
