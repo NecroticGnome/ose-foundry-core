@@ -204,6 +204,10 @@
         color: variables.$colorTan;
         font-size: 10px;
       }
+      input::placeholder {
+        color: variables.$colorTan;
+        font-style: italic;
+      }
     }
   }
   .panel.abilities {

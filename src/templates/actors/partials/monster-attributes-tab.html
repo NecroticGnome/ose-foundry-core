@@ -145,7 +145,8 @@
                 <li class="attacks-description">
                     {{#unless isNew}}
                     <label>{{ localize "OSE.movement.details" }}</label>
-                    <input name="system.details.movement" type="text" value="{{system.details.movement}}" data-dtype="String" />
+                    <input name="system.details.movement" type="text" placeholder="{{system.details.movement}}"
+                        value="{{#unless system.config.movementDetailsAuto}}{{system.details.movement}}{{/unless}}" data-dtype="String" />
                     {{else}}
                     <button type="button" data-action="generateSaves">{{localize "OSE.dialog.generateSaves"}}</button>
                     {{/unless}}

@@ -440,7 +440,7 @@
 <h3 id="armour-class-1">Armour class</h3>
 <p><code>system.ac.value</code> and <code>system.aac.value</code> are stored directly (default <code>0</code>); write either and the other is kept at <code>19 - x</code>. Armour items don't affect them. <code>ac.mod</code> / <code>aac.mod</code> exist but aren't applied.</p>
 <h3 id="movement-1">Movement</h3>
-<p><code>system.movement.base</code> (default <code>120</code>) is never reduced - monsters always use the disabled encumbrance variant. <code>encounter</code> and <code>overland</code> are derived as for characters. <code>system.details.movement</code> is free text for display only.</p>
+<p><code>system.movement.base</code> (default <code>120</code>) is never reduced - monsters always use the disabled encumbrance variant. <code>encounter</code> and <code>overland</code> are derived as for characters. <code>system.details.movement</code> is free text. When blank it is derived from <code>base</code>, e.g. <code>60' (20')</code>, and not saved.</p>
 <h3 id="details-1">Details</h3>
 <table>
 <thead>
