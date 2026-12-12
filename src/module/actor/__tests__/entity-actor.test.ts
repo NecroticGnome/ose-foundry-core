@@ -248,6 +248,24 @@ export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.
       await actor.delete();
     });
 
+    it("re-rolls 1s and 2s for 1st level hit points when the rule is on", async () => {
+      const setting = game.settings.get(game.system.id, "rerollLowHitDice");
+      await game.settings.set(game.system.id, "rerollLowHitDice", true);
+      const actor = (await createMockActor("character")) as OseActor;
+      try {
+        const [fighter] = await actor.createEmbeddedDocuments("Item", [
+          cls("Fighter", { hitDie: "1d8", levels: [row(0, "1d8"), row(2000, "2d8")] }),
+        ]);
+        const hp = await actor.rollStartingHp(fighter, 2);
+        expect(hp.dice[0].formula).contain("1d8rr<3");
+        expect(hp.dice[1].formula).not.contain("rr");
+        expect(hp.rolls[0]).gte(3);
+      } finally {
+        await game.settings.set(game.system.id, "rerollLowHitDice", setting);
+        await actor.delete();
+      }
+    });
+
     it("lets modules adjust starting hit points before they apply", async () => {
       const actor = (await createMockActor("character")) as OseActor;
       await actor.update({ "system.hp.max": 4, "system.hp.value": 4 });

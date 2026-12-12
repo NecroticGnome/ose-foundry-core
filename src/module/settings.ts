@@ -146,6 +146,14 @@ const registerSettings = () => {
     config: true,
     requiresReload: true,
   });
+  game.settings.register(game.system.id, "rerollLowHitDice", {
+    name: game.i18n.localize("OSE.Setting.RerollLowHitDice"),
+    hint: game.i18n.localize("OSE.Setting.RerollLowHitDiceHint"),
+    default: false,
+    scope: "world",
+    type: Boolean,
+    config: true,
+  });
   game.settings.register(game.system.id, "groupAbilities", {
     name: game.i18n.localize("OSE.Setting.GroupAbilities"),
     hint: game.i18n.localize("OSE.Setting.GroupAbilitiesHint"),

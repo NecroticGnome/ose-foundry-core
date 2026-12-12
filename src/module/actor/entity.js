@@ -1,7 +1,7 @@
 import { isAbilityOwned, isGrantable } from "../classes/abilities";
 import { statChanges } from "../classes/changes";
 import { abilitiesGrantedBy } from "../classes/granted";
-import { advancedHitDiceOn, applyAdvancedHd } from "../classes/hit-dice";
+import { advancedHitDiceOn, applyAdvancedHd, rerollLowHd, rerollLowHdOn } from "../classes/hit-dice";
 import { mergeLanguages } from "../classes/languages";
 import {
   applyXpBonus,
@@ -185,7 +185,8 @@ export default class OseActor extends Actor {
       const gain = hdFlatBonus(row.hd) - hdFlatBonus(levels[level - 2]?.hd ?? "");
       return { gain, formula: String(gain), fixed: true };
     }
-    const die = applyAdvancedHd(hitDie || "1d6", advancedHitDie, advancedHitDiceOn());
+    let die = applyAdvancedHd(hitDie || "1d6", advancedHitDie, advancedHitDiceOn());
+    if (level === 1 && rerollLowHdOn()) die = rerollLowHd(die);
     const con = this.system.scores.con.mod || 0;
     // At least 1 HP per level, regardless of CON penalty.
     const formula = con ? `max(${die} ${con > 0 ? "+" : "-"} ${Math.abs(con)}, 1)` : die;

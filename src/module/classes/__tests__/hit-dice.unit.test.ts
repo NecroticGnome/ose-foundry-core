@@ -1,7 +1,18 @@
 import { describe, expect, it } from "vitest";
 import { deriveFromClasses } from "../derive";
-import { applyAdvancedHd } from "../hit-dice";
+import { applyAdvancedHd, rerollLowHd } from "../hit-dice";
 import type { ClassLevelRow } from "../progression";
+
+describe("rerollLowHd", () => {
+  it("re-rolls 1s and 2s until neither remains", () => {
+    expect(rerollLowHd("1d8")).toBe("1d8rr<3");
+    expect(rerollLowHd("1d6+1")).toBe("1d6rr<3+1");
+  });
+  it("leaves dice of 2 sides or fewer, which would re-roll forever", () => {
+    expect(rerollLowHd("1d2")).toBe("1d2");
+    expect(rerollLowHd("1d1")).toBe("1d1");
+  });
+});
 
 describe("applyAdvancedHd", () => {
   it("swaps the die size when the rule is on", () => {
