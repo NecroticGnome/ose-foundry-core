@@ -422,6 +422,8 @@
   "OSE.Setting.GroupAbilitiesHint": "Group abilities by their class or race.",
   "OSE.Setting.PromptAddClassAbilities": "Offer Class Abilities",
   "OSE.Setting.PromptAddClassAbilitiesHint": "When a class or race is added, or a class gains a level, offer to add the abilities gained.",
+  "OSE.Setting.SituationalModifiers": "Situational modifiers",
+  "OSE.Setting.SituationalModifiersHint": "Named numeric modifiers available to actors and modules. Each entry needs an id, label, target, and value.",
   "TYPES.Item.class": "Class",
   "TYPES.Item.race": "Race",
   "OSE.classes.AddAbilities": "Add the abilities gained at this level?",
