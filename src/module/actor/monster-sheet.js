@@ -160,7 +160,7 @@ export default class OseActorSheetMonster extends OseActorSheet {
   }
 
   /* -------------------------------------------- */
-  async _resetAttacks(_event) {
+  async _resetAttacks() {
     return Promise.all(
       this.actor.items
         .filter((i) => i.type === "weapon")
@@ -172,19 +172,9 @@ export default class OseActorSheetMonster extends OseActorSheet {
     );
   }
 
-  async _updateAttackCounter(event) {
-    const item = this._getItemFromActor(event.target);
-
-    if (event.target.dataset.field === "value") {
-      return item.update({
-        "system.counter.value": Number.parseInt(event.target.value, 10),
-      });
-    }
-    if (event.target.dataset.field === "max") {
-      return item.update({
-        "system.counter.max": Number.parseInt(event.target.value, 10),
-      });
-    }
+  async _updateAttackCounter(item, field, value) {
+    if (field === "value") return item.update({ "system.counter.value": value });
+    if (field === "max") return item.update({ "system.counter.max": value });
   }
 
   _cycleAttackPatterns(target) {
@@ -217,7 +207,14 @@ export default class OseActorSheetMonster extends OseActorSheet {
   }
 
   _onChangeForm(formConfig, event) {
-    if (event.target.closest(".counter")) return this._updateAttackCounter(event);
+    const input = event.target;
+    if (input.closest(".counter")) {
+      return this._updateAttackCounter(
+        this._getItemFromActor(input),
+        input.dataset.field,
+        Number.parseInt(input.value, 10),
+      );
+    }
     return super._onChangeForm(formConfig, event);
   }
 
@@ -241,8 +238,8 @@ export default class OseActorSheetMonster extends OseActorSheet {
     if (this.isEditable) return this._cycleAttackPatterns(target);
   }
 
-  static _onResetAttacks(event) {
-    if (this.isEditable) return this._resetAttacks(event);
+  static _onResetAttacks() {
+    if (this.isEditable) return this._resetAttacks();
   }
 
   static _onGenerateSaves() {

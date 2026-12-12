@@ -11,8 +11,7 @@ const toggleList = (list, caretScope) => {
   caret?.classList.toggle("fa-caret-right", !hidden);
 };
 
-export const toggleItemCategory = (event, target) => {
-  if (event.target.closest("input, .item-controls")) return;
+export const toggleItemCategory = (target) => {
   const list = target.nextElementSibling;
   if (list?.matches(".item-list")) toggleList(list, target);
 };

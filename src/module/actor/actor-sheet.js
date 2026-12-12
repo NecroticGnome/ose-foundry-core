@@ -3,6 +3,7 @@
  */
 import { readChanges } from "../classes/effects";
 import { withoutOverrides } from "../effects/form-overrides";
+import skipRollDialogCheck from "../helpers-behaviour";
 import { displayItemInChat } from "../sheet/chat-helpers";
 import { bindInventoryContextMenu } from "../sheet/context-menu";
 import { prepareActorContext } from "../sheet/data-context";
@@ -17,14 +18,12 @@ import {
 } from "../sheet/drag-drop";
 import {
   createItem,
-  onSpellChange,
   promptRemoveItemFromActor,
   removeItemFromActor,
   resetSpells,
-  rollAbility,
-  rollAttack,
-  rollSave,
+  rollItem,
   updateItemQuantity,
+  updateSpell,
   useConsumable,
 } from "../sheet/inventory-actions";
 import { toggleContainedItems, toggleItemCategory, toggleItemSummary } from "../sheet/listeners";
@@ -254,8 +253,8 @@ export default class OseActorSheet extends HandlebarsApplicationMixin(ActorSheet
   // Item row inputs update the item, not the actor.
   _onChangeForm(formConfig, event) {
     const input = event.target;
-    if (input.closest(".quantity")) return updateItemQuantity(this, event);
-    if (input.closest(".memorize")) return onSpellChange(this, event);
+    const update = input.closest(".quantity") ? updateItemQuantity : input.closest(".memorize") && updateSpell;
+    if (update) return update(this._getItemFromActor(input), input.dataset.field, Number.parseInt(input.value, 10));
     return super._onChangeForm(formConfig, event);
   }
 
@@ -268,11 +267,12 @@ export default class OseActorSheet extends HandlebarsApplicationMixin(ActorSheet
   }
 
   static _onRollSave(event, target) {
-    return rollSave(this, event, target);
+    return this.actor.rollSave(target.closest("[data-save]").dataset.save, { event });
   }
 
   static _onRollAttack(event, target) {
-    return rollAttack(this, event, target);
+    const { attack } = target.closest(".attack").dataset;
+    return this.actor.targetAttack({ roll: {} }, attack, { type: attack, skipDialog: skipRollDialogCheck(event) });
   }
 
   static _onRollHitDice(event) {
@@ -280,11 +280,12 @@ export default class OseActorSheet extends HandlebarsApplicationMixin(ActorSheet
   }
 
   static _onRollItem(event, target) {
-    return rollAbility(this, event, target);
+    const item = target.closest(".item-rollable") && this._getItemFromActor(target);
+    if (item) return rollItem(item, { skipDialog: skipRollDialogCheck(event) });
   }
 
   static _onToggleCategory(event, target) {
-    return toggleItemCategory(event, target);
+    if (!event.target.closest("input, .item-controls")) return toggleItemCategory(target);
   }
 
   static _onToggleContained(_event, target) {

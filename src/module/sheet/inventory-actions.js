@@ -2,7 +2,6 @@
  * @file Action handlers for inventory operations (equip, stow, add, remove,
  *       quantity, container moves, rolls).
  */
-import skipRollDialogCheck from "../helpers-behaviour";
 import { chooseItemType } from "./dialogs";
 
 const getItemFromElement = (sheet, element) => sheet.actor.items.get(element.closest(".item-entry")?.dataset.itemId);
@@ -18,14 +17,9 @@ export const useConsumable = (sheet, target, decrement) => {
   });
 };
 
-export const onSpellChange = async (sheet, event) => {
-  const item = getItemFromElement(sheet, event.target);
-  if (event.target.dataset.field === "cast") {
-    return item.update({ "system.cast": Number.parseInt(event.target.value, 10) });
-  }
-  if (event.target.dataset.field === "memorize") {
-    return item.update({ "system.memorized": Number.parseInt(event.target.value, 10) });
-  }
+export const updateSpell = async (item, field, value) => {
+  if (field === "cast") return item.update({ "system.cast": value });
+  if (field === "memorize") return item.update({ "system.memorized": value });
 };
 
 export const resetSpells = async (sheet, target) => {
@@ -45,44 +39,22 @@ export const resetSpells = async (sheet, target) => {
   }
 };
 
-export const rollAbility = async (sheet, event, target) => {
-  if (!target.closest(".item-rollable")) return;
-  const item = getItemFromElement(sheet, target);
-  if (!item) return;
-  const itemData = item.system;
+export const rollItem = async (item, { skipDialog } = {}) => {
   if (item.type === "weapon") {
-    if (sheet.actor.type === "monster") {
-      await item.update({ "system.counter.value": itemData.counter.value - 1 });
+    if (item.actor.type === "monster") {
+      await item.update({ "system.counter.value": item.system.counter.value - 1 });
     }
-    item.rollWeapon({ skipDialog: skipRollDialogCheck(event) });
+    item.rollWeapon({ skipDialog });
   } else if (item.type === "spell") {
-    await item.spendSpell({ skipDialog: skipRollDialogCheck(event) });
+    await item.spendSpell({ skipDialog });
   } else {
-    await item.rollFormula({ skipDialog: skipRollDialogCheck(event) });
+    await item.rollFormula({ skipDialog });
   }
 };
 
-export const rollSave = (sheet, event, target) => {
-  const { save } = target.closest("[data-save]").dataset;
-  return sheet.actor.rollSave(save, { event });
-};
-
-export const rollAttack = (sheet, event, target) => {
-  const { attack } = target.closest(".attack").dataset;
-  return sheet.actor.targetAttack({ roll: {} }, attack, {
-    type: attack,
-    skipDialog: skipRollDialogCheck(event),
-  });
-};
-
-export const updateItemQuantity = async (sheet, event) => {
-  const item = getItemFromElement(sheet, event.target);
-  if (event.target.dataset.field === "value") {
-    return item.update({ "system.quantity.value": Number.parseInt(event.target.value, 10) });
-  }
-  if (event.target.dataset.field === "max") {
-    return item.update({ "system.quantity.max": Number.parseInt(event.target.value, 10) });
-  }
+export const updateItemQuantity = async (item, field, value) => {
+  if (field === "value") return item.update({ "system.quantity.value": value });
+  if (field === "max") return item.update({ "system.quantity.max": value });
 };
 
 export const toggleItemEquipped = (item) => item.update({ system: { equipped: !item.system.equipped } });
