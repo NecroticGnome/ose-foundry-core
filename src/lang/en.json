@@ -413,6 +413,8 @@
   "OSE.Setting.MultipleClasses": "Multiple Classes (Optional Rule)",
   "OSE.Setting.AdvancedHitDice": "Advanced Hit Dice (Optional Rule)",
   "OSE.Setting.AdvancedHitDiceHint": "The default HD types of classes are based on B/X. Some classes list an optional higher HD type based on AD&D. Using these increases character survivability.",
+  "OSE.Setting.RerollLowHitDice": "Re-roll 1s and 2s for Hit Points (Optional Rule)",
+  "OSE.Setting.RerollLowHitDiceHint": "When rolling 1st level hit points, a 1 or 2 on the Hit Die is re-rolled, before adding the CON modifier.",
   "OSE.Setting.MultipleClassesHint": "Using this optional rule, players may choose more than one class when creating a demihuman character. This is known as multi-classing.",
   "OSE.Setting.EffectsTab": "Show Active Effects tab",
   "OSE.Setting.EffectsTabHint": "Adds an Effects tab to every character and monster sheet.",

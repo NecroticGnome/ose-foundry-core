@@ -20,6 +20,7 @@ const SETTINGS: [string, string][] = [
   ["system", "morale"],
   ["system", "multipleClasses"],
   ["system", "advancedHitDice"],
+  ["system", "rerollLowHitDice"],
   ["core", "dynamicTokenRing"],
 ];
 
