@@ -3,6 +3,7 @@
  */
 
 import { insertByLevel, sortByLevel } from "../classes/abilities";
+import { hasLightSourceData } from "../light-sources";
 import { buildEffectData, readChanges } from "../classes/effects";
 import { resizeLevels, xpForLevel } from "../classes/levels";
 import { toKey } from "../classes/matching";
@@ -194,6 +195,7 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
       img: item.img,
       type: item.type,
       system: item.system,
+      isLightSource: item.type === "item" && hasLightSourceData(item.system?.light),
       owner: item.isOwner,
       config: {
         ...CONFIG.OSE,

@@ -185,7 +185,13 @@
         },
         "weight": 0,
         "cost": 0,
-        "containerId": ""
+        "containerId": "",
+        "light": {
+          "active": false,
+          "turns": 0,
+          "remaining": 0,
+          "radius": 0
+        }
       },
       "rollable": {
         "save": ""

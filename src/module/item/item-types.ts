@@ -39,6 +39,14 @@ export interface DisplayTag {
   image?: string;
 }
 
+/** A physical item's optional light-source state. */
+export interface LightStateData {
+  active: boolean;
+  turns: number;
+  remaining: number;
+  radius: number;
+}
+
 /**
  * The fields every inventory item carries, regardless of type. Ability and
  * spell items deliberately sit outside this: they have no physical presence,
@@ -54,6 +62,7 @@ export interface PhysicalItemData {
   quantity: { value: number | null; max: number | null };
   weight: number | null;
   itemslots: number;
+  light: LightStateData;
 
   readonly manualTags: ItemTag[] | null;
   readonly autoTags: DisplayTag[];

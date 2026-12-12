@@ -15,6 +15,7 @@ describe("OseDataModelItem", () => {
       expect(item.weight).toBe(0);
       expect(item.itemslots).toBe(0);
       expect(item.quantity).toEqual({ value: 1, max: 0 });
+      expect(item.light).toEqual({ active: false, turns: 0, remaining: 0, radius: 0 });
     });
   });
 
