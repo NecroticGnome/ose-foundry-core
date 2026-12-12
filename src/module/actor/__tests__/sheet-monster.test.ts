@@ -89,6 +89,27 @@ export default ({ describe, it, expect, after, before }: QuenchMethods) => {
     });
   });
 
+  describe("movement details", () => {
+    it("suggests the encounter rate when blank", async () => {
+      const actor = await createMockActorKey(
+        "monster",
+        { system: { movement: { base: 60 }, details: { movement: "" }, saves: { death: { value: 12 } } } },
+        key,
+      );
+      await actor?.sheet?.render({ force: true });
+      const field = actor?.sheet?.element.querySelector<HTMLInputElement>('input[name="system.details.movement"]');
+      expect(field?.placeholder).equal("60′ (20′)");
+      expect(field?.value).equal("");
+
+      await actor?.sheet?.submit();
+      expect(actor?._source.system.details.movement).equal("");
+    });
+
+    after(async () => {
+      await cleanUpActorsByKey(key);
+    });
+  });
+
   describe("generateSave()", () => {
     it("renders a dialog", async () => {
       const actor = await createMockActorKey("monster", {}, key);

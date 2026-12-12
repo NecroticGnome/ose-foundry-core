@@ -54,6 +54,17 @@ export default ({ describe, it, expect, after, afterEach, before }: QuenchMethod
       expect(actor?.system.movement.base).not.undefined;
     });
 
+    it("fills blank movement details from the base rate without saving them", async () => {
+      const actor = await createMockActor();
+      await actor?.update({ system: { movement: { base: 100 }, details: { movement: "" } } });
+      expect(actor?.system.details.movement).equal("100′ (33′)");
+      await actor?.update({ "system.movement.base": 60 });
+      expect(actor?.system.details.movement).equal("60′ (20′)");
+      expect(actor?._source.system.details.movement).equal("");
+      await actor?.update({ "system.details.movement": "90′ (30′) flying" });
+      expect(actor?.system.details.movement).equal("90′ (30′) flying");
+    });
+
     it("have ac", async () => {
       const actor = await createMockActor();
       expect(actor?.system.ac).not.undefined;
