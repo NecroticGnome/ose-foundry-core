@@ -14,6 +14,8 @@ import { startingProgress } from "./module/classes/progression";
 import { OSECombat } from "./module/combat/combat";
 import OSECombatTracker from "./module/combat/combat-tracker";
 import { OSECombatant } from "./module/combat/combatant";
+import { processConditionTurn, registerConditions } from "./module/condition-runtime";
+import { applyCondition } from "./module/conditions";
 import { OSE } from "./module/config";
 import registerFVTTModuleAPIs from "./module/fvttModuleAPIs";
 import * as chat from "./module/helpers-chat";
@@ -61,6 +63,7 @@ Hooks.once("init", async () => {
 
   // Register custom system settings
   registerSettings();
+  registerConditions();
 
   CONFIG.Combat.documentClass = OSECombat;
   CONFIG.Combatant.documentClass = OSECombatant;
@@ -82,6 +85,8 @@ Hooks.once("init", async () => {
     startingProgress,
     rollsStartingHp,
     convertSingleActor,
+    applyCondition,
+    processConditionTurn,
   };
 
   // Init Party Sheet handler
