@@ -28,6 +28,7 @@ describe("OseDataModelArmor", () => {
       expect(armor.weight).toBe(0);
       expect(armor.itemslots).toBe(1);
       expect(armor.quantity).toEqual({ value: 0, max: 0 });
+      expect("light" in armor).toBe(false);
     });
   });
 

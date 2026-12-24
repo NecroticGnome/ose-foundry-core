@@ -39,6 +39,16 @@ export interface DisplayTag {
   image?: string;
 }
 
+/** A physical item's optional light-source state. */
+export interface LightStateData {
+  enabled: boolean;
+  active: boolean;
+  turns: number;
+  remaining: number;
+  radius: number;
+  usedUpWhenBurntOut: boolean;
+}
+
 /**
  * The fields every inventory item carries, regardless of type. Ability and
  * spell items deliberately sit outside this: they have no physical presence,
@@ -61,6 +71,7 @@ export interface PhysicalItemData {
 
 export interface MiscItemData extends PhysicalItemData {
   treasure: boolean;
+  light: LightStateData;
 
   readonly cumulativeWeight: number;
   readonly cumulativeCost: number;
@@ -96,6 +107,7 @@ export interface WeaponItemData extends PhysicalItemData {
   melee: boolean;
   slow: boolean;
   counter: { value: number; max: number };
+  light: LightStateData;
 
   /** Auto-tags carrying an image, plus manual tags — the inventory grid's "Qualities" column. */
   readonly qualities: DisplayTag[];

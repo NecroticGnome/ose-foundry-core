@@ -25,6 +25,8 @@ import {
   renameColumnKeys,
 } from "../classes/tables";
 
+import { startingRemaining } from "../light-sources";
+
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
@@ -425,9 +427,19 @@ export default class OseItemSheet extends HandlebarsApplicationMixin(ItemSheetV2
   }
 
   _onChangeForm(formConfig, event) {
+    const input = event.target;
+    if (input?.name === "system.light.active" && input.checked) {
+      const form = input.form;
+      const remaining = form?.elements.namedItem("system.light.remaining");
+      const turns = form?.elements.namedItem("system.light.turns");
+      if (remaining instanceof HTMLInputElement && turns instanceof HTMLInputElement) {
+        const next = startingRemaining(Number(turns.value), Number(remaining.value));
+        if (next > 0) remaining.value = String(next);
+      }
+    }
     super._onChangeForm(formConfig, event);
-    if (event.target?.name === "system.level" && this.item.type === "class" && this.item.parent) {
-      this.#offerXpForLevel(Number(event.target.value));
+    if (input?.name === "system.level" && this.item.type === "class" && this.item.parent) {
+      this.#offerXpForLevel(Number(input.value));
     }
   }
 

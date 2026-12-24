@@ -33,6 +33,7 @@ const preloadHandlebarsTemplates = async () => {
     `${OSE.systemPath()}/templates/items/partials/tag-list.html`,
     `${OSE.systemPath()}/templates/items/partials/mode-toggle.html`,
     `${OSE.systemPath()}/templates/items/partials/requirements-table.html`,
+    `${OSE.systemPath()}/templates/items/partials/light-source.html`,
     // Party Sheet
     `${OSE.systemPath()}/templates/apps/party-sheet.html`,
     // `${OSE.systemPath()}/templates/apps/party-xp.html`,

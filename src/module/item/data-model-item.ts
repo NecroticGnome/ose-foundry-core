@@ -17,6 +17,14 @@ export default class OseDataModelItem extends foundry.abstract.TypeDataModel<any
   declare quantity: { value: number | null; max: number | null };
   declare weight: number | null;
   declare itemslots: number;
+  declare light: {
+    enabled: boolean;
+    active: boolean;
+    turns: number;
+    remaining: number;
+    radius: number;
+    usedUpWhenBurntOut: boolean;
+  };
 
   static defineSchema() {
     const { SchemaField, StringField, NumberField, BooleanField, ArrayField, ObjectField } = foundry.data.fields;
@@ -33,6 +41,14 @@ export default class OseDataModelItem extends foundry.abstract.TypeDataModel<any
       }),
       weight: new NumberField({ min: 0, initial: 0 }),
       itemslots: new NumberField({ min: 0, initial: 0 }),
+      light: new SchemaField({
+        enabled: new BooleanField({ initial: false }),
+        active: new BooleanField({ initial: false }),
+        turns: new NumberField({ min: 0, initial: 0 }),
+        remaining: new NumberField({ min: 0, initial: 0 }),
+        radius: new NumberField({ min: 0, initial: 0 }),
+        usedUpWhenBurntOut: new BooleanField({ initial: false }),
+      }),
     };
   }
 

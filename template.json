@@ -197,7 +197,15 @@
     "item": {
       "templates": ["common", "physical"],
       "treasure": false,
-      "isContainer": false
+      "isContainer": false,
+      "light": {
+        "enabled": false,
+        "active": false,
+        "turns": 0,
+        "remaining": 0,
+        "radius": 0,
+        "usedUpWhenBurntOut": false
+      }
     },
     "container": {
       "templates": ["common", "physical"],
@@ -220,11 +228,19 @@
       "counter": {
         "value": 0,
         "max": 0
+      },
+      "light": {
+        "enabled": false,
+        "active": false,
+        "turns": 0,
+        "remaining": 0,
+        "radius": 0,
+        "usedUpWhenBurntOut": false
       }
     },
     "armor": {
       "templates": ["common", "physical", "equippable"],
-      "ac": { "value": 9},
+      "ac": { "value": 9 },
       "aac": { "value": 10 },
       "type": "light"
     },

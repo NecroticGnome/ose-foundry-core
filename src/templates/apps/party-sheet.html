@@ -3,6 +3,17 @@
     <div id="empty"></div>
     {{#if user.isGM}}
     <button
+      id="advance-turn"
+      class="item-control"
+      type="button"
+      data-action="advanceTurn"
+      title="{{localize 'OSE.dialog.advanceTurn'}}"
+      data-tooltip="{{localize 'OSE.dialog.advanceTurnHint'}}"
+      aria-label="{{localize 'OSE.dialog.advanceTurn'}}"
+    >
+      <i class="fas fa-hourglass-half"></i>
+    </button>
+    <button
       id="deal-xp"
       class="item-control"
       type="button"

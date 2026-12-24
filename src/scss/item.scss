@@ -168,6 +168,37 @@
         flex: 0 0 90px;
       }
 
+      .light-source {
+        flex: 0 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+        margin: 0;
+        padding: 2px;
+        border: 1px solid var(--color-border);
+        border-radius: 3px;
+
+        .form-group {
+          gap: 0.25rem;
+          font-size: var(--font-size-12);
+
+          > .form-label {
+            flex: 1 1 auto;
+            min-width: 0;
+            padding: 0;
+            line-height: 1.15;
+            white-space: normal;
+          }
+
+          > .form-fields {
+            flex: 0 0 52px;
+            min-width: 0;
+            justify-content: flex-end;
+          }
+        }
+      }
+
       .form-group.block-input {
         flex-direction: column;
         align-items: stretch;
