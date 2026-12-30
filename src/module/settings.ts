@@ -154,6 +154,14 @@ const registerSettings = () => {
     type: Boolean,
     config: true,
   });
+  game.settings.register(game.system.id, "deathsDoor", {
+    name: game.i18n.localize("OSE.Setting.DeathsDoor"),
+    hint: game.i18n.localize("OSE.Setting.DeathsDoorHint"),
+    default: false,
+    scope: "world",
+    type: Boolean,
+    config: true,
+  });
   game.settings.register(game.system.id, "groupAbilities", {
     name: game.i18n.localize("OSE.Setting.GroupAbilities"),
     hint: game.i18n.localize("OSE.Setting.GroupAbilitiesHint"),

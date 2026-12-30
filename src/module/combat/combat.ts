@@ -1,6 +1,7 @@
 /**
  * @file System-level modifications to the way combat works
  */
+import { bleedCombatants } from "../actor/deaths-door";
 import { OSE } from "../config";
 import OSECombatGroupSelector from "./combat-set-groups";
 import type { OSECombatant } from "./combatant";
@@ -33,6 +34,11 @@ export class OSECombat extends foundry.documents.Combat {
   // Track combatant groups since multiple combatants can trigger group creation
   // at the same time.
   #combatantGroups = new Map<string, Promise<CombatantGroup>>();
+
+  async _onStartRound(context: Combat.RoundEventContext) {
+    await super._onStartRound(context);
+    await bleedCombatants(this);
+  }
 
   get #rerollBehavior() {
     return game.settings.get(game.system.id, "rerollInitiative");
