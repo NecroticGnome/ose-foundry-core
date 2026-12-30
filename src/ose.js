@@ -4,6 +4,7 @@
  */
 import OseActorSheetCharacter from "./module/actor/character-sheet";
 import { ACTOR_DATA_MODELS } from "./module/actor/data-models";
+import { onBindWounds } from "./module/actor/deaths-door";
 import OseActor from "./module/actor/entity";
 import OseActorSheetMonster from "./module/actor/monster-sheet";
 import TokenRulerOSE from "./module/actor/token-ruler";
@@ -185,6 +186,7 @@ Hooks.on("renderChatMessageHTML", chat.addChatMessageButtons);
 Hooks.on("renderRollTableSheet", treasure.augmentTable);
 Hooks.on("renderActiveEffectConfig", augmentEffectConfig);
 Hooks.on("updateActor", party.update);
+Hooks.on("deleteActiveEffect", onBindWounds);
 /**
  * @param {OSECombatTracker} app - The combat tracker application
  * @param {HTMLElement} html - The HTML element of the combat tracker

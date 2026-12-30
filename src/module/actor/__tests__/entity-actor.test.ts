@@ -38,7 +38,7 @@ const createMockActor = async (type: string) =>
     type,
   });
 
-export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.QuenchMethods) => {
+export default ({ describe, it, expect, after, afterEach, before, beforeEach, assert }: e2e.QuenchMethods) => {
   afterEach(async () => {
     await trashChat();
     cleanUpActorsByKey(key);
@@ -1351,6 +1351,79 @@ export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.
       await actor.applyDamage(4, -3);
       expect(actor.system.hp.value).equal(10);
       await actor.delete();
+    });
+
+    describe("Hovering at Death's Door (Optional Rule)", () => {
+      let setting: boolean;
+      let actor: OseActor;
+      before(async () => {
+        setting = game.settings.get(game.system.id, "deathsDoor") as boolean;
+        await game.settings.set(game.system.id, "deathsDoor", true);
+      });
+      after(async () => {
+        await game.settings.set(game.system.id, "deathsDoor", setting);
+      });
+      beforeEach(async () => {
+        actor = (await createMockActor("character")) as OseActor;
+        await actor.update({ system: { hp: { value: 10, max: 10 } } });
+      });
+      afterEach(async () => {
+        await actor.delete();
+      });
+
+      it("knocks out and bleeds at 0 to -3hp", async () => {
+        await actor.applyDamage(12);
+        expect(actor.system.hp.value).equal(-2);
+        expect(actor.statuses.has("unconscious")).equal(true);
+        expect(actor.statuses.has("bleeding")).equal(true);
+      });
+
+      it("kills below -3hp", async () => {
+        await actor.applyDamage(30);
+        expect(actor.system.hp.value).equal(-10);
+        expect(actor.statuses.has("dead")).equal(true);
+        expect(actor.statuses.has("bleeding")).equal(false);
+      });
+
+      it("wakes with 1hp when healed", async () => {
+        await actor.applyDamage(12);
+        await actor.applyDamage(5, -1);
+        expect(actor.system.hp.value).equal(1);
+        expect(actor.statuses.has("unconscious")).equal(false);
+        expect(actor.statuses.has("bleeding")).equal(false);
+      });
+
+      it("still stops monsters at 0hp", async () => {
+        const monster = (await createMockActor("monster")) as OseActor;
+        await monster.update({ system: { hp: { value: 10, max: 10 } } });
+        await monster.applyDamage(12);
+        expect(monster.system.hp.value).equal(0);
+        await monster.delete();
+      });
+
+      it("loses 1hp per round while bleeding, until bound", async () => {
+        await actor.applyDamage(12);
+        const combat = await Combat.create({});
+        await combat.createEmbeddedDocuments("Combatant", [{ actorId: actor.id }]);
+        try {
+          await combat._onStartRound({ round: 2, turn: 0, skipped: false });
+          expect(actor.system.hp.value).equal(-3);
+          await actor.toggleStatusEffect("bleeding", { active: false });
+          await combat._onStartRound({ round: 3, turn: 0, skipped: false });
+          expect(actor.system.hp.value).equal(-3);
+        } finally {
+          await combat.delete();
+        }
+      });
+
+      it("rolls 1d6 turns to wake when wounds are bound", async () => {
+        await actor.applyDamage(12);
+        await trashChat();
+        await actor.toggleStatusEffect("bleeding", { active: false });
+        await waitUntil(() => game.messages.size > 0);
+        expect(game.messages.contents[0].rolls[0].formula).equal("1d6");
+        expect(actor.system.hp.value).equal(-2);
+      });
     });
   });
 };

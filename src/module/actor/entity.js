@@ -20,6 +20,7 @@ import OSE from "../config";
 import skipRollDialogCheck from "../helpers-behaviour";
 import OseDice from "../helpers-dice";
 import OseItem from "../item/entity";
+import { applyDeathsDoor, deathsDoor, deathsDoorOn } from "./deaths-door";
 
 /**
  * Used in the rollAttack function to remove zeroes from rollParts arrays
@@ -979,6 +980,8 @@ export default class OseActor extends Actor {
     const damage = Math.floor(Number.parseInt(amount, 10) * multiplier);
 
     const { value, max } = this.system.hp;
+
+    if (this.type === "character" && deathsDoorOn()) return applyDeathsDoor(this, deathsDoor(value, damage, max));
 
     // Update the Actor
     return this.update({
