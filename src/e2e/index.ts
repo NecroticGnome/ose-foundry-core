@@ -33,6 +33,7 @@ import helpersTreasureTests, {
   key as helpersTreasureKey,
   options as helpersTreasureOptions,
 } from "../module/__tests__/helpers-treasure.test";
+import ringsTests, { key as ringsKey, options as ringsOptions } from "../module/__tests__/rings.test";
 // ACTOR TESTING IMPORTS
 import actorDataModelCharacterTests, {
   key as actorDataModelCharacterKey,
@@ -254,4 +255,5 @@ Hooks.on("quenchReady", async (quench: Quench) => {
   quench.registerBatch(helpersMacrosKey, helpersMacrosTests, helpersMacrosOptions);
   quench.registerBatch(helpersPartyKey, helpersPartyTests, helpersPartyOptions);
   quench.registerBatch(helpersTreasureKey, helpersTreasureTests, helpersTreasureOptions);
+  quench.registerBatch(ringsKey, ringsTests, ringsOptions);
 });

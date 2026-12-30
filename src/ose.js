@@ -31,7 +31,7 @@ import { convertSingleActor } from "./module/migration/convert-actor";
 import OsePartySheet from "./module/party/party-sheet";
 import templates from "./module/preloadTemplates";
 import * as renderList from "./module/renderList";
-import { initializeTokenRing, promptTokenRingSelection } from "./module/rings";
+import { initializeTokenRing, saveDefaultTokenRing } from "./module/rings";
 import registerSettings from "./module/settings";
 import OseWelcomeScreen from "./module/welcome/welcome-screen";
 
@@ -151,7 +151,8 @@ Hooks.once("ready", async () => {
     return true;
   });
 
-  if (!(await OseWelcomeScreen.presentOnce())) await promptTokenRingSelection();
+  await saveDefaultTokenRing();
+  await OseWelcomeScreen.presentOnce();
   await migrateTweaks();
   await repairSpellSlotAdjustments();
   await promptClassMigration();

@@ -30,8 +30,6 @@
   "OSE.dialog.confirmDeleteContainer": "Är du säker på att du vill ta bort den här behållaren?",
   "OSE.dialog.deleteItem": "Ta bort objekt?",
   "OSE.dialog.confirmDeleteItem": "Är du säker på att du vill ta bort \"{name}\"?",
-  "OSE.dialog.TokenRingPrompt.Title": "Ersätta Dynamic Token Ring?",
-  "OSE.dialog.TokenRingPrompt.Content": "Vill du använda OSE-tokenringen för Dynamic Token Rings? Du kan ändra detta senare i Spelets Grundinställningar. Du måste ladda om för att ändringen ska träda i kraft.",
   "OSE.Formula": "Formel",
   "OSE.SitMod": "Situationell modifiering",
   "OSE.Modifier": "Modifierare",

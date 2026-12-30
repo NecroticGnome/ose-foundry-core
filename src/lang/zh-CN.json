@@ -30,8 +30,6 @@
   "OSE.dialog.confirmDeleteContainer": "你确定要删除该容器吗？",
   "OSE.dialog.deleteItem": "删除项目？",
   "OSE.dialog.confirmDeleteItem": "您确定要删除“{name}”吗？",
-  "OSE.dialog.TokenRingPrompt.Title": "替换 Dynamic Token Ring?",
-  "OSE.dialog.TokenRingPrompt.Content": "是否希望为 Dynamic Token Rings 使用 OSE 标记环？你可以稍后在核心游戏设置中更改。必须重新加载才能使更改生效。",
   "OSE.Formula": "公式",
   "OSE.SitMod": "环境调整值",
   "OSE.Modifier": "调整值",
