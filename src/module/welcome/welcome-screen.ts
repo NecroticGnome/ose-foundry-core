@@ -213,8 +213,6 @@ export default class OseWelcomeScreen extends HandlebarsApplicationMixin(Applica
     await app.render({ force: true });
     await closed;
     await settings().set(game.system.id, "welcomeShown", true);
-    // The ring setting is on this screen, so the separate ring prompt isn't needed.
-    await settings().set(game.system.id, "hasPromptedDefaultOSETokenRing", true);
     return true;
   }
 }

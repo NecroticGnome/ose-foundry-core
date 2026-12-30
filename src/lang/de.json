@@ -30,8 +30,6 @@
   "OSE.dialog.confirmDeleteContainer": "Sind Sie sicher, dass Sie den Container löschen möchten?",
   "OSE.dialog.deleteItem": "Eintrag löschen?",
   "OSE.dialog.confirmDeleteItem": "Sind Sie sicher, dass Sie \"{name}\" löschen möchten?",
-  "OSE.dialog.TokenRingPrompt.Title": "Dynamischen Token-Ring ersetzen?",
-  "OSE.dialog.TokenRingPrompt.Content": "Möchten Sie den OSE Token-Ring für Dynamic Token Rings verwenden? Dies kann später in den Core Game Einstellungen geändert werden. Zum Wirksamwerden müssen Sie neu laden.",
   "OSE.Formula": "Formel",
   "OSE.SitMod": "Situationsmodifikator",
   "OSE.Modifier": "Modifikator",

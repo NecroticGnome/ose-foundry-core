@@ -253,6 +253,8 @@ export default ({ describe, it, expect, after, afterEach, before, assert }: e2e.
       await game.settings.set(game.system.id, "rerollLowHitDice", true);
       const actor = (await createMockActor("character")) as OseActor;
       try {
+        // No CON modifier, so the total is the die.
+        await actor.update({ "system.scores.con.value": 10 });
         const [fighter] = await actor.createEmbeddedDocuments("Item", [
           cls("Fighter", { hitDie: "1d8", levels: [row(0, "1d8"), row(2000, "2d8")] }),
         ]);

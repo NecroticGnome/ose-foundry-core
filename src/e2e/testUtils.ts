@@ -162,7 +162,14 @@ export const createMockMacro = async () =>
     command: "console.log('Testing Macro');",
   });
 
-export const createMockScene = async () => CONFIG.Scene.documentClass.create({ name: "Mock Scene", tokenVision: true });
+export const createMockScene = async () => {
+  const scene = await CONFIG.Scene.documentClass.create({ name: "Mock Scene", tokenVision: true });
+  // Foundry ignores a scene switch while the last scene is still clearing.
+  await waitUntil(() => !canvas?.loading);
+  await scene?.view();
+  await waitUntil(() => Boolean(canvas?.ready) && canvas?.scene?.id === scene?.id);
+  return scene;
+};
 
 export const getMockActorKey = async (key: string) => game.actors?.getName(`Test Actor ${key}`);
 

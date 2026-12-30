@@ -30,8 +30,6 @@
   "OSE.dialog.confirmDeleteContainer": "Tem certeza de que deseja excluir o contêiner?",
   "OSE.dialog.deleteItem": "Excluir item?",
   "OSE.dialog.confirmDeleteItem": "Tem certeza de que deseja excluir \"{name}\"?",
-  "OSE.dialog.TokenRingPrompt.Title": "Substituir o Dynamic Token Ring?",
-  "OSE.dialog.TokenRingPrompt.Content": "Deseja usar o anel de token OSE para os Dynamic Token Rings? Você pode alterar isso depois nas Configurações Principais do Jogo. É necessário recarregar para que a mudança tenha efeito.",
   "OSE.Formula": "Fórmula",
   "OSE.SitMod": "Modificador Situacional",
   "OSE.Modifier": "Modificador",
